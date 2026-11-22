@@ -366,7 +366,7 @@ games_ntsc_u = {
         'id': 'SLUS20838',
         'title': 'All-Star Baseball 2005',
         'icon0': 'https://images.launchbox-app.com/ad926535-8cb8-49a7-bd52-2275f8393119.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/83426698-1000-43a9-af64-192f5a97edda.png',
     #    'pic1': 
     #    'snd0': 
          'manual': 'https://www.videogamemanual.com/PS2/All-Star%20Baseball%202005%20(USA).pdf',
@@ -394,7 +394,7 @@ games_ntsc_u = {
         'title': 'Alvin and The Chipmunks',
         'icon0': 'https://images.launchbox-app.com//9e274997-a40e-49f3-bc27-0e8ed22206aa.jpg',
         'pic0': 'https://images.launchbox-app.com//aa9fd359-d1b7-43d3-a1e9-0e9d1511ff6d.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_7b1f722a-bd17-445e-8d39-9ec2037c5f07.jpeg',
     #    'snd0': 
          'manual': 'https://www.videogamemanual.com/PS2/Alvin%20and%20the%20Chipmunks%20(USA).pdf',
     },
@@ -673,7 +673,7 @@ games_ntsc_u = {
         'title': 'Army Men - Air Attack 2',
         'icon0': 'https://images.launchbox-app.com//77bcdc49-6580-4465-96f9-20f535381608.jpg',
         'pic0': 'https://images.launchbox-app.com//e1b29b80-0265-4c79-b2bf-fb8edc87d911.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/67dada94-f66e-40b0-a646-8eb6e6c513e2.jpg',
     #    'snd0': 
          'manual': 'https://www.videogamemanual.com/PS2/Army%20Men-%20Air%20Attack%202%20(USA).pdf',
     },
@@ -682,7 +682,7 @@ games_ntsc_u = {
         'title': 'Army Men - Green Rogue',
         'icon0': 'https://images.launchbox-app.com//9b7a1d53-0c79-4de6-b0fb-ae62886eef94.jpg',
         'pic0': 'https://images.launchbox-app.com//6bea57e9-9b3c-4597-9b1e-102afc1d2ed3.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/f88226c8-4a75-4509-8a1d-30d2df0f4968.jpg',
     #    'snd0': 
          'manual': 'https://www.videogamemanual.com/PS2/Army%20Men-%20Green%20Rogue%20(USA).pdf',
     },
@@ -700,7 +700,7 @@ games_ntsc_u = {
         'title': 'Army Men - Sarge\'s Heroes 2',
         'icon0': 'https://images.launchbox-app.com//b1b1a658-d264-43eb-90dd-a487eece107d.jpg',
         'pic0': 'https://images.launchbox-app.com//dd95b5ce-4604-4f19-9982-e40603f79533.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/c710b1ee-d41e-45c4-a2f2-7f98ec5efdd1.jpg',
     #    'snd0': 
          'manual': 'https://www.videogamemanual.com/PS2/Army%20Men-%20Sarge\'s%20Heroes%202%20(USA).pdf',
     },
@@ -1223,7 +1223,7 @@ games_ntsc_u = {
         'title': 'Ben 10 - Ultimate Alien - Cosmic Destruction',
         'icon0': 'https://images.launchbox-app.com//dfeafe54-7975-49f9-9711-09b928ebc90d.jpg',
         'pic0': 'https://images.launchbox-app.com//5ae7e3f0-86e6-49e5-b257-a62657114513.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/6ee89373-0bfa-4d0e-914f-efc3e5f7fb10.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ben%2010-%20Ultimate%20Alien-%20Cosmic%20Destruction%20(USA).pdf',
     },
@@ -1736,7 +1736,7 @@ games_ntsc_u = {
         'title': 'Cabela\'s Dangerous Hunts 2',
         'icon0': 'https://images.launchbox-app.com/a9b4db3d-5a8e-4c3d-8449-37b275d234bd.png',
         'pic0': 'https://images.launchbox-app.com/9bb938a0-9ee5-4e2c-82ae-c84708ecb0cb.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_e553ee92-c5fe-40f7-96dc-a10b60d6ae62.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Cabela\'s%20Dangerous%20Hunts%202%20(USA).pdf',
     },
@@ -1924,7 +1924,7 @@ games_ntsc_u = {
         'id': 'SLUS21495',
         'title': 'Carol Vorderman\'s Sudoku',
         'icon0': 'https://images.launchbox-app.com/28d470ce-a925-4c08-b378-93335ec3ef06.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/8d9a11f6-9639-4b65-972f-1684d64c44f5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Carol%20Vorderman\'s%20Sudoku%20(USA).pdf',
@@ -2149,7 +2149,7 @@ games_ntsc_u = {
         'id': 'SLUS21232',
         'title': 'College Hoops 2K6',
         'icon0': 'https://images.launchbox-app.com/a44456a5-3cea-4e45-a283-d225b4bab92d.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_597d0521-f495-4075-9592-a58a527e27a4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/College%20Hoops%202K6%20(USA).pdf',
@@ -2247,7 +2247,7 @@ games_ntsc_u = {
     'SLUS20240': {
         'id': 'SLUS20240',
         'title': 'Conflict Zone',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/9f389e40-a381-4b70-8296-28fdb33d236d.jpg',
         'pic0': 'https://images.launchbox-app.com/d3b1de7e-0d9e-449b-9594-13771975f51a.png',
     #    'pic1': 
     #    'snd0': 
@@ -3003,7 +3003,7 @@ games_ntsc_u = {
         'id': 'SLUS21920',
         'title': 'Disney Sing It - Pop Hits',
         'icon0': 'https://images.launchbox-app.com/6533f8d5-0d9d-460e-82f2-bc4533cf3e19.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/63aac6d6-2513-4e52-8de4-24489db5f7f0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sing%20It%20(Disney)-%20Pop%20Hits%20(USA).pdf',
@@ -3470,7 +3470,7 @@ games_ntsc_u = {
         'title': 'Dragon Ball Z - Sagas',
         'icon0': 'https://images.launchbox-app.com/dd3acc80-6f2c-47fe-97ff-82e21cb4ff95.jpg',
         'pic0': 'https://images.launchbox-app.com/984d5510-bdb1-4b8e-b713-10cf085aea52.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/43bc77bc-3936-4a58-b871-4c0c0d176eea.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Dragon%20Ball%20Z-%20Sagas%20(USA).pdf',
     },
@@ -3956,7 +3956,7 @@ games_ntsc_u = {
         'title': 'Ed, Edd, \'n Eddy - The Mis-Edventures',
         'icon0': 'https://images.launchbox-app.com/ebd43f09-0c28-4eee-b465-9bbe4cb99596.jpg',
         'pic0': 'https://images.launchbox-app.com/b1afd82f-053c-4d0c-853e-c562527b26a7.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_f1af4793-1595-41de-8adc-c4342529fcdf.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ed,%20Edd,%20\'n%20Eddy-%20The%20Mis-Edventures%20(USA).pdf',
     },
@@ -4665,7 +4665,7 @@ games_ntsc_u = {
     'SLUS20280': {
         'id': 'SLUS20280',
         'title': 'Fifa Soccer 2002',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d3d6c757-164d-4263-9abd-242e78229e6e.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -4765,7 +4765,7 @@ games_ntsc_u = {
         'id': 'SLUS20524',
         'title': 'Fighter Maker 2',
         'icon0': 'https://images.launchbox-app.com/4022e834-c2e3-4dc8-986a-a49226238b00.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/6b09138f-1732-4376-ba1a-8827ee846309.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Fighter%20Maker%202%20(USA).pdf',
@@ -4852,7 +4852,7 @@ games_ntsc_u = {
         'id': 'SLUS21694',
         'title': 'Final Fantasy XI - Wings of the Goddess',
     #    'icon0': 'https://images.launchbox-app.com/fe478352-f15d-45e0-8d38-48f7a07a32e9.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_ab141744-6e46-420d-93df-a77cf162716c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Final%20Fantasy%20XI-%20Wings%20of%20the%20Goddess%20(USA).pdf',
@@ -4879,7 +4879,7 @@ games_ntsc_u = {
         'id': 'SLUS21238',
         'title': 'FINAL FIGHT STREETWISE',
         'icon0': 'https://images.launchbox-app.com/3768bbaa-bd76-457e-894e-cf417c28dca9.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/40322dfe-f90a-4356-9610-9090a491f63c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Final%20Fight-%20Streetwise%20(USA).pdf',
@@ -5058,8 +5058,8 @@ games_ntsc_u = {
     'SLUS21382': {
         'id': 'SLUS21382',
         'title': 'FRANKLIN\'S A BIRTHDAY SURPRISE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/735dd90a-44cd-49fd-b882-ccb8569e99af.jpg',
+        'pic0': 'https://images.launchbox-app.com/50451f02-9356-4c18-a566-0adf58cac641.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Franklin-%20A%20Birthday%20Surprise%20(USA).pdf',
@@ -5095,7 +5095,7 @@ games_ntsc_u = {
         'id': 'SLUS20494',
         'title': 'Freestyle Metal X',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/d9989c69-ea77-4c26-9eee-d57a93d1e20d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Freestyle%20Metal%20X%20(USA).pdf',
@@ -5221,7 +5221,7 @@ games_ntsc_u = {
         'id': 'SLUS20859',
         'title': 'Future Tactics - The Uprising',
         'icon0': 'https://images.launchbox-app.com/cc205710-428c-4609-bf86-bb91825d3146.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/a4584bba-0552-4981-b3c2-8518fc35271a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Future%20Tactics-%20The%20Uprising%20(USA).pdf',
@@ -5256,8 +5256,8 @@ games_ntsc_u = {
     'SLUS20822': {
         'id': 'SLUS20822',
         'title': 'GALACTIC WRESTLING FEATURING ULTIMATE MUSCLE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/504f17f5-a1f8-4dcd-88ea-53622e404805.jpg',
+        'pic0': 'https://images.launchbox-app.com/76db5561-1a22-45d9-afda-1fc9b72b8bbb.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Galactic%20Wrestling-%20Featuring%20Ultimate%20Muscle%20(USA).pdf',
@@ -5312,7 +5312,7 @@ games_ntsc_u = {
         'title': 'GARFIELD - LASAGNA WORLD TOUR',
         'icon0': 'https://images.launchbox-app.com/73cd3162-e0e5-47bb-b14a-4f2b1c52de8f.jpg',
         'pic0': 'https://images.launchbox-app.com/0154b11d-c6d2-4eb7-a0df-c0a6b8529649.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/bb6dccbf-a7be-4dcb-b155-b961d6ddae9f.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Garfield-%20Lasagna%20World%20Tour%20(USA).pdf',
     },
@@ -5706,7 +5706,7 @@ games_ntsc_u = {
         'id': 'SLUS21539',
         'title': 'Greg Hastings Tournament Paintball Max\'d',
         'icon0': 'https://images.launchbox-app.com/a251c573-d861-41f2-9947-82eaa3221904.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_f998da5e-7f5b-4535-bb47-8e51b5e2fe31.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Greg%20Hastings%20Tournament%20Paintball%20Max\'d%20(USA).pdf',
@@ -5866,8 +5866,8 @@ games_ntsc_u = {
     'SLUS21586': {
         'id': 'SLUS21586',
         'title': 'GUITAR HERO ENCORE - ROCKS THE 80\'S',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a821548e-6211-4df5-9610-7169206dbc6d.jpg',
+        'pic0': 'https://images.launchbox-app.com/6d9bc699-dd5c-4f5c-9026-06e3f0f612d5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Guitar%20Hero%20Encore-%20Rocks%20the%2080\'s%20(USA).pdf',
@@ -6179,7 +6179,7 @@ games_ntsc_u = {
     'SLUS20158': {
         'id': 'SLUS20158',
         'title': 'Heroes of Might and Magic - Quest for the DragonBone Staff',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d311c2e3-fe6c-4b28-9eb5-7bae9ca2ac8c.jpg',
         'pic0': 'https://images.launchbox-app.com/f0933b85-8478-4155-9775-bf3f7a0ee76a.png',
     #    'pic1': 
     #    'snd0': 
@@ -6198,7 +6198,7 @@ games_ntsc_u = {
         'id': 'SLUS20301',
         'title': 'HIDDEN INVASION',
         'icon0': 'https://images.launchbox-app.com/6ab003b2-5136-4788-9721-fbd5d8e62eaa.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/fc7d8969-2457-4bcc-9cd8-2026a8a03b16.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Hidden%20Invasion%20(USA).pdf',
@@ -6800,7 +6800,7 @@ games_ntsc_u = {
         'title': 'KAO THE KANGAROO - ROUND 2',
         'icon0': 'https://images.launchbox-app.com/ed55ccd0-5d8d-4316-8667-7e536bb57cc1.jpg',
         'pic0': 'https://images.launchbox-app.com/b2b77dc1-c7f3-42ce-b09a-b40ccdf1fa50.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/d89f705b-f402-43e1-88b9-4060a88d5d7f.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Kao%20The%20Kangaroo-%20Round%20Two%20(USA).pdf',
     },
@@ -6836,7 +6836,7 @@ games_ntsc_u = {
         'title': 'Karaoke Revolution Presents - American Idol',
         'icon0': 'https://images.launchbox-app.com/1f1e2cab-ea80-4691-8fb2-a07bfa4c1e7e.jpg',
         'pic0': 'https://images.launchbox-app.com/6f8f4762-b946-427a-9255-c7e8568b6e43.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_9eeb3dcb-58ed-41f6-ba61-078b0c8f8abb.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Karaoke%20Revolution%20Presents-%20American%20Idol%20(USA).pdf',
     },
@@ -7016,7 +7016,7 @@ games_ntsc_u = {
         'title': 'Knockout Kings 2001',
         'icon0': 'https://images.launchbox-app.com/809dec5f-ea99-4a56-bc82-03a93e82b51e.jpg',
         'pic0': 'https://images.launchbox-app.com/5c48f0ff-1808-4044-b831-291ed3a43faf.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/e037e269-7203-4a83-8a95-10cfca0e2120.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Knockout%20Kings%202001%20(USA).pdf',
     },
@@ -7025,7 +7025,7 @@ games_ntsc_u = {
         'title': 'Knockout Kings 2002',
         'icon0': 'https://images.launchbox-app.com/42ca78c3-af4b-4274-a441-00785d5c12d5.jpg',
         'pic0': 'https://images.launchbox-app.com/25a2bde2-5252-46a5-9103-78f0fb262ef9.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/93fe071c-18f1-4d81-b4e9-73b724a1e8ad.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Knockout%20Kings%202002%20(USA).pdf',
     },
@@ -7050,7 +7050,7 @@ games_ntsc_u = {
     'SLUS21557': {
         'id': 'SLUS21557',
         'title': 'Konami Kids Playground - Frogger Hop, Skip & Jumpin\' Fun',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/8785f5f4-ca3d-4a74-ac68-e954ad6943b9.jpg',
         'pic0': 'https://images.launchbox-app.com/r2_fe48e6f8-884f-4ea3-a0b4-9d782b1cc33b.png',
     #    'pic1': 
     #    'snd0': 
@@ -7151,7 +7151,7 @@ games_ntsc_u = {
         'title': 'LEGACY OF KAIN - BLOOD OMEN 2',
         'icon0': 'https://images.launchbox-app.com/19ae267b-f794-40ae-a24d-9c72f39b227a.jpg',
         'pic0': 'https://images.launchbox-app.com/c88f661a-71a2-4823-b7eb-75dfdd851b02.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/44d6737c-3c07-4d51-b449-159c191ad42d.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Legacy%20of%20Kain-%20Blood%20Omen%202%20(USA).pdf',
     },
@@ -7205,7 +7205,7 @@ games_ntsc_u = {
         'title': 'Legend of Wrestling',
         'icon0': 'https://images.launchbox-app.com/097c8e55-7066-47c3-a9c7-d82d5b6702bb.jpg',
         'pic0': 'https://images.launchbox-app.com/ca75cd2c-6a42-4c64-8341-3dcc3ac7a16f.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/0b1ca6ca-f0f0-4009-be68-b7ffb403e6f1.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Legends%20of%20Wrestling%20(USA).pdf',
     },
@@ -7267,7 +7267,7 @@ games_ntsc_u = {
         'id': 'SLUS20042',
         'title': 'LEGO RACERS 2',
         'icon0': 'https://images.launchbox-app.com/r2_64c5e00a-22de-4017-a240-34a7045af13d.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_38c57260-1c31-41ed-8588-72caae2de1cc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/LEGO%20Racers%202%20(USA).pdf',
@@ -7276,7 +7276,7 @@ games_ntsc_u = {
         'id': 'SLUS20456',
         'title': 'LEGO Soccer Mania',
         'icon0': 'https://images.launchbox-app.com/50439c94-5541-46e6-b5ce-ddf83f0dbc79.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/98039e7c-19be-4fe6-827e-ca9f87cd44e6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/LEGO%20Soccer%20Mania%20(USA).pdf',
@@ -7312,7 +7312,7 @@ games_ntsc_u = {
         'id': 'SLUS21078',
         'title': 'LEMONY SNICKET\'S - A SERIES OF UNFORTUNATE EVENTS',
         'icon0': 'https://images.launchbox-app.com/7500300b-6501-4c3d-95a9-c590ef925b06.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/830219f2-1454-40a0-b2e7-6407fcc0fccb.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Lemony%20Snicket\'s%20A%20Series%20of%20Unfortunate%20Events%20(USA).pdf',
@@ -7321,7 +7321,7 @@ games_ntsc_u = {
         'id': 'SLUS21309',
         'title': 'LET\'S RIDE - SILVER BUCKLE STABLES',
         'icon0': 'https://images.launchbox-app.com/70f90bc1-f68e-4d2b-ab1d-d2124569d33f.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/c8a37093-579e-4e6e-b0dd-ab5d0e1f5828.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Let\'s%20Ride-%20Silver%20Buckle%20Stables%20(USA).pdf',
@@ -7330,7 +7330,7 @@ games_ntsc_u = {
         'id': 'SLUS20386',
         'title': 'Lethal Skies - Elite Pilot - Team SW',
         'icon0': 'https://images.launchbox-app.com/5419c397-0be2-411c-a502-91bb2dab8418.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/f50c6755-213d-4972-b5b1-796bd822743d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Lethal%20Skies%20Elite%20Pilot-%20Team%20SW%20(USA).pdf',
@@ -7366,7 +7366,7 @@ games_ntsc_u = {
         'id': 'SLUS20853',
         'title': 'LOONEY TUNES - BACK IN ACTION',
         'icon0': 'https://images.launchbox-app.com/5b9bea21-1e3b-4078-acfe-b38d188828bc.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_ea778b49-fd06-4a36-96cf-78134569d805.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Looney%20Tunes-%20Back%20in%20Action%20(USA).pdf',
@@ -7375,7 +7375,7 @@ games_ntsc_u = {
         'id': 'SLUS20352',
         'title': 'LOONEY TUNES - SPACE RACE',
         'icon0': 'https://images.launchbox-app.com/300cc1b1-baf4-4dc8-84d1-37e131277cee.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_bf5425c6-eab3-4ac9-92ed-6207709609bc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Looney%20Tunes-%20Space%20Race%20(USA).pdf',
@@ -7384,7 +7384,7 @@ games_ntsc_u = {
         'id': 'SLUS20676',
         'title': 'Lowrider',
         'icon0': 'https://images.launchbox-app.com/abae05ee-bc9b-42cb-a9ff-9956056b50ff.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/3b21fdae-dabc-435b-b5d3-253110ae6d1a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Lowrider%20(USA).pdf',
@@ -7393,7 +7393,7 @@ games_ntsc_u = {
         'id': 'SLUS21401',
         'title': 'Lucinda Green\'s Equestrian Challenge',
         'icon0': 'https://images.launchbox-app.com/a5a07dc6-1188-4c82-9a20-4f78313c3982.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/a369a43e-f8dd-4812-a046-bc95d1456655.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Lucinda%20Green\'s%20Equestrian%20Challenge%20(USA).pdf',
@@ -7402,7 +7402,7 @@ games_ntsc_u = {
         'id': 'SLUS21553',
         'title': 'Lumines Plus',
         'icon0': 'https://images.launchbox-app.com/r2_111c13e1-25ba-4543-9c4a-10ae3a3e3478.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/2fbc6884-b58f-424f-a001-63d766ce0430.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Lumines%20Plus%20(USA).pdf',
@@ -7420,8 +7420,8 @@ games_ntsc_u = {
         'id': 'SLUS21703',
         'title': 'Luxor - Pharaoh\'s Challenge',
         'icon0': 'https://images.launchbox-app.com/0bc26462-d05a-4095-a689-00dcf98ea2bf.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/49695a48-1c1c-4931-bf20-a586cea6f82b.png',
+        'pic1': 'https://images.launchbox-app.com/dbff445e-d94a-442a-8c73-4e5eed97200a.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Luxor-%20Pharoah\'s%20Challenge%20(USA).pdf',
     },
@@ -7447,8 +7447,8 @@ games_ntsc_u = {
         'id': 'SLUS21213',
         'title': 'Madden NFL \'06',
         'icon0': 'https://images.launchbox-app.com/2ddda915-3dc0-4f98-9781-23f86b355011.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/f649d099-7dd3-4b3c-bed7-7fa540d02288.png',
+        'pic1': 'https://images.launchbox-app.com/e3392f04-6f7b-4ac2-85ea-76fe9b3f6865.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2006%20(USA).pdf',
     },
@@ -7457,7 +7457,7 @@ games_ntsc_u = {
         'title': 'Madden NFL \'07',
         'icon0': 'https://images.launchbox-app.com/57e481fd-f680-4f55-ad8a-ea6c2f2e9086.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/617862d6-ed30-4890-8bc7-5a4ed44cc06f.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2007%20(USA).pdf',
     },
@@ -7465,8 +7465,8 @@ games_ntsc_u = {
         'id': 'SLUS21477',
         'title': 'Madden NFL \'07 (Hall of Fame Edition)',
         'icon0': 'https://images.launchbox-app.com/2b84ef2d-569a-4a6f-b531-464ae93db272.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/3b1332de-07a5-48cf-8c1b-8b57aab4a2b1.png',
+        'pic1': 'https://images.launchbox-app.com/453f7c0f-f6c7-4158-a7ec-519761dcf9fd.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2007-%20Hall%20of%20Fame%20Edition%20(USA).pdf',
     },
@@ -7475,7 +7475,7 @@ games_ntsc_u = {
         'title': 'MADDEN NFL \'08',
         'icon0': 'https://images.launchbox-app.com/ad9eb75c-1cb9-4395-bdef-40e295d669d6.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/4d382820-94d5-4f83-b49c-0621deb402b2.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2008%20(USA).pdf',
     },
@@ -7484,7 +7484,7 @@ games_ntsc_u = {
         'title': 'MADDEN NFL \'08',
         'icon0': 'https://images.launchbox-app.com/ad9eb75c-1cb9-4395-bdef-40e295d669d6.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/4d382820-94d5-4f83-b49c-0621deb402b2.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2008%20(USA).pdf',
     },
@@ -7492,7 +7492,7 @@ games_ntsc_u = {
         'id': 'SLUS21770',
         'title': 'Madden NFL \'09',
         'icon0': 'https://images.launchbox-app.com/ddb7ab2f-b3ee-4327-a195-99ce4ac944ca.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/db58fe71-b5ae-4100-83c0-19c51871ea69.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2009%20(USA).pdf',
@@ -7502,7 +7502,7 @@ games_ntsc_u = {
         'title': 'Madden NFL \'10',
         'icon0': 'https://images.launchbox-app.com/7524ab24-1264-4ab3-9183-60ae876c2d70.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/7de03a72-2b6a-4196-96b6-00648c086af0.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2010%20(USA).pdf',
     },
@@ -7510,8 +7510,8 @@ games_ntsc_u = {
         'id': 'SLUS21937',
         'title': 'Madden NFL \'11',
         'icon0': 'https://images.launchbox-app.com/e17c6c7e-6d44-45b3-8bbf-0498ea9571d6.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/48de8695-6aa9-4664-8c4e-165088c56210.png',
+        'pic1': 'https://images.launchbox-app.com/7d01e75e-59bf-4dcf-82f2-cd85861e68c1.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2011%20(USA).pdf',
     },
@@ -7520,7 +7520,7 @@ games_ntsc_u = {
         'title': 'Madden NFL \'12',
         'icon0': 'https://images.launchbox-app.com/9e007598-c1df-4c88-b2d4-4f450b1ff29e.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/329a1931-2f83-4b30-b7ae-f44d404dfea5.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%2012%20(USA).pdf',
     },
@@ -7528,8 +7528,8 @@ games_ntsc_u = {
         'id': 'SLUS20093',
         'title': 'Madden NFL 2001',
         'icon0': 'https://images.launchbox-app.com/12644129-69cf-45b1-9390-c6eb4dfa7674.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/3037f6d1-787c-47eb-855d-945186f19331.png',
+        'pic1': 'https://images.launchbox-app.com/e2a8ff4d-9b57-4f17-9c84-6dbce207b8af.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%202001%20(USA).pdf',
     },
@@ -7537,7 +7537,7 @@ games_ntsc_u = {
         'id': 'SLUS20263',
         'title': 'Madden NFL 2002',
         'icon0': 'https://images.launchbox-app.com/050a8205-d240-43d5-b9c1-cf3b1fb8521b.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/478adc2b-607d-4c3a-9259-7893f7bca1c9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%202002%20(USA).pdf',
@@ -7546,7 +7546,7 @@ games_ntsc_u = {
         'id': 'SLUS20529',
         'title': 'Madden NFL 2003',
         'icon0': 'https://images.launchbox-app.com/502393ee-f238-417a-9551-d821feeb7991.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/2d19ae8a-a124-4a96-9606-ce14bef22427.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%202003%20(USA).pdf',
@@ -7555,8 +7555,8 @@ games_ntsc_u = {
         'id': 'SLUS20752',
         'title': 'Madden NFL 2004',
         'icon0': 'https://images.launchbox-app.com/196d3daa-e907-4f2e-aee4-bfd44fdfe838.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/77fa0009-d44e-4fdb-853e-88bf174b4df9.png',
+        'pic1': 'https://images.launchbox-app.com/19357cb2-8760-45d6-8054-ec89dc2ea6dd.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%202004%20(USA).pdf',
     },
@@ -7564,7 +7564,7 @@ games_ntsc_u = {
         'id': 'SLUS21000',
         'title': 'Madden NFL 2005',
         'icon0': 'https://images.launchbox-app.com/a2514524-b3f3-468d-afe2-5ea41c0648ad.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/9156e512-3a38-43ae-90f6-b901c67ed39e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Madden%20NFL%202005%20(USA).pdf',
@@ -7609,7 +7609,7 @@ games_ntsc_u = {
         'id': 'SLUS20609',
         'title': 'Magix Music Maker',
         'icon0': 'https://images.launchbox-app.com/731bcae8-cd61-4488-8541-086ede918b51.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/0dea9e91-a5d5-48db-b3aa-0dd8f6f81f58.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MAGIX%20Music%20Maker%20(USA).pdf',
@@ -7636,7 +7636,7 @@ games_ntsc_u = {
         'id': 'SLUS21035',
         'title': 'Major League Baseball 2K5',
         'icon0': 'https://images.launchbox-app.com/494d0fb6-7b42-4bd9-a62a-7b315afb1fbe.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_ef195427-b571-4386-ad44-8b68a9adf683.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K5%20(USA).pdf',
@@ -7644,8 +7644,8 @@ games_ntsc_u = {
     'SLUS21324': {
         'id': 'SLUS21324',
         'title': 'Major League Baseball 2K5 (World Series Edition)',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/937191f3-3223-46dc-8461-ae45d3bb98f7.jpg',
+        'pic0': 'https://images.launchbox-app.com/d58a6d10-32e5-4642-bd2c-9ee1b96defe9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K5-%20World%20Series%20Edition%20(USA).pdf',
@@ -7654,7 +7654,7 @@ games_ntsc_u = {
         'id': 'SLUS21235',
         'title': 'Major League Baseball 2K6',
         'icon0': 'https://images.launchbox-app.com/963a8779-efce-420a-b3bd-900db11627fe.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/767c0c76-387e-4da9-897c-bfa647b9a54b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K6%20(USA).pdf',
@@ -7672,7 +7672,7 @@ games_ntsc_u = {
         'id': 'SLUS21729',
         'title': 'Major League Baseball 2K8',
         'icon0': 'https://images.launchbox-app.com/fafb0fb4-7d5a-4182-9ddc-a5f90c1a8b20.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/4e112a79-94c6-4f9d-afe2-85459acedf9e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K8%20(USA).pdf',
@@ -7681,7 +7681,7 @@ games_ntsc_u = {
         'id': 'SLUS21871',
         'title': 'Major League Baseball 2K9',
         'icon0': 'https://images.launchbox-app.com/d6424f67-39c9-43fa-aa11-f51ee4fd4967.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/b66e6129-8216-4111-ad81-4be474d5cf52.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K9%20(USA).pdf',
@@ -7691,7 +7691,7 @@ games_ntsc_u = {
         'title': 'Major League Baseball 2K10',
         'icon0': 'https://images.launchbox-app.com/f7f5dc8e-e679-4bea-b2a2-9bc34a3d4bc7.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_afd29252-a666-48f5-a391-7e7d5b74dd83.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K10%20(USA).pdf',
     },
@@ -7700,7 +7700,7 @@ games_ntsc_u = {
         'title': 'Major League Baseball 2K11',
         'icon0': 'https://images.launchbox-app.com/a2586297-71b9-4695-b6ae-9fa09a854483.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_a4ebc52f-129c-49b2-b0d9-4b28393c7695.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K11%20(USA).pdf',
     },
@@ -7709,7 +7709,7 @@ games_ntsc_u = {
         'title': 'Major League Baseball 2K12',
         'icon0': 'https://images.launchbox-app.com/bb2ad08e-0d7f-4482-8fe7-0607ec8fbe2d.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_10d36e9a-d314-4170-93fa-d163a3ee6b64.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Major%20League%20Baseball%202K12%20(USA).pdf',
     },
@@ -7717,7 +7717,7 @@ games_ntsc_u = {
         'id': 'SLUS21170',
         'title': 'MAKAI KINGDOM - CHRONICLES OF THE SACRED TOME',
         'icon0': 'https://images.launchbox-app.com/dc50d466-42cd-4dd6-aa90-26b09221051c.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/af0e3b36-0cd3-4551-99a9-9799e1f3c4e7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Makai%20Kingdom-%20Chronicles%20of%20the%20Sacred%20Tome%20(USA).pdf',
@@ -7771,7 +7771,7 @@ games_ntsc_u = {
         'id': 'SLUS21032',
         'title': 'MARC ECKO\'S GETTING UP - CONTENT UNDER PRESSURE',
         'icon0': 'https://images.launchbox-app.com/6e629326-6b0d-450a-b7b8-e59f9fd16a02.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/819e26ae-deab-48d5-835a-a2263a91c138.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Marc%20Ecko\'s%20Getting%20Up-%20Contents%20Under%20Pressure%20(USA).pdf',
@@ -7780,7 +7780,7 @@ games_ntsc_u = {
         'id': 'SLUS21294',
         'title': 'MARC ECKO\'S GETTING UP - CONTENT UNDER PRESSURE',
         'icon0': 'https://images.launchbox-app.com/6e629326-6b0d-450a-b7b8-e59f9fd16a02.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/819e26ae-deab-48d5-835a-a2263a91c138.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Marc%20Ecko\'s%20Getting%20Up-%20Contents%20Under%20Pressure%20(USA).pdf',
@@ -7789,7 +7789,7 @@ games_ntsc_u = {
         'id': 'SLUS20646',
         'title': 'Mark Davis Pro Bass Challenge',
         'icon0': 'https://images.launchbox-app.com/8b2378f7-0fd1-49e1-8139-c4556ba6eeca.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/4b69ae99-1a59-48cd-8740-355942404990.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mark%20Davis%20Pro%20Bass%20Challenge%20(USA).pdf',
@@ -7852,7 +7852,7 @@ games_ntsc_u = {
         'id': 'SLUS20335',
         'title': 'MAT HOFFMAN\'S PRO BMX 2',
         'icon0': 'https://images.launchbox-app.com/57846e5d-65ea-460b-bce3-e410875f53f9.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/5ce001a9-50cd-4867-aa92-f7cc2e6f7634.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mat%20Hoffman\'s%20Pro%20BMX%202%20(USA).pdf',
@@ -7897,7 +7897,7 @@ games_ntsc_u = {
         'id': 'SLUS20657',
         'title': 'MCFARLANE\'S EVIL PROPHECY',
         'icon0': 'https://images.launchbox-app.com/89580f32-0639-4ad2-8dfa-9bf5301323b6.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/75c970aa-7f5b-4b32-8d30-7acb2fe3bdb1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/McFarlane\'s%20Evil%20Prophecy%20(USA).pdf',
@@ -7996,7 +7996,7 @@ games_ntsc_u = {
         'id': 'SLUS20373',
         'title': 'MEN IN BLACK II - ALIEN ESCAPE',
         'icon0': 'https://images.launchbox-app.com/670c6a8e-2a26-48cf-baf1-a68a239806e2.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ef644ab2-bf3f-40f3-a5d8-6ca3e91dab2b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Men%20In%20Black%20II-%20Alien%20Escape%20(USA).pdf',
@@ -8023,7 +8023,7 @@ games_ntsc_u = {
         'id': 'SLUS21548',
         'title': 'MERCURY MELTDOWN REMIX',
         'icon0': 'https://images.launchbox-app.com/b0397f4a-9e27-4143-afc8-fcc17ead1b48.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/bceadc48-fe9b-4243-b4f3-47513231128d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mercury%20Meltdown%20Remix%20(USA).pdf',
@@ -8131,7 +8131,7 @@ games_ntsc_u = {
         'id': 'SLUS20377',
         'title': 'METROPOLISMANIA',
         'icon0': 'https://images.launchbox-app.com/3e75a8a1-1377-4c8e-b652-0341348cc6cc.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/b7154c92-0a7b-4a26-8d54-d801fd427917.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MetropolisMania%20(USA).pdf',
@@ -8140,7 +8140,7 @@ games_ntsc_u = {
         'id': 'SLUS21606',
         'title': 'Metropolismania 2',
         'icon0': 'https://images.launchbox-app.com/0d60da64-4573-453a-9e8a-90f686f68d19.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/2d75e04e-77f1-4ada-a08b-91265a399017.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MetropolisMania%202%20(USA).pdf',
@@ -8149,7 +8149,7 @@ games_ntsc_u = {
         'id': 'SLUS20472',
         'title': 'MICRO MACHINES',
         'icon0': 'https://images.launchbox-app.com/55a48af2-53dc-49d8-89bb-28c19cca9707.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/c2be1ad1-1169-4d6f-9768-a7b0c0f2cc9f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Micro%20Machines%20(USA).pdf',
@@ -8158,7 +8158,7 @@ games_ntsc_u = {
         'id': 'SLUS21402',
         'title': 'MICRO MACHINES V4',
         'icon0': 'https://images.launchbox-app.com/c9417b72-9f8a-4013-b373-d27efd9327fc.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/93f3bc89-d2ce-4c5b-8e4e-5ffa7ff6957e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Micro%20Machines%20V4%20(USA).pdf',
@@ -8212,7 +8212,7 @@ games_ntsc_u = {
         'id': 'SLUS20997',
         'title': 'Midway Arcade Treasures 2',
         'icon0': 'https://images.launchbox-app.com/r2_bd32ae2e-a117-485f-81c0-0e89e4d76bf0.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/923dfc84-31ce-4b1a-a6c0-8de01516a1ef.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Midway%20Arcade%20Treasures%202%20(USA).pdf',
@@ -8221,7 +8221,7 @@ games_ntsc_u = {
         'id': 'SLUS21094',
         'title': 'Midway Arcade Treasures 3',
         'icon0': 'https://images.launchbox-app.com/530cd294-4d9c-4087-ba7c-7f30a3b1d1f7.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/d2428386-5ddf-4888-8c06-ec56b35c514c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Midway%20Arcade%20Treasures%203%20(USA).pdf',
@@ -8230,7 +8230,7 @@ games_ntsc_u = {
         'id': 'SLUS20345',
         'title': 'Mike Tyson - Heavyweight Boxing',
         'icon0': 'https://images.launchbox-app.com/fc13c642-a75c-4f98-af88-b82719b94825.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/18c672bc-f405-47bb-ba09-01c768d84d49.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mike%20Tyson%20Heavyweight%20Boxing%20(USA).pdf',
@@ -8266,7 +8266,7 @@ games_ntsc_u = {
         'id': 'SCUS97500',
         'title': 'MLB \'06 - The Show',
         'icon0': 'https://images.launchbox-app.com/a5070e5f-46d7-4e08-b331-1cfa774d9f72.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_5f63c75f-4050-40b8-9934-1c216b04b538.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%2006-%20The%20Show%20(USA).pdf',
@@ -8275,7 +8275,7 @@ games_ntsc_u = {
         'id': 'SCUS97556',
         'title': 'MLB \'07 - The Show',
         'icon0': 'https://images.launchbox-app.com/ad313b30-7f52-4a46-b6e0-7c2f06dfd31a.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_fdcea30c-49e5-4e94-9f69-964704e23853.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%2007-%20The%20Show%20(USA).pdf',
@@ -8284,7 +8284,7 @@ games_ntsc_u = {
         'id': 'SCUS97583',
         'title': 'MLB \'08 - The Show',
         'icon0': 'https://images.launchbox-app.com/d59bbd22-baf8-4c76-9460-614f89015188.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_88198cd3-375d-404b-a04b-b5aaa83cc4b1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%2008-%20The%20Show%20(USA).pdf',
@@ -8293,7 +8293,7 @@ games_ntsc_u = {
         'id': 'SCUS97644',
         'title': 'MLB \'09 - The Show',
         'icon0': 'https://images.launchbox-app.com/a0e94f0f-5b00-444d-b83e-9a8c1cb6aa20.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_7fae0d42-70a9-4f07-b504-57026430e778.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%2009-%20The%20Show%20(USA).pdf',
@@ -8302,7 +8302,7 @@ games_ntsc_u = {
         'id': 'SCUS97653',
         'title': 'MLB \'10 - The Show',
         'icon0': 'https://images.launchbox-app.com/f03088d8-9b80-4b68-9b1f-408ce33b030a.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_532c0457-b7fa-4759-911f-1983ff5b7cf2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%2010-%20The%20Show%20(USA).pdf',
@@ -8312,7 +8312,7 @@ games_ntsc_u = {
         'title': 'MLB \'11 - The Show',
         'icon0': 'https://images.launchbox-app.com/cb68f299-d143-4f74-a40d-5ec6eae95f60.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_a71260a2-2a81-4361-9592-3dcdf3805fd5.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%2011-%20The%20Show%20(USA).pdf',
     },
@@ -8320,8 +8320,8 @@ games_ntsc_u = {
         'id': 'SCUS97256',
         'title': 'MLB 2004',
         'icon0': 'https://images.launchbox-app.com/662c478e-4347-435f-8163-8dc9e6cc4c16.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/86e6c73f-6723-4ad3-96ce-1296c02ca9d7.png',
+        'pic1': 'https://images.launchbox-app.com/ffcbfb93-aa4d-423d-a5b4-9fc1b2c104c7.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%202004%20(USA).pdf',
     },
@@ -8329,7 +8329,7 @@ games_ntsc_u = {
         'id': 'SCUS97326',
         'title': 'MLB 2005',
         'icon0': 'https://images.launchbox-app.com/96d8b10b-23c9-43c0-9756-ca89719b517c.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/f26e76af-4a91-49e9-8bda-9201afe678e8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%202005%20(USA).pdf',
@@ -8338,8 +8338,8 @@ games_ntsc_u = {
         'id': 'SCUS97347',
         'title': 'MLB 2006',
         'icon0': 'https://images.launchbox-app.com/8710a5d0-a5db-45bd-a235-4d9f10ee63ea.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/d260985e-9ab9-483e-9aa5-2b83540b191a.png',
+        'pic1': 'https://images.launchbox-app.com/b28da7ac-1bde-4cfd-ae73-a14b7c5d19df.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%202006%20(USA).pdf',
     },
@@ -8365,7 +8365,7 @@ games_ntsc_u = {
         'id': 'SLUS20889',
         'title': 'MLB Slugfest - Loaded',
         'icon0': 'https://images.launchbox-app.com/a26aab12-8dfc-409b-ad4d-b1185de58651.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/8818684c-9cea-4ba2-a026-52caf34c3ec9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%20SlugFest-%20Loaded%20(USA).pdf',
@@ -8374,7 +8374,7 @@ games_ntsc_u = {
         'id': 'SLUS20049',
         'title': 'MLB Slugfest 2003',
         'icon0': 'https://images.launchbox-app.com/2a642dd4-1cc3-401a-ad17-dfd1745025ae.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/c2101c32-9868-42a7-9490-0eeaad3276fa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%20SlugFest%2020-03%20(USA).pdf',
@@ -8383,7 +8383,7 @@ games_ntsc_u = {
         'id': 'SLUS20618',
         'title': 'MLB Slugfest 2004',
         'icon0': 'https://images.launchbox-app.com/78c5e58d-9e25-4780-a112-cdb6b61d601f.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/95cdebc4-6d60-4ed7-ade1-4ac2b8347575.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%20SlugFest%2020-04%20(USA).pdf',
@@ -8392,7 +8392,7 @@ games_ntsc_u = {
         'id': 'SLUS21342',
         'title': 'MLB Slugfest 2006',
         'icon0': 'https://images.launchbox-app.com/a4bf9e9b-2b71-449e-ac6b-b0c544259682.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/e06b3ed1-11f5-4ca1-bbab-8c1e56c562bf.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MLB%20SlugFest%202006%20(USA).pdf',
@@ -8401,7 +8401,7 @@ games_ntsc_u = {
         'id': 'SLUS20608',
         'title': 'Mobil Light Force 2',
         'icon0': 'https://images.launchbox-app.com/61d84c7b-c608-48ad-b429-414775bbb5ea.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/26ad85b5-78b4-4f11-9c34-3904bbf66b93.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mobile%20Light%20Force%202%20(USA).pdf',
@@ -8410,7 +8410,7 @@ games_ntsc_u = {
         'id': 'SLUS20740',
         'title': 'Mobile Suit Gundam - Encounters in Space',
         'icon0': 'https://images.launchbox-app.com/b2dde641-dd91-4857-a8a5-0d267a85bfee.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/cb51c771-2beb-4bf9-98ef-a833c64548a6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mobile%20Suit%20Gundam-%20Encounters%20in%20Space%20(USA).pdf',
@@ -8428,7 +8428,7 @@ games_ntsc_u = {
         'id': 'SLUS20821',
         'title': 'Mobile Suit Gundam - Gundam vs. Zeta Gundam',
         'icon0': 'https://images.launchbox-app.com/20061d9b-c469-4e98-9f38-a8b3fd2e2956.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/e64f150c-5722-4a1f-8164-dc69d167f263.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mobile%20Suit%20Gundam-%20Gundam%20vs.%20Zeta%20Gundam%20(USA).pdf',
@@ -8455,7 +8455,7 @@ games_ntsc_u = {
         'id': 'SLUS21140',
         'title': 'Mobile Suit Gundam Seed - Never Ending Tomorrow',
         'icon0': 'https://images.launchbox-app.com/6a05c478-dff5-4090-8f4c-6d5a84293040.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/c50326c7-a445-4959-9d80-1d70cf52edd8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mobile%20Suit%20Gundam%20SEED-%20Never%20Ending%20Tomorrow%20(USA).pdf',
@@ -8464,7 +8464,7 @@ games_ntsc_u = {
         'id': 'SLUS20741',
         'title': 'Mojo!',
         'icon0': 'https://images.launchbox-app.com/f2258987-e140-454d-b331-66772c1a59fe.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/26702e7c-94a5-4c63-8e87-ce496d99c92a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mojo!%20(USA).pdf',
@@ -8473,7 +8473,7 @@ games_ntsc_u = {
         'id': 'SLUS21753',
         'title': 'Monopoly',
         'icon0': 'https://images.launchbox-app.com/r2_45c70fed-1f50-4e62-a2a2-752db97ce74a.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/36ff22c3-5599-413f-a417-617700992a88.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monopoly%20(USA).pdf',
@@ -8491,7 +8491,7 @@ games_ntsc_u = {
         'id': 'SLUS20796',
         'title': 'Monster 4x4 - Masters of Metal',
         'icon0': 'https://images.launchbox-app.com/70e039f6-f25d-48fa-92e4-3d635a5c5d46.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/3832df37-337f-4c91-87ec-06e86905da6c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%204x4-%20Masters%20of%20Metal%20(USA).pdf',
@@ -8509,8 +8509,8 @@ games_ntsc_u = {
         'id': 'SLUS20896',
         'title': 'MONSTER HUNTER',
         'icon0': 'https://images.launchbox-app.com/a916089c-28da-4107-b303-fd62ad8e308d.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/0a6112fe-65a6-441d-83a4-fa1b3a0cb2ca.png',
+        'pic1': 'https://images.launchbox-app.com/2c46a36a-53c3-456a-9b14-8261307c575e.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%20Hunter%20(USA).pdf',
     },
@@ -8518,8 +8518,8 @@ games_ntsc_u = {
         'id': 'SLUS21635',
         'title': 'Monster Jam',
         'icon0': 'https://images.launchbox-app.com/8eee11e2-0f77-4d7d-bafd-f96e8c3e22f2.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/2d862ec9-ffab-4e39-9464-63e34e405097.png',
+        'pic1': 'https://images.launchbox-app.com/74831aa6-cd85-46eb-8b34-61dccbb334e0.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%20Jam%20(USA).pdf',
     },
@@ -8527,7 +8527,7 @@ games_ntsc_u = {
         'id': 'SLUS20186',
         'title': 'Monster Jam - Maximum Destruction',
         'icon0': 'https://images.launchbox-app.com/17c7bf60-a237-4773-b72e-8cae51359ad4.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/9bfbbb15-1949-4a65-93b1-a58751dcf952.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%20Jam-%20Maximum%20Destruction%20(USA).pdf',
@@ -8536,7 +8536,7 @@ games_ntsc_u = {
         'id': 'SLUS21807',
         'title': 'Monster Jam - Urban Assault',
         'icon0': 'https://images.launchbox-app.com/357c5614-6f9e-4fb8-b7ca-a2e59a7e997b.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/d650dd10-1a1b-4d11-a22b-9a901e5e48f6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%20Jam-%20Urban%20Assault%20(USA).pdf',
@@ -8554,8 +8554,8 @@ games_ntsc_u = {
         'id': 'SLUS20190',
         'title': 'MONSTER RANCHER 3',
         'icon0': 'https://images.launchbox-app.com/8a4d395a-891e-4d11-88aa-d5c1a2aa9133.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/r2_9e44f37c-95ec-4f7e-8f8e-d766ce5340a1.png',
+        'pic1': 'https://images.launchbox-app.com/10ad4798-25f6-4b81-bcdb-9d66bfd13729.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%20Rancher%203%20(USA).pdf',
     },
@@ -8572,7 +8572,7 @@ games_ntsc_u = {
         'id': 'SLUS21330',
         'title': 'Monster Rancher EVO',
         'icon0': 'https://images.launchbox-app.com/a2ad2c6a-075c-412d-88ff-1ae7748ab832.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/3d4a198d-824f-4b2c-82f6-87e5961660ca.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Monster%20Rancher%20EVO%20(USA).pdf',
@@ -8635,7 +8635,7 @@ games_ntsc_u = {
         'id': 'SLUS21229',
         'title': 'Motocross Mania 3',
         'icon0': 'https://images.launchbox-app.com/9fb218c9-e577-446e-be9a-3980cf01595c.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/8de72d8c-d4e4-478b-9963-eed90fd0409d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Motocross%20Mania%203%20(USA).pdf',
@@ -8644,7 +8644,7 @@ games_ntsc_u = {
         'id': 'SLUS20058',
         'title': 'MOTOGP',
         'icon0': 'https://images.launchbox-app.com/a22c02e4-b324-41f7-97c1-87cbe2c34a2e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/526f5129-d9f6-4008-a53d-8a0ffdd1b6cc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MotoGP%20(USA).pdf',
@@ -8662,7 +8662,7 @@ games_ntsc_u = {
         'id': 'SLUS20625',
         'title': 'MOTOGP 3',
         'icon0': 'https://images.launchbox-app.com/24601648-bbc2-42ed-bcca-8c74885399a5.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/25d4cd5d-d542-4904-9dc8-a4564133a24f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MotoGP%203%20(USA).pdf',
@@ -8671,7 +8671,7 @@ games_ntsc_u = {
         'id': 'SLUS21159',
         'title': 'MotoGP 4',
         'icon0': 'https://images.launchbox-app.com/eaa1a1e4-6dea-48b2-bde6-0918f2cf42ba.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/0ebe171a-702c-43f4-8111-712dc966f605.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MotoGP%204%20(USA).pdf',
@@ -8680,7 +8680,7 @@ games_ntsc_u = {
         'id': 'SLUS21688',
         'title': 'MOTOGP 07',
         'icon0': 'https://images.launchbox-app.com/b6bd64db-b1ac-4c17-98a7-312b7a55475e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/025f8289-e1a2-4273-9320-33463466b0ab.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MotoGP%2007%20(USA).pdf',
@@ -8689,7 +8689,7 @@ games_ntsc_u = {
         'id': 'SLUS21811',
         'title': 'MotoGP 08',
         'icon0': 'https://images.launchbox-app.com/5a05041e-670f-475a-ba52-33826c46d6f3.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/fbb5d3ed-632d-47ee-9460-cdbd71fcf53e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MotoGP%2008%20(USA).pdf',
@@ -8698,7 +8698,7 @@ games_ntsc_u = {
         'id': 'SLUS20171',
         'title': 'Motor Mayhem - Vehicular Combat League',
         'icon0': 'https://images.launchbox-app.com/2450114d-8d04-430e-b15a-479f497ef42b.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/50ecc146-8495-4029-93bd-c6f2ed32c7e1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Motor%20Mayhem-%20Vehicular%20Combat%20League%20(USA).pdf',
@@ -8716,7 +8716,7 @@ games_ntsc_u = {
         'id': 'SLUS21666',
         'title': 'MOUNTAIN BIKE ADRENALINE',
         'icon0': 'https://images.launchbox-app.com/66780251-57f4-4e8b-8e2c-39bb91be1bcc.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/70daa1b2-2c63-4a3a-b08e-5bf8145a3224.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mountain%20Bike%20Adrenaline%20(USA).pdf',
@@ -8725,7 +8725,7 @@ games_ntsc_u = {
         'id': 'SLUS21270',
         'title': 'MS SAGA - A NEW DAWN',
         'icon0': 'https://images.launchbox-app.com/6f5772c2-0391-4f8e-a43e-ff3f72022f5e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/bdce9e84-d918-412c-9247-bcfba3ef5aaa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MS%20Saga-%20A%20New%20Dawn%20(USA).pdf',
@@ -8734,7 +8734,7 @@ games_ntsc_u = {
         'id': 'SLUS20222',
         'title': 'MTV - Music Generator 2',
         'icon0': 'https://images.launchbox-app.com/c9c58071-fd55-4c75-af1f-8a4b0e1d1ed8.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/95157042-13dc-4921-ab54-16cc71c515c2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MTV%20Music%20Generator%202%20(USA).pdf',
@@ -8752,7 +8752,7 @@ games_ntsc_u = {
         'id': 'SLUS21580',
         'title': 'MTV - Pimp my Ride',
         'icon0': 'https://images.launchbox-app.com/14034e22-2d59-4447-8a99-3186a8f89303.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/6603feee-79cb-43ac-91f6-a5e2115e6b8a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pimp%20My%20Ride%20(MTV\'s)%20(USA).pdf',
@@ -8770,7 +8770,7 @@ games_ntsc_u = {
         'id': 'SLUS20604',
         'title': 'MTV\'S Celebrity Deathmatch',
         'icon0': 'https://images.launchbox-app.com/803c1831-36aa-4513-8856-e175014474f0.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/31af6e33-a751-4068-b584-0031ea89207f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MTV\'s%20Celebrity%20Deathmatch%20(USA).pdf',
@@ -8788,7 +8788,7 @@ games_ntsc_u = {
         'id': 'SLUS20635',
         'title': 'MUPPETS PARTY CRUISE',
         'icon0': 'https://images.launchbox-app.com/e64acc7e-314c-45ae-a4b0-639743369f9e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/bb33d361-de8e-4c69-8972-7034cf49b0a5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Muppets%20Party%20Cruise%20(USA).pdf',
@@ -8824,7 +8824,7 @@ games_ntsc_u = {
         'id': 'SLUS20650',
         'title': 'MVP Baseball 2003',
         'icon0': 'https://images.launchbox-app.com/0a403bd9-1032-4c16-b2ed-9694c3cc036c.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_7103e530-167f-47ca-b9e3-310367739f36.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MVP%20Baseball%202003%20(USA).pdf',
@@ -8833,7 +8833,7 @@ games_ntsc_u = {
         'id': 'SLUS20868',
         'title': 'MVP Baseball 2004',
         'icon0': 'https://images.launchbox-app.com/e3b98af4-c884-4fd1-ba3a-b69c1a247352.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_e0ea5f2b-97ad-4492-8c51-89196bbaa0b6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MVP%20Baseball%202004%20(USA).pdf',
@@ -8842,7 +8842,7 @@ games_ntsc_u = {
         'id': 'SLUS21135',
         'title': 'MVP Baseball 2005',
         'icon0': 'https://images.launchbox-app.com/5c6d6b09-ede6-4f4b-8b24-57ff49e4cb72.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_ae8d7a12-4c7d-4a98-83bc-3961d0bc90e7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MVP%20Baseball%202005%20(USA).pdf',
@@ -8851,7 +8851,7 @@ games_ntsc_u = {
         'id': 'SLUS20072',
         'title': 'MX 2002 featuring Ricky Carmichael',
         'icon0': 'https://images.launchbox-app.com/7e170772-17ac-4dd2-9d41-41fa76ed4dcb.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_5007521c-feb8-4f14-bb3d-ac7f6406805b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MX%202002%20featuring%20Ricky%20Carmichael%20(USA).pdf',
@@ -8860,7 +8860,7 @@ games_ntsc_u = {
         'id': 'SLUS20234',
         'title': 'MX Rider',
         'icon0': 'https://images.launchbox-app.com/c1d09c26-3548-4746-a498-6fd2ecac5437.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_f78b5e47-91a6-4f20-b107-85123adee37d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MX%20Rider%20(USA).pdf',
@@ -8878,7 +8878,7 @@ games_ntsc_u = {
         'id': 'SLUS20767',
         'title': 'MX Unleashed',
         'icon0': 'https://images.launchbox-app.com/56e862bf-3408-4cee-9f0e-a70ff4ce325f.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ad070f9d-ba35-4c8e-884d-9d8b14435fcc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MX%20Unleashed%20(USA).pdf',
@@ -8896,7 +8896,7 @@ games_ntsc_u = {
         'id': 'SLUS21701',
         'title': 'MX vs. ATV - Untamed',
         'icon0': 'https://images.launchbox-app.com/1753172d-6ca9-4243-a3be-78419088e923.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/295b7922-19c7-49c3-a80e-4b7832805819.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MX%20vs.%20ATV%20Untamed%20(USA).pdf',
@@ -8905,7 +8905,7 @@ games_ntsc_u = {
         'id': 'SLUS21097',
         'title': 'MX World Tour featuring Jamie Little',
         'icon0': 'https://images.launchbox-app.com/2c57c80c-879f-4bdc-bc8e-192fd387324d.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/beb20310-eaf0-4526-b7b6-efadd8b7bc36.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/MX%20World%20Tour%20featuring%20Jamie%20Little%20(USA).pdf',
@@ -8914,7 +8914,7 @@ games_ntsc_u = {
         'id': 'SCUS97212',
         'title': 'My Street',
         'icon0': 'https://images.launchbox-app.com/bb0358e6-ba97-446a-ac1d-7cca83aa29a8.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/cb4f000f-d974-438c-a53b-beb18c7f8b63.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/My%20Street%20(USA).pdf',
@@ -8941,7 +8941,7 @@ games_ntsc_u = {
         'id': 'SLUS20273',
         'title': 'Namco Museum',
         'icon0': 'https://images.launchbox-app.com/93e0d214-591a-4e9b-9cd8-e1328e4affbf.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/12b50c49-9c4e-4629-b232-0e2769684b05.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Namco%20Museum%20(USA).pdf',
@@ -8995,8 +8995,8 @@ games_ntsc_u = {
         'id': 'SLUS21727',
         'title': 'Naruto - Ultimate Ninja 3',
         'icon0': 'https://images.launchbox-app.com/d8c6fe52-f5a7-471d-9fbe-69e2d871c808.png',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/39756c28-5087-4984-a65a-8005872e9a57.png',
+        'pic1': 'https://images.launchbox-app.com/9c560039-52dd-41c5-a27e-bd7c5f55569a.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naruto%20(Shonen%20Jump)-%20Ultimate%20Ninja%203%20(USA).pdf',
     },
@@ -9004,7 +9004,7 @@ games_ntsc_u = {
         'id': 'SLUS21498',
         'title': 'NARUTO - UZUMAKI CHRONICLES',
         'icon0': 'https://images.launchbox-app.com/58125cb8-baa8-4089-a8a7-6fe86bac66fc.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/0516de50-b33c-405d-aa25-7e22bec542df.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naruto%20(Shonen%20Jump)-%20Uzumaki%20Chronicles%20(USA).pdf',
@@ -9013,7 +9013,7 @@ games_ntsc_u = {
         'id': 'SLUS21594',
         'title': 'Naruto - Uzumaki Chronicles 2',
         'icon0': 'https://images.launchbox-app.com/7d22b4a3-556c-4e84-b9c8-13c4ca09eb3d.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/7cdf2204-2e93-4706-a72a-65ed5b6b73d5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naruto%20(Shonen%20Jump)-%20Uzumaki%20Chronicles%202%20(USA).pdf',
@@ -9022,7 +9022,7 @@ games_ntsc_u = {
         'id': 'SLUS21862',
         'title': 'Naruto Shippuden - Ultimate Ninja 4',
         'icon0': 'https://images.launchbox-app.com/f86e736b-666c-4065-82ec-4b9428c7c82a.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/bfa54da3-ddef-4e69-aa84-d6a0ea2ae589.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naruto%20Shippuden%20(Shonen%20Jump)-%20Ultimate%20Ninja%204%20(USA).pdf',
@@ -9031,7 +9031,7 @@ games_ntsc_u = {
         'id': 'SLUS20441',
         'title': 'NASCAR - Dirt to Daytona',
         'icon0': 'https://images.launchbox-app.com/aa346003-2c40-4a2b-aa44-0f87fdbfb567.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/92a3eb57-861e-4675-8b71-a45aaa8839e0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%20Dirt%20to%20Daytona%20(USA).pdf',
@@ -9040,7 +9040,7 @@ games_ntsc_u = {
         'id': 'SLUS20176',
         'title': 'NASCAR - Heat 2002',
         'icon0': 'https://images.launchbox-app.com/fa4996f8-5f0f-4ce8-86f9-577bff4dd233.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/52dabb1e-c671-4b41-8e90-e58d272bc7ec.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%20Heat%202002%20(USA).pdf',
@@ -9049,7 +9049,7 @@ games_ntsc_u = {
         'id': 'SLUS20266',
         'title': 'NASCAR - Thunder 2002',
         'icon0': 'https://images.launchbox-app.com/6f616faf-2812-4faf-941c-2b10721d9f31.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/920efcc2-f9eb-4c2d-815d-e5bb98736e5f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%20Thunder%202002%20(USA).pdf',
@@ -9058,7 +9058,7 @@ games_ntsc_u = {
         'id': 'SLUS20535',
         'title': 'NASCAR - Thunder 2003',
         'icon0': 'https://images.launchbox-app.com/84f6d053-14a8-4110-aaf2-4884e8f488de.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/d39d5f6b-90ee-4e91-b831-79fa52498de3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%20Thunder%202003%20(USA).pdf',
@@ -9067,7 +9067,7 @@ games_ntsc_u = {
         'id': 'SLUS20824',
         'title': 'NASCAR - Thunder 2004',
         'icon0': 'https://images.launchbox-app.com/fc46adef-5978-42f1-80f5-794fce54c761.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/0a576175-d1fd-473c-ad25-f37afd078dfe.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%20Thunder%202004%20(USA).pdf',
@@ -9076,7 +9076,7 @@ games_ntsc_u = {
         'id': 'SLUS21266',
         'title': 'NASCAR \'06 - Total Team Control',
         'icon0': 'https://images.launchbox-app.com/abd8322d-b79a-4f68-a377-cde3e057873f.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_f2b37511-f7e1-400e-af74-c91857bc44ce.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%2006-%20Total%20Team%20Control%20(USA).pdf',
@@ -9094,7 +9094,7 @@ games_ntsc_u = {
         'id': 'SLUS21639',
         'title': 'NASCAR \'08',
         'icon0': 'https://images.launchbox-app.com/73e2a6f3-7640-43d9-a8f7-185edaa80ef5.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/a7adf2fe-e34c-4356-a9dc-39fdf63ee4fa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%2008%20(USA).pdf',
@@ -9103,7 +9103,7 @@ games_ntsc_u = {
         'id': 'SLUS21744',
         'title': 'NASCAR \'09',
         'icon0': 'https://images.launchbox-app.com/e5fe141c-ba62-4a3c-8e71-994f1091388e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/521cc26f-39ed-4fc3-8131-8ab5aaa2368e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%2009%20(USA).pdf',
@@ -9112,7 +9112,7 @@ games_ntsc_u = {
         'id': 'SLUS20101',
         'title': 'NASCAR 2001',
         'icon0': 'https://images.launchbox-app.com/4131f94c-3719-4e77-8cc7-53d5806ae6ef.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/77540e3c-c55e-433f-a4a8-4b83286547c6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%202001%20(USA).pdf',
@@ -9121,8 +9121,8 @@ games_ntsc_u = {
         'id': 'SLUS21003',
         'title': 'NASCAR 2005 - Chase for the Cup',
         'icon0': 'https://images.launchbox-app.com/7124a412-268e-4afe-ba7b-9e32693f324f.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/a416a186-ec69-4053-bd19-cb777194102f.png',
+        'pic1': 'https://images.launchbox-app.com/744b0397-1798-40af-835f-e49cda837c83.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NASCAR%202005-%20Chase%20for%20the%20Cup%20(USA).pdf',
     },
@@ -9130,7 +9130,7 @@ games_ntsc_u = {
         'id': 'SLUS20871',
         'title': 'Naval Ops - Commander',
         'icon0': 'https://images.launchbox-app.com/3d255d43-bb1c-4b3a-a9c0-8a68b23c5824.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/65e65634-a8d7-4a78-81d1-8eb8e5b575ae.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naval%20Ops-%20Commander%20(USA).pdf',
@@ -9139,7 +9139,7 @@ games_ntsc_u = {
         'id': 'SLUS20663',
         'title': 'Naval Ops - Warship Gunner',
         'icon0': 'https://images.launchbox-app.com/022c459f-f114-41da-89a1-4eca32a002b2.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/08ce915a-4da3-409d-8bf2-e4d581744e54.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naval%20Ops-%20Warship%20Gunner%20(USA).pdf',
@@ -9175,7 +9175,7 @@ games_ntsc_u = {
         'id': 'SCUS97625',
         'title': 'NBA \'09 - The Inside',
         'icon0': 'https://images.launchbox-app.com/1a4cd4f4-a5c4-4b64-84b2-58cc8f9e9f81.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ec54fe43-b7a7-469f-9ab8-7b3ae3b7f95c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%2009-%20The%20Inside%20(USA).pdf',
@@ -9184,8 +9184,8 @@ games_ntsc_u = {
         'id': 'SLUS20330',
         'title': 'NBA 2K2',
         'icon0': 'https://images.launchbox-app.com/9dc87ff0-d37c-4d91-89f3-c9133354b816.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/63963974-159c-420d-9edb-97f6d5296d3d.png',
+        'pic1': 'https://images.launchbox-app.com/8b4f0e66-3fa7-4284-9c1a-cdca33152e26.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K2%20(USA).pdf',
     },
@@ -9193,7 +9193,7 @@ games_ntsc_u = {
         'id': 'SLUS20476',
         'title': 'NBA 2K3',
         'icon0': 'https://images.launchbox-app.com/b7c9067e-80da-4d1b-9702-ff1bafd2f363.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/d2220c55-ba73-42af-b44c-80645621f9d7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K3%20(USA).pdf',
@@ -9202,7 +9202,7 @@ games_ntsc_u = {
         'id': 'SLUS21233',
         'title': 'NBA 2K6',
         'icon0': 'https://images.launchbox-app.com/da66a0ca-09b3-4d06-be0a-f74c16ece7d9.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/6a26bacf-105d-498a-8961-29c1f1a39ebc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K6%20(USA).pdf',
@@ -9212,7 +9212,7 @@ games_ntsc_u = {
         'title': 'NBA 2K7',
         'icon0': 'https://images.launchbox-app.com/8efc3e65-359d-4deb-ae74-cb5e9125de37.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/53b8a7ff-fd28-4af6-a39f-12382b739b89.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K7%20(USA).pdf',
     },
@@ -9220,7 +9220,7 @@ games_ntsc_u = {
         'id': 'SLUS21669',
         'title': 'NBA 2K8',
         'icon0': 'https://images.launchbox-app.com/179a2f44-ee18-4fc4-8416-9e98d57a38fd.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/213c9dce-ce7c-4f8f-8892-76fb6e78153f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K8%20(USA).pdf',
@@ -9229,7 +9229,7 @@ games_ntsc_u = {
         'id': 'SLUS21745',
         'title': 'NBA 2K9',
         'icon0': 'https://images.launchbox-app.com/b5dfe9ed-d391-4970-8f09-9ca1d40ba1db.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/33dee8b1-639c-4610-be25-f7c58edf144a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K9%20(USA).pdf',
@@ -9238,7 +9238,7 @@ games_ntsc_u = {
         'id': 'SLUS21908',
         'title': 'NBA 2K10',
         'icon0': 'https://images.launchbox-app.com/65b4b223-cea4-41c4-afaa-0c1fbc3ccf77.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/57948560-1a60-405f-aefc-901af0ce5dcf.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K10%20(USA).pdf',
@@ -9247,7 +9247,7 @@ games_ntsc_u = {
         'id': 'SLUS21936',
         'title': 'NBA 2K11',
         'icon0': 'https://images.launchbox-app.com/68fb5570-0e75-4468-8eb5-6d41a2fd7415.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/b4e3bd07-1d92-46b3-8986-5bf0c40718e2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K11%20(USA).pdf',
@@ -9256,8 +9256,8 @@ games_ntsc_u = {
         'id': 'SLUS21950',
         'title': 'NBA 2K12',
         'icon0': 'https://images.launchbox-app.com/4df9a3b0-fb1f-4f44-8299-6d274906cab1.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/8ad78e3d-f595-4931-9965-190c62797524.png',
+        'pic1': 'https://images.launchbox-app.com/d72edbe4-f5be-4af1-9656-2c999b2806cb.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%202K12%20(USA).pdf',
     },
@@ -9265,7 +9265,7 @@ games_ntsc_u = {
         'id': 'SLUS20541',
         'title': 'NBA Ballers',
         'icon0': 'https://images.launchbox-app.com/714f8bb3-9414-4485-9b99-659b44b4135d.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ed08a1b2-1d1d-4674-bd41-a699335fad60.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Ballers%20(USA).pdf',
@@ -9274,7 +9274,7 @@ games_ntsc_u = {
         'id': 'SLUS21186',
         'title': 'NBA Ballers - Phenom',
         'icon0': 'https://images.launchbox-app.com/ea30ee09-1296-4dc1-89f5-1ef0709eefec.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ea1ae82c-da31-482b-8a15-0246ff3847c7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Ballers-%20Phenom%20(USA).pdf',
@@ -9283,7 +9283,7 @@ games_ntsc_u = {
         'id': 'SLUS20050',
         'title': 'NBA Hoopz',
         'icon0': 'https://images.launchbox-app.com/34013667-16b3-49d0-b57a-ecf94690264e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/7f06f28a-3eb1-4f99-92fe-f86c7e8160f4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Hoopz%20(USA).pdf',
@@ -9292,7 +9292,7 @@ games_ntsc_u = {
         'id': 'SLUS20648',
         'title': 'NBA Jam',
         'icon0': 'https://images.launchbox-app.com/228381b5-fa51-426a-92c0-13cd2ae12346.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/faa7d9dc-a700-4a9a-9e97-5ddc1cf9c58e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Jam%20(USA).pdf',
@@ -9301,7 +9301,7 @@ games_ntsc_u = {
         'id': 'SLUS21279',
         'title': 'NBA Live \'06',
         'icon0': 'https://images.launchbox-app.com/ae23847e-29e3-46f3-a3fa-5f514190a5b5.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/9a7cdf8e-ad56-45e1-bc3a-e811e69827e4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%2006%20(USA).pdf',
@@ -9310,7 +9310,7 @@ games_ntsc_u = {
         'id': 'SLUS21460',
         'title': 'NBA Live \'07',
         'icon0': 'https://images.launchbox-app.com/0a30117f-31e5-4c59-91b4-ecb79cb7ee26.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/1bb79652-7da2-4fd3-98e4-4404e29138e1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%2007%20(USA).pdf',
@@ -9319,7 +9319,7 @@ games_ntsc_u = {
         'id': 'SLUS21649',
         'title': 'NBA Live \'08',
         'icon0': 'https://images.launchbox-app.com/d01e14cb-4e4b-4cd4-8184-52b1c4431f43.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/6d4a245a-0582-4085-b9cf-ed2056100a89.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%2008%20(USA).pdf',
@@ -9328,7 +9328,7 @@ games_ntsc_u = {
         'id': 'SLUS21777',
         'title': 'NBA Live \'09',
         'icon0': 'https://images.launchbox-app.com/029a43e4-b52a-42a3-9902-c328832054ca.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/22c76ac8-4721-4060-a1ae-2d8b17b5d549.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%2009%20(USA).pdf',
@@ -9337,7 +9337,7 @@ games_ntsc_u = {
         'id': 'SLUS20102',
         'title': 'NBA Live 2001',
         'icon0': 'https://images.launchbox-app.com/5d47f717-e893-4743-ac55-f3bf5e2ff352.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/7dea47f7-d0ab-42fb-af34-7eaa70797f3f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%202001%20(USA).pdf',
@@ -9346,7 +9346,7 @@ games_ntsc_u = {
         'id': 'SLUS20303',
         'title': 'NBA Live 2002',
         'icon0': 'https://images.launchbox-app.com/757ba633-04aa-4edd-834d-dac4a3b13001.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/2584dcc1-6401-438e-9725-11715ccef8f1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%202002%20(USA).pdf',
@@ -9355,7 +9355,7 @@ games_ntsc_u = {
         'id': 'SLUS20536',
         'title': 'NBA Live 2003',
         'icon0': 'https://images.launchbox-app.com/64a716f8-796a-4b27-89c0-b25e118b4e9d.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/eca6f635-3b2f-4089-b581-a00af4870161.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%202003%20(USA).pdf',
@@ -9364,7 +9364,7 @@ games_ntsc_u = {
         'id': 'SLUS20755',
         'title': 'NBA Live 2004',
         'icon0': 'https://images.launchbox-app.com/e38f5af5-3df3-401d-b974-5f0afab94947.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/34c2632c-34a2-4a86-acee-00c8f62600c3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%202004%20(USA).pdf',
@@ -9373,8 +9373,8 @@ games_ntsc_u = {
         'id': 'SLUS21058',
         'title': 'NBA Live 2005',
         'icon0': 'https://images.launchbox-app.com/1ccb3490-6b05-488a-b6de-dd3f4b2fa4a0.jpg',
-    #    'pic0': 
-    #    'pic1': 
+        'pic0': 'https://images.launchbox-app.com/94c878a7-9017-4a71-8cc2-b6ef3b632de9.png',
+        'pic1': 'https://images.launchbox-app.com/37b51db3-7d99-42a2-8a45-87f6e5796eca.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Live%202005%20(USA).pdf',
     },
@@ -9382,7 +9382,7 @@ games_ntsc_u = {
         'id': 'SCUS97114',
         'title': 'NBA Shootout 2001',
         'icon0': 'https://images.launchbox-app.com/5b164a26-0a53-4bac-b51b-a377fac63f6c.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/a96c52b1-eeb8-4646-9f04-bad683a81f75.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20ShootOut%202001%20(USA).pdf',
@@ -9391,7 +9391,7 @@ games_ntsc_u = {
         'id': 'SCUS97217',
         'title': 'NBA Shootout 2003',
         'icon0': 'https://images.launchbox-app.com/27f8a7f3-83de-4cec-a988-fe9481ca5e11.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/478739e2-cd47-49d1-b62a-ac11fb226b8b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20ShootOut%202003%20(USA).pdf',
@@ -9400,7 +9400,7 @@ games_ntsc_u = {
         'id': 'SCUS97318',
         'title': 'NBA Shootout 2004',
         'icon0': 'https://images.launchbox-app.com/1ab63ce0-5180-47e6-accc-2569b45e1c27.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/b2b0f5e9-c243-4bde-8435-37afc2cb1cd9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20ShootOut%202004%20(USA).pdf',
@@ -9410,7 +9410,7 @@ games_ntsc_u = {
         'title': 'NBA Starting Five',
         'icon0': 'https://images.launchbox-app.com/adceab1a-5edc-4a84-b0ad-028d9be17dd5.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_ae91b254-a281-486f-b6a0-f49cc203e08f.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Starting%20Five%20(USA).pdf',
     },
@@ -9418,7 +9418,7 @@ games_ntsc_u = {
         'id': 'SLUS20187',
         'title': 'NBA STREET',
         'icon0': 'https://images.launchbox-app.com/74d329ec-4f2d-4e60-8c7c-f2cc0193e6d0.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/55f45d2a-44ff-44c0-be34-7a2f71fff27f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Street%20(USA).pdf',
@@ -9428,7 +9428,7 @@ games_ntsc_u = {
         'title': 'NBA Street Vol.2',
         'icon0': 'https://images.launchbox-app.com/b94fbd79-0b1b-4506-849a-74ab3745b251.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/ec467463-bff9-4e95-a29e-75baa0c5ae6f.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Street%20Vol.%202%20(USA).pdf',
     },
@@ -9436,7 +9436,7 @@ games_ntsc_u = {
         'id': 'SLUS21126',
         'title': 'NBA Street V3',
         'icon0': 'https://images.launchbox-app.com/3baa0009-d394-44ed-ba1c-f5a71addc658.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/5a8977c0-d316-4537-a1bc-f148f6107309.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NBA%20Street%20V3%20(USA).pdf',
@@ -9445,7 +9445,7 @@ games_ntsc_u = {
         'id': 'SLUS21851',
         'title': 'NCAA Basketball \'09',
         'icon0': 'https://images.launchbox-app.com/90f887d8-7646-4963-94e5-92eaf9aae762.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/55529e02-925d-4ab1-a2ba-c7e0302296ff.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Basketball%2009%20(USA).pdf',
@@ -9454,7 +9454,7 @@ games_ntsc_u = {
         'id': 'SLUS20538',
         'title': 'NCAA College Basketball 2K3',
         'icon0': 'https://images.launchbox-app.com/d865f3fc-acf9-46ea-ba51-b83fb6c54e09.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/4e328725-1893-4ebd-9b57-799b75d70935.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20College%20Basketball%202K3%20(USA).pdf',
@@ -9463,7 +9463,7 @@ games_ntsc_u = {
         'id': 'SLUS20453',
         'title': 'NCAA College Football 2K3',
         'icon0': 'https://images.launchbox-app.com/cf31354e-ec34-4643-a843-de82d43a1c8a.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_64dbd18a-939a-4ade-8307-292f94d4bba3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20College%20Football%202K3%20(USA).pdf',
@@ -9472,7 +9472,7 @@ games_ntsc_u = {
         'id': 'SCUS97109',
         'title': 'NCAA Final Four 2001',
         'icon0': 'https://images.launchbox-app.com/29d1a404-b3b7-43bc-b80d-a49786ae20a9.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/6f55da22-e58d-4ae2-9019-73ec06da614f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Final%20Four%202001%20(USA).pdf',
@@ -9481,7 +9481,7 @@ games_ntsc_u = {
         'id': 'SCUS97136',
         'title': 'NCAA Final Four 2002',
         'icon0': 'https://images.launchbox-app.com/a5ce84b5-e819-425d-be22-9002fcf9b72e.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/e35fc18c-d10b-4214-bc54-ea59848dbfa4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Final%20Four%202002%20(USA).pdf',
@@ -9490,7 +9490,7 @@ games_ntsc_u = {
         'id': 'SCUS97204',
         'title': 'NCAA Final Four 2003',
         'icon0': 'https://images.launchbox-app.com/d427aea3-497c-4331-bd9a-c0adbfa3b5f1.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/8e88eacc-0372-4a0a-8261-e51f40b329a1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Final%20Four%202003%20(USA).pdf',
@@ -9499,7 +9499,7 @@ games_ntsc_u = {
         'id': 'SCUS97278',
         'title': 'NCAA Final Four 2004',
         'icon0': 'https://images.launchbox-app.com/f0105579-c5a0-4902-a8e9-0a83a8334031.png',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/028e1e8b-5caa-4f55-a9d0-1cf459dfa200.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Final%20Four%202004%20(USA).pdf',
@@ -9518,7 +9518,7 @@ games_ntsc_u = {
         'title': 'NCAA Football \'07',
         'icon0': 'https://images.launchbox-app.com/77415dc7-f99b-444c-b046-e69e0a3325c3.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/4232bb88-c241-40f3-8cc3-68a2f8ad461a.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Football%2007%20(USA).pdf',
     },
@@ -9562,7 +9562,7 @@ games_ntsc_u = {
         'id': 'SLUS20241',
         'title': 'NCAA Football 2002',
         'icon0': 'https://images.launchbox-app.com/3c810d4f-92ae-4504-958c-b9a603fa70af.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_088afcdb-ef2e-48bc-b99c-8b9c0de0cbb5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Football%202002%20(USA).pdf',
@@ -9571,7 +9571,7 @@ games_ntsc_u = {
         'id': 'SLUS20530',
         'title': 'NCAA Football 2003',
         'icon0': 'https://images.launchbox-app.com/b30654b9-9698-4ebb-a618-6201fb94aa02.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_99f6a0a9-cfa9-438c-9a7d-3a1dad2ec7d0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Football%202003%20(USA).pdf',
@@ -9580,7 +9580,7 @@ games_ntsc_u = {
         'id': 'SLUS20719',
         'title': 'NCAA Football 2004',
         'icon0': 'https://images.launchbox-app.com/8ce65b7f-fe01-4a90-846c-34ed7f373cab.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_d2cc74d8-00d3-4b13-b6f4-cc4a6e9c9eb1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Football%202004%20(USA).pdf',
@@ -9589,7 +9589,7 @@ games_ntsc_u = {
         'id': 'SLUS20991',
         'title': 'NCAA Football 2005',
         'icon0': 'https://images.launchbox-app.com/f6a5747a-7c94-4506-8f43-bd2e98e883e3.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_0f1073b5-841c-4f7e-adc2-edbc3dab6a0b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20Football%202005%20(USA).pdf',
@@ -9598,7 +9598,7 @@ games_ntsc_u = {
         'id': 'SCUS97107',
         'title': 'NCAA Gamebreaker 2001',
         'icon0': 'https://images.launchbox-app.com/d5d45fdf-09ec-4811-be65-8e38626d3438.jpg',
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/27a45f2c-aed7-4885-9df9-aa0549509352.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20GameBreaker%202001%20(USA).pdf',
@@ -9606,8 +9606,8 @@ games_ntsc_u = {
     'SCUS97214': {
         'id': 'SCUS97214',
         'title': 'NCAA Gamebreaker 2003',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/123a6058-3c47-4bb5-8099-7b75551a64ac.jpg',
+        'pic0': 'https://images.launchbox-app.com/4ffbe344-b3c6-4df5-a3bb-2ba47237fc80.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20GameBreaker%202003%20(USA).pdf',
@@ -9615,8 +9615,8 @@ games_ntsc_u = {
     'SCUS97277': {
         'id': 'SCUS97277',
         'title': 'NCAA Gamebreaker 2004',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/25765d54-6c11-45da-8a45-990339edccac.jpg',
+        'pic0': 'https://images.launchbox-app.com/4d406334-a450-4330-b76f-149939e41d3c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20GameBreaker%202004%20(USA).pdf',
@@ -9624,8 +9624,8 @@ games_ntsc_u = {
     'SLUS21298': {
         'id': 'SLUS21298',
         'title': 'NCAA March Madness \'06',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c1ed263f-ede2-48bb-a57f-fe2be6b4c1cd.jpg',
+        'pic0': 'https://images.launchbox-app.com/6c175498-660a-469c-85d5-83d65791ad67.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%2006%20(USA).pdf',
@@ -9633,8 +9633,8 @@ games_ntsc_u = {
     'SLUS21481': {
         'id': 'SLUS21481',
         'title': 'NCAA March Madness \'07',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/38b42f29-77b3-4544-91a8-f3a6ad4cf708.jpg',
+        'pic0': 'https://images.launchbox-app.com/6237c9c3-5a82-4859-a1a5-10a2b2169b3b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%2007%20(USA).pdf',
@@ -9642,8 +9642,8 @@ games_ntsc_u = {
     'SLUS21698': {
         'id': 'SLUS21698',
         'title': 'NCAA March Madness \'08',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c66b3caf-f80b-4604-ab3e-8148b503c3eb.jpg',
+        'pic0': 'https://images.launchbox-app.com/57dc9572-9b20-4fea-9ca6-e17dd707db4a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%2008%20(USA).pdf',
@@ -9651,8 +9651,8 @@ games_ntsc_u = {
     'SLUS20332': {
         'id': 'SLUS20332',
         'title': 'NCAA March Madness 2002',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f97bb243-2944-45b5-9c06-706a0c135639.png',
+        'pic0': 'https://images.launchbox-app.com/r2_e3f554be-f0af-48e5-9b2c-c30715dcbf90.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%202002%20(USA).pdf',
@@ -9660,8 +9660,8 @@ games_ntsc_u = {
     'SLUS20574': {
         'id': 'SLUS20574',
         'title': 'NCAA March Madness 2003',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/199b2396-8ce2-4f31-b253-d23aed531675.png',
+        'pic0': 'https://images.launchbox-app.com/r2_8e710682-d86b-4e9c-8c9f-55a429fef22e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%202003%20(USA).pdf',
@@ -9669,8 +9669,8 @@ games_ntsc_u = {
     'SLUS20771': {
         'id': 'SLUS20771',
         'title': 'NCAA March Madness 2004',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e1b40e62-9814-457a-8b44-e220f50c339e.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_8c88cc85-9aef-4571-8eb6-f974b9e605a7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%202004%20(USA).pdf',
@@ -9678,9 +9678,9 @@ games_ntsc_u = {
     'SLUS21100': {
         'id': 'SLUS21100',
         'title': 'NCAA March Madness 2005',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/8db5ed3b-5933-419b-903b-a422e64182e1.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_035908fe-1122-4de6-8eb5-de9b6d41659e.png',
+        'pic1': 'https://images.launchbox-app.com/r2_89c1db32-b1e4-4e7d-8bdb-076bca60c4e2.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NCAA%20March%20Madness%202005%20(USA).pdf',
     },
@@ -9804,8 +9804,8 @@ games_ntsc_u = {
     'SLUS20322': {
         'id': 'SLUS20322',
         'title': 'NFL 2K2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6da31666-b52b-4c0d-b3f8-4b4b65fe9275.jpg',
+        'pic0': 'https://images.launchbox-app.com/0b014b4c-07ba-48e6-9fa4-77caaa43ffa0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%202K2%20(USA).pdf',
@@ -9813,8 +9813,8 @@ games_ntsc_u = {
     'SLUS20457': {
         'id': 'SLUS20457',
         'title': 'NFL 2K3',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/eeb9f229-811b-4eee-9c0a-3e59a73b4a74.jpg',
+        'pic0': 'https://images.launchbox-app.com/5d3015c2-2ae3-435f-bdee-4ecb8c623211.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%202K3%20(USA).pdf',
@@ -9822,9 +9822,9 @@ games_ntsc_u = {
     'SLUS20051': {
         'id': 'SLUS20051',
         'title': 'NFL Blitz 2002',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/934476d9-e91d-47ed-bc96-c6a75294e217.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/5b5a8522-0eb6-4a85-9cc0-1cfaf0499215.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20Blitz%2020-02%20(USA).pdf',
     },
@@ -9840,17 +9840,17 @@ games_ntsc_u = {
     'SLUS20631': {
         'id': 'SLUS20631',
         'title': 'NFL Blitz Pro',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7bd86168-de60-4be4-a9a2-6ed7937d29f1.png',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/1d9d1d9e-2ed9-4020-b5ed-584b5d9fd78c.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20Blitz%20Pro%20(USA).pdf',
     },
     'SCUS97106': {
         'id': 'SCUS97106',
         'title': 'NFL GameDay 2001',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6faf7dc1-0cda-47fc-b0bb-22fe0351c87b.jpg',
+        'pic0': 'https://images.launchbox-app.com/60a98ac7-5ddf-4033-a706-8e7201125767.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20GameDay%202001%20(USA).pdf',
@@ -9858,8 +9858,8 @@ games_ntsc_u = {
     'SCUS97131': {
         'id': 'SCUS97131',
         'title': 'NFL GameDay 2002',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/71563172-e3fb-4c87-90d7-1d8ea7660a03.png',
+        'pic0': 'https://images.launchbox-app.com/ae3cff07-bbbd-4701-acc0-ce63c8c062dc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20GameDay%202002%20(USA).pdf',
@@ -9867,8 +9867,8 @@ games_ntsc_u = {
     'SCUS97194': {
         'id': 'SCUS97194',
         'title': 'NFL GameDay 2003',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/002c6985-8910-4f22-b9c1-fc0d63d37cbf.jpg',
+        'pic0': 'https://images.launchbox-app.com/44956baf-bf47-4b6f-ac86-4dc017e7914e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20GameDay%202003%20(USA).pdf',
@@ -9876,8 +9876,8 @@ games_ntsc_u = {
     'SCUS97276': {
         'id': 'SCUS97276',
         'title': 'NFL GameDay 2004',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d99dbe8e-5364-4fa0-97ec-ad80c2ab0459.jpg',
+        'pic0': 'https://images.launchbox-app.com/08017722-9e67-4d31-8314-169619857e04.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20GameDay%202004%20(USA).pdf',
@@ -9885,9 +9885,9 @@ games_ntsc_u = {
     'SLUS21407': {
         'id': 'SLUS21407',
         'title': 'NFL Head Coach',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/68a931e5-0898-4562-b91e-dbd40446719e.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/577e22c7-5ef1-4904-83e6-d032e2a942ce.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20Head%20Coach%20(USA).pdf',
     },
@@ -9912,8 +9912,8 @@ games_ntsc_u = {
     'SLUS21118': {
         'id': 'SLUS21118',
         'title': 'NFL Street 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/71b99384-5698-4c6f-b03c-64dcd45befd5.jpg',
+        'pic0': 'https://images.launchbox-app.com/03fff22f-1e5c-4b34-89d1-c13e7aceb6b6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20Street%202%20(USA).pdf',
@@ -9921,71 +9921,71 @@ games_ntsc_u = {
     'SLUS21482': {
         'id': 'SLUS21482',
         'title': 'NFL Street 3',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/16d21cf6-5ed3-472c-a794-3a1afad98c3d.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/bf75218e-26c5-4aa1-b900-c077063ef77d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20Street%203%20(USA).pdf',
     },
     'SLUS21241': {
         'id': 'SLUS21241',
         'title': 'NHL \'06',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/4c7ed49e-5d00-4360-973c-7b17c80b4e95.jpg',
+        'pic0': 'https://images.launchbox-app.com/050d4869-422d-41d6-bc82-3298d3f62af5.png',
+        'pic1': 'https://images.launchbox-app.com/bb815e0f-22d1-4871-ace4-56de7407e649.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%2006%20(USA).pdf',
     },
     'SLUS21458': {
         'id': 'SLUS21458',
         'title': 'NHL \'07',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/87ac20d0-4d21-470b-a797-2dbeb5419ccb.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/624fe8f6-e050-474f-9c49-2d3199632fc8.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%2007%20(USA).pdf',
     },
     'SLUS21647': {
         'id': 'SLUS21647',
         'title': 'NHL \'08',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/871a0f3f-c7da-4b12-b33f-82138a532302.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/4faccc25-16ca-4972-8e59-c9a085cda004.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%2008%20(USA).pdf',
     },
     'SLUS21771': {
         'id': 'SLUS21771',
         'title': 'NHL \'09',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/a6876f7a-83fb-4fb2-be5a-bb8afa9939e9.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/1b4c0779-51c7-456a-90e9-ab2778b10834.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%2009%20(USA).pdf',
     },
     'SLUS20100': {
         'id': 'SLUS20100',
         'title': 'NHL 2001',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/6193d3bb-c105-42e4-ad3d-13eb9a01fc5e.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/0f591eab-ccf7-4331-8a30-d99ace115bbb.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202001%20(USA).pdf',
     },
     'SLUS20281': {
         'id': 'SLUS20281',
         'title': 'NHL 2002',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/49f1748a-f10e-4905-8e98-b6f94ad1409e.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/22309a3e-1025-46ac-b7b7-21f339ba7399.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202002%20(USA).pdf',
     },
     'SLUS20531': {
         'id': 'SLUS20531',
         'title': 'NHL 2003',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/713a912a-f45f-423a-a552-bb1d5c139e64.jpg',
+        'pic0': 'https://images.launchbox-app.com/30d1c125-a12e-4076-9ab4-f1a01219bfa9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202003%20(USA).pdf',
@@ -9993,26 +9993,26 @@ games_ntsc_u = {
     'SLUS20756': {
         'id': 'SLUS20756',
         'title': 'NHL 2004',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/5121713f-c82f-47fa-be9d-943d90932326.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/f007d3a7-6d84-4d88-bc62-eb774d11ae98.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202004%20[Dany%20Heatley%20cover]%20(USA).pdf',
     },
     'SLUS21001': {
         'id': 'SLUS21001',
         'title': 'NHL 2005',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/5c5f7475-3fc6-48c4-8216-6fb41c11ccb8.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/84853d5c-c945-4530-841e-d239760e379e.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202005%20(USA).pdf',
     },
     'SLUS20477': {
         'id': 'SLUS20477',
         'title': 'NHL 2K3',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/121e2dd7-7552-4603-87c9-e3f145cfc566.jpg',
+        'pic0': 'https://images.launchbox-app.com/be988cbb-ccca-4f25-8b41-635f5f9eb9c4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202K3%20(USA).pdf',
@@ -10020,8 +10020,8 @@ games_ntsc_u = {
     'SLUS21234': {
         'id': 'SLUS21234',
         'title': 'NHL 2K6',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/617fe318-38ca-4784-b2c3-7ae978e93853.jpg',
+        'pic0': 'https://images.launchbox-app.com/a348c168-2c2a-4485-ac8f-e1dfbabe4486.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202K6%20(USA).pdf',
@@ -10029,8 +10029,8 @@ games_ntsc_u = {
     'SLUS21425': {
         'id': 'SLUS21425',
         'title': 'NHL 2K7',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/9764ec77-21ad-4e3e-8bdd-7aa6bb69f6b5.jpg',
+        'pic0': 'https://images.launchbox-app.com/6bf3dd30-df42-4830-ae09-d40b5831b93f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202K7%20(USA).pdf',
@@ -10038,8 +10038,8 @@ games_ntsc_u = {
     'SLUS21632': {
         'id': 'SLUS21632',
         'title': 'NHL 2K8',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f15a7adc-bb4a-4d54-9093-0ab14f64b424.jpg',
+        'pic0': 'https://images.launchbox-app.com/c6c28e41-009e-4a14-a993-064a321bf7f4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202K8%20(USA).pdf',
@@ -10047,8 +10047,8 @@ games_ntsc_u = {
     'SLUS21763': {
         'id': 'SLUS21763',
         'title': 'NHL 2K9',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c11409a2-3e14-40c5-be5e-107848fc4967.jpg',
+        'pic0': 'https://images.launchbox-app.com/f919d1c2-ba5d-48fe-9422-0813a4e5e824.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202K9%20(USA).pdf',
@@ -10056,17 +10056,17 @@ games_ntsc_u = {
     'SLUS21914': {
         'id': 'SLUS21914',
         'title': 'NHL 2K10',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/6f237c21-de7b-47dc-8cca-305b0eda2220.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_1738aae7-ed7a-48a4-9707-d06120778da6.jpeg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%202K10%20(USA).pdf',
     },
     'SCUS97110': {
         'id': 'SCUS97110',
         'title': 'NHL Faceoff 2001',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/bf77f104-8f4e-4619-a1c7-2a9ca3695b1d.jpg',
+        'pic0': 'https://images.launchbox-app.com/3f1563ab-7d07-471f-9f6c-295ca425a3c9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%20FaceOff%202001%20(USA).pdf',
@@ -10074,8 +10074,8 @@ games_ntsc_u = {
     'SCUS97220': {
         'id': 'SCUS97220',
         'title': 'NHL Faceoff 2003',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5b13b0f0-04dd-4981-99e7-2fb4090f5bad.jpg',
+        'pic0': 'https://images.launchbox-app.com/fc9787ab-5df7-4fe8-923c-6617b9b74c55.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%20FaceOff%202003%20(USA).pdf',
@@ -10101,8 +10101,8 @@ games_ntsc_u = {
     'SLUS20691': {
         'id': 'SLUS20691',
         'title': 'NHL Hitz Pro',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/4aab2f76-638d-4ea4-ad46-364df29a3c85.jpg',
+        'pic0': 'https://images.launchbox-app.com/c5bea4c5-8422-45c2-b812-2efa1103011e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHL%20Hitz%20Pro%20(USA).pdf',
@@ -10110,8 +10110,8 @@ games_ntsc_u = {
     'SLUS21114': {
         'id': 'SLUS21114',
         'title': 'NHRA Championship Drag Racing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6c72cb24-5d26-412b-a4eb-ecc2818dc0c3.jpg',
+        'pic0': 'https://images.launchbox-app.com/9eb88cc2-9b37-42ef-93fd-9ac25decf371.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHRA%20Drag%20Racing%202005%20(USA).pdf',
@@ -10120,7 +10120,7 @@ games_ntsc_u = {
         'id': 'SLUS21547',
         'title': 'NHRA Drag Racing - Countdown to the championship',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/328b5f34-0697-40bf-b7a4-e3ff2e4e04d7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NHRA-%20Countdown%20to%20the%20Championship%202007%20(USA).pdf',
@@ -10137,9 +10137,9 @@ games_ntsc_u = {
     'SLUS21605': {
         'id': 'SLUS21605',
         'title': 'Nicktoons - Attack of the Toybots',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/3dfcd622-a7e6-41de-8c15-44224d6c17ca.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_cb98c132-c97a-4de2-ba6e-b7c5b1b82e3e.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Nicktoons-%20Attack%20of%20the%20Toybots%20(USA).pdf',
     },
@@ -10164,8 +10164,8 @@ games_ntsc_u = {
     'SLUS21284': {
         'id': 'SLUS21284',
         'title': 'NICKTOONS UNITE!',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b600e3a5-857d-4250-99b4-e3185b00d806.jpg',
+        'pic0': 'https://images.launchbox-app.com/a8897f8c-f555-4131-b385-3289f45ccced.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Nicktoons-%20Unite!%20(USA).pdf',
@@ -10191,8 +10191,8 @@ games_ntsc_u = {
     'SLUS21738': {
         'id': 'SLUS21738',
         'title': 'Nitrobike',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b8559cff-98f4-41ff-834e-15edba21d4cb.jpg',
+        'pic0': 'https://images.launchbox-app.com/b6de320b-bb4f-4e2f-b7c7-dc5168cea53f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Nitrobike%20(USA).pdf',
@@ -10218,8 +10218,8 @@ games_ntsc_u = {
     'SLUS21855': {
         'id': 'SLUS21855',
         'title': 'NPPL Championship Paintball 2009',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2b59cd91-c27c-4e51-9732-a108c12519a2.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b9aed29-23d7-4139-ba15-1994bc2b1231.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NPPL%20Championship%20Paintball%202009%20(USA).pdf',
@@ -10227,8 +10227,8 @@ games_ntsc_u = {
     'SLUS21432': {
         'id': 'SLUS21432',
         'title': 'NRA - Gun Club',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/0ee80cfa-3963-4b2e-80de-e979936f35a4.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e100a50-c956-4ce3-9c6a-2545bd439e0e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NRA-%20Gun%20Club%20(USA).pdf',
@@ -10353,9 +10353,9 @@ games_ntsc_u = {
     'SLUS20393': {
         'id': 'SLUS20393',
         'title': 'ONIMUSHA 2 - SAMURAI\'S DESTINY',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/587ee8b6-1b70-454e-8c8b-bac798543034.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_fd230ac1-af42-4ab9-a75b-399a936409e4.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Onimusha%202-%20Samurai\'s%20Destiny%20(USA).pdf',
     },
@@ -10389,8 +10389,8 @@ games_ntsc_u = {
     'SLUS21030': {
         'id': 'SLUS21030',
         'title': 'Outlaw Golf 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/67ef789f-2033-4171-a57d-3c3c8a1293e8.jpg',
+        'pic0': 'https://images.launchbox-app.com/ecc65c7d-e352-4599-9428-b74b385258f9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Outlaw%20Golf%202%20(USA).pdf',
@@ -10398,8 +10398,8 @@ games_ntsc_u = {
     'SLUS21190': {
         'id': 'SLUS21190',
         'title': 'OUTLAW TENNIS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1dca5fe0-281a-4d94-b6a8-f5379cc48853.jpg',
+        'pic0': 'https://images.launchbox-app.com/4df4c97f-df90-4818-b8ab-d994ce653739.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Outlaw%20Tennis%20(USA).pdf',
@@ -10407,9 +10407,9 @@ games_ntsc_u = {
     'SLUS21049': {
         'id': 'SLUS21049',
         'title': 'Outlaw Volleyball Remixed',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/9cf49791-1bbd-4abf-b100-b6d48780a0ea.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/6cae7234-8e9a-4a32-8ce8-b235f8dc8214.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Outlaw%20Volleyball-%20Remixed%20(USA).pdf',
     },
@@ -10479,8 +10479,8 @@ games_ntsc_u = {
     'SLUS20324': {
         'id': 'SLUS20324',
         'title': 'PARIS-DAKAR RALLY',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/495f633d-35a1-490c-bb69-f7c09b5fd254.jpg',
+        'pic0': 'https://images.launchbox-app.com/35b0fde4-38f6-4d1d-ae38-b133eb70f6d0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Paris-Dakar%20Rally%20(USA).pdf',
@@ -10488,8 +10488,8 @@ games_ntsc_u = {
     'SLUS21825': {
         'id': 'SLUS21825',
         'title': 'PBR - Out of the Chute',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/9e0e48d0-c6f6-426d-bf59-ad068698f947.jpg',
+        'pic0': 'https://images.launchbox-app.com/d160330b-fb9d-4532-bafd-d55aae62e803.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pro%20Bull%20Riders-%20Out%20of%20the%20Chute%20(USA).pdf',
@@ -10524,8 +10524,8 @@ games_ntsc_u = {
     'SLUS21674': {
         'id': 'SLUS21674',
         'title': 'Petz - Dogz 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/eebb7ba1-84cc-4c80-9643-73a4cbd081a9.png',
+        'pic0': 'https://images.launchbox-app.com/181b748e-8a60-4b8c-aee4-cf18d576a116.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Petz-%20Dogz%202%20(USA).pdf',
@@ -10542,8 +10542,8 @@ games_ntsc_u = {
     'SLUS21194': {
         'id': 'SLUS21194',
         'title': 'PHANTASY STAR UNIVERSE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/9dae28b0-d065-49f1-a9b5-9c44079d404f.jpg',
+        'pic0': 'https://images.launchbox-app.com/de7e7f86-5f9b-4cf3-b369-36d31c4dbd61.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Phantasy%20Star%20Universe%20(USA).pdf',
@@ -10551,8 +10551,8 @@ games_ntsc_u = {
     'SLUS21631': {
         'id': 'SLUS21631',
         'title': 'Phantasy Star Universe - Ambition of the Illuminus',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/bef360b6-63ba-4e86-a6c0-cc71e59710da.jpg',
+        'pic0': 'https://images.launchbox-app.com/794df931-f927-46f2-a74c-fa85cd054622.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Phantasy%20Star%20Universe-%20Ambition%20of%20the%20Illuminus%20(USA).pdf',
@@ -10569,8 +10569,8 @@ games_ntsc_u = {
     'SLUS21038': {
         'id': 'SLUS21038',
         'title': 'PINBALL HALL OF FAME - THE GOTTLIEB COLLECTION',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/dd7fb133-e088-4c2c-962f-a7af687d6270.jpg',
+        'pic0': 'https://images.launchbox-app.com/202b5667-7983-4a2c-af12-d05e52f17408.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pinball%20Hall%20of%20Fame-%20The%20Gottlieb%20Collection%20(USA).pdf',
@@ -10587,17 +10587,17 @@ games_ntsc_u = {
     'SLUS21766': {
         'id': 'SLUS21766',
         'title': 'Pipe Mania',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/41530c8f-c71b-4c14-be91-262c8736fd80.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/26cf58e6-4adc-41bc-8f46-9e6d052ecb2b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pipe%20Mania%20(USA).pdf',
     },
     'SLUS21478': {
         'id': 'SLUS21478',
         'title': 'PIRATES - LEGEND OF THE BLACK BUCCANEER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fd8cca82-64ff-4b47-82d2-c0145e849b3b.jpg',
+        'pic0': 'https://images.launchbox-app.com/81aa1614-1979-4e4f-aeb7-9a687a386462.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pirates-%20Legend%20of%20the%20Black%20Buccaneer%20(USA).pdf',
@@ -10650,8 +10650,8 @@ games_ntsc_u = {
     'SLUS20987': {
         'id': 'SLUS20987',
         'title': 'Pool Paradise',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/71ecec12-427a-42ee-975c-c6c8726a1aa4.jpg',
+        'pic0': 'https://images.launchbox-app.com/de9a78dd-72c2-47ae-8a1b-9dc94d39ea46.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pool%20Paradise%20(Archer%20Maclean%20Presents)%20(USA).pdf',
@@ -10659,8 +10659,8 @@ games_ntsc_u = {
     'SLUS21710': {
         'id': 'SLUS21710',
         'title': 'PopCap Hits Vol 1',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a3a70ff3-0282-4890-b4c4-1cabd2d676f0.jpg',
+        'pic0': 'https://images.launchbox-app.com/72d4a262-f0d4-4b15-a2dd-c88588ff289b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/PopCap%20Hits!%20Vol%201%20(USA).pdf',
@@ -10668,17 +10668,17 @@ games_ntsc_u = {
     'SLUS21768': {
         'id': 'SLUS21768',
         'title': 'PopCap Hits Vol 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/445b75ad-6559-4743-ad04-2ae69ec3adf1.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/bd424673-c68e-46a7-a91e-fc336243353b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/PopCap%20Hits!%20Vol%202%20(USA).pdf',
     },
     'SLUS21827': {
         'id': 'SLUS21827',
         'title': 'PopStar Guitar',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/71147b45-a0be-41b4-b8b3-821348aea3f6.jpg',
+        'pic0': 'https://images.launchbox-app.com/b8f85f14-cd63-4100-9520-48e58f8f13cc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/PopStar%20Guitar%20(USA).pdf',
@@ -10686,8 +10686,8 @@ games_ntsc_u = {
     'SLUS20003': {
         'id': 'SLUS20003',
         'title': 'PORTAL RUNNER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a13c351c-68fc-4ab7-853c-aebb69c65f22.jpg',
+        'pic0': 'https://images.launchbox-app.com/375fd1d2-48e9-4967-9e39-4e7b30279d1b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Portal%20Runner%20(USA).pdf',
@@ -10695,8 +10695,8 @@ games_ntsc_u = {
     'SLUS20978': {
         'id': 'SLUS20978',
         'title': 'Power Drome',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/77d456a7-5a2c-4b9e-af70-b030ef016a62.jpg',
+        'pic0': 'https://images.launchbox-app.com/6ea325e9-0fd6-4376-8f02-f00a31ae8357.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Power%20Drome%20(USA).pdf',
@@ -10731,8 +10731,8 @@ games_ntsc_u = {
     'SLUS20406': {
         'id': 'SLUS20406',
         'title': 'Pride FC - Fighting Championships',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2fb1c089-61d9-478b-a535-bf22dd43c373.png',
+        'pic0': 'https://images.launchbox-app.com/39502e4b-29ca-4299-990d-01cc35637263.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pride%20FC-%20Fighting%20Championships%20(USA).pdf',
@@ -10830,8 +10830,8 @@ games_ntsc_u = {
     'SLUS20329': {
         'id': 'SLUS20329',
         'title': 'Pro Racer Driver',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c0019bbe-e0ac-4fc4-972e-a5c50caa7405.jpg',
+        'pic0': 'https://images.launchbox-app.com/5c374e45-fddf-41c6-be68-cdfaa9116619.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Pro%20Race%20Driver%20(USA).pdf',
@@ -10857,8 +10857,8 @@ games_ntsc_u = {
     'SLUS21496': {
         'id': 'SLUS21496',
         'title': 'ProStroke Golf - World Tour 2007',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/90b74cfd-2be9-47b5-a3bb-a26fc73dc708.png',
+        'pic0': 'https://images.launchbox-app.com/29995620-375c-4bab-adc4-4efcc7e5f95a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/ProStroke%20Golf-%20World%20Tour%202007%20(USA).pdf',
@@ -10866,8 +10866,8 @@ games_ntsc_u = {
     'SLUS20172': {
         'id': 'SLUS20172',
         'title': 'PRYZM CHAPTER ONE - THE DARK UNICORN',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/9c5bfae3-9853-42f9-8de4-d391761be86f.jpg',
+        'pic0': 'https://images.launchbox-app.com/9d5d51f1-b09b-435b-a658-3993ed2cef91.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/PRYZM%20Chapter%20One-%20Dark%20Unicorn%20(USA).pdf',
@@ -10902,8 +10902,8 @@ games_ntsc_u = {
     'SLUS21339': {
         'id': 'SLUS21339',
         'title': 'Puzzle Challenge - Crosswords and More!',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/74719a64-02a1-44bf-bd23-b7f04c5d5839.jpg',
+        'pic0': 'https://images.launchbox-app.com/865058a7-330e-4f5d-bbf9-8b93100afb57.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Puzzle%20Challenge-%20Crosswords%20and%20More!%20(USA).pdf',
@@ -10920,8 +10920,8 @@ games_ntsc_u = {
     'SLUS20070': {
         'id': 'SLUS20070',
         'title': 'Q-Ball - Billiards Master',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3efcbed8-ef6b-4ebe-afc6-eac67982fbfd.jpg',
+        'pic0': 'https://images.launchbox-app.com/fad3c207-98cc-43ef-a5b1-973ccf43afbe.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Q-Ball%20Billiards%20Master%20(USA).pdf',
@@ -10983,9 +10983,9 @@ games_ntsc_u = {
     'SLUS20361': {
         'id': 'SLUS20361',
         'title': 'Rally Fusion - Race of Champions',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/930cda32-3582-499b-a28a-682685d096a7.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_487c9261-0bc7-4ecc-bbd0-6e2c3d9201d6.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rally%20Fusion-%20Race%20of%20Champions%20(USA).pdf',
     },
@@ -11010,8 +11010,8 @@ games_ntsc_u = {
     'SLUS21012': {
         'id': 'SLUS21012',
         'title': 'Rapala Pro Fishing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/80bed093-46d6-45d8-8dc6-6f7aafa20a2b.jpg',
+        'pic0': 'https://images.launchbox-app.com/4a723e4d-2bbd-4ba3-9f11-dc7ae09c1f8d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rapala%20Pro%20Fishing%20(USA).pdf',
@@ -11114,8 +11114,8 @@ games_ntsc_u = {
     'SLUS20153': {
         'id': 'SLUS20153',
         'title': 'RC REVENGE PRO',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/9077ef34-3141-4210-8ba3-8c3395d6100c.jpg',
+        'pic0': 'https://images.launchbox-app.com/1d240cfa-1f4d-4bc5-8845-f2d5778b8dbe.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/RC%20Revenge%20Pro%20(USA).pdf',
@@ -11141,8 +11141,8 @@ games_ntsc_u = {
     'SLUS21332': {
         'id': 'SLUS21332',
         'title': 'Real World Golf',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/r2_c49a6dc9-1525-471d-b99c-3ccc3bc31cb0.jpg',
+        'pic0': 'https://images.launchbox-app.com/fd5884cc-fe0b-4a48-aed8-4d5e25819ac4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Real%20World%20Golf%20(USA).pdf',
@@ -11150,8 +11150,8 @@ games_ntsc_u = {
     'SLUS21303': {
         'id': 'SLUS21303',
         'title': 'REBEL RAIDERS - OPERATION NIGHTHAWK',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d84ba01e-b490-440e-9b58-a9e6ee246d45.png',
+        'pic0': 'https://images.launchbox-app.com/af44d4e0-0d23-4ce8-9348-1d9828707f43.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rebel%20Raiders-%20Operation%20Nighthawk%20(USA).pdf',
@@ -11177,9 +11177,9 @@ games_ntsc_u = {
     'SLUS20073': {
         'id': 'SLUS20073',
         'title': 'RED FACTION',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f9506772-60d9-472b-b5f4-2972ddc6de43.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/af96a4b4-8b47-43e7-a8bb-3c36d60b3040.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Red%20Faction%20(USA).pdf',
     },
@@ -11204,8 +11204,8 @@ games_ntsc_u = {
     'SLUS20555': {
         'id': 'SLUS20555',
         'title': 'Reel Fishing III',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c70e17ff-b301-447a-a57a-ea0cd8501a9e.jpg',
+        'pic0': 'https://images.launchbox-app.com/6f23f502-463c-47fe-b147-a93b3392f98c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Reel%20Fishing%20III%20(USA).pdf',
@@ -11329,8 +11329,8 @@ games_ntsc_u = {
     'SLUS21737': {
         'id': 'SLUS21737',
         'title': 'Riding Star',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/de45284d-9959-4095-83fa-a09eecdc6461.jpg',
+        'pic0': 'https://images.launchbox-app.com/472a9595-6902-4037-884b-df7b4aa7f4bf.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Riding%20Star%20(USA).pdf',
@@ -11347,8 +11347,8 @@ games_ntsc_u = {
     'SCUS97416': {
         'id': 'SCUS97416',
         'title': 'RISE OF THE KASAI',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a2a0cda6-aa82-4967-82a8-b60c25092da5.jpg',
+        'pic0': 'https://images.launchbox-app.com/c78749a8-0596-4ee4-a06c-f015a33df8fb.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rise%20of%20the%20Kasai%20(USA).pdf',
@@ -11356,8 +11356,8 @@ games_ntsc_u = {
     'SLUS20390': {
         'id': 'SLUS20390',
         'title': 'Risk - Global Domination',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2743edbe-b7f7-4d89-89cb-7d8be1e47dcd.jpg',
+        'pic0': 'https://images.launchbox-app.com/f018473d-7b9c-4517-bf5f-4e47c2045ff9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Risk-%20Global%20Domination%20(USA).pdf',
@@ -11365,8 +11365,8 @@ games_ntsc_u = {
     'SLUS21275': {
         'id': 'SLUS21275',
         'title': 'RIVER KING - A WONDERFUL JOURNEY',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5831fd02-f0dd-4951-8c54-375d54a819e4.jpg',
+        'pic0': 'https://images.launchbox-app.com/1a9ebfb7-abde-4b21-ba68-4a599fb59aad.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/River%20King-%20A%20Wonderful%20Journey%20(USA).pdf',
@@ -11392,8 +11392,8 @@ games_ntsc_u = {
     'SLUS20687': {
         'id': 'SLUS20687',
         'title': 'RoadKill',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/cf345889-3f5c-4a79-a841-b804cac91126.jpg',
+        'pic0': 'https://images.launchbox-app.com/613f4207-9658-4c83-b36f-926608b0b74f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Road%20Kill%20(USA).pdf',
@@ -11401,8 +11401,8 @@ games_ntsc_u = {
     'SLUS20723': {
         'id': 'SLUS20723',
         'title': 'Robin Hood - Defender of the Crown',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b78db046-18e3-49e2-97ca-6e7d6135ffc3.jpg',
+        'pic0': 'https://images.launchbox-app.com/9cb0342e-5647-4917-a203-af6fd64b6310.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Robin%20Hood-%20Defender%20of%20the%20Crown%20(USA).pdf',
@@ -11455,8 +11455,8 @@ games_ntsc_u = {
     'SLUS21876': {
         'id': 'SLUS21876',
         'title': 'Rock Band - Track Pack - Classic Rock',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/135df149-c72f-412c-aff3-3b8420b68f88.jpg',
+        'pic0': 'https://images.launchbox-app.com/f481b85d-4e43-4e7b-9440-070f28b3e597.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rock%20Band%20Track%20Pack-%20Classic%20Rock%20(USA).pdf',
@@ -11491,8 +11491,8 @@ games_ntsc_u = {
     'SLUS21830': {
         'id': 'SLUS21830',
         'title': 'Rock Band - Track Pack Volume 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/12cdb976-ad5f-4af8-9163-02b636bb3043.jpg',
+        'pic0': 'https://images.launchbox-app.com/4e5491e4-0403-408c-a516-a73f3e56e86c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rock%20Band%20Track%20Pack%20Volume%202%20(USA).pdf',
@@ -11527,9 +11527,9 @@ games_ntsc_u = {
     'SLUS20890': {
         'id': 'SLUS20890',
         'title': 'Rocky - Legends',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/75428251-6205-4d0a-b8a4-e441589f0a67.jpg',
+        'pic0': 'https://images.launchbox-app.com/6b701cc0-2785-4c2f-bcd1-bcd851ed761c.png',
+        'pic1': 'https://images.launchbox-app.com/30461579-147b-49e5-b44f-87a1681a74ca.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rocky-%20Legends%20(USA).pdf',
     },
@@ -11546,7 +11546,7 @@ games_ntsc_u = {
         'id': 'SLUS20746',
         'title': 'ROGUE OPS',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_f8f0c84f-00e9-40fc-b85f-75e1a0f01caa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rogue%20Ops%20(USA).pdf',
@@ -11572,9 +11572,9 @@ games_ntsc_u = {
     'SLUS20720': {
         'id': 'SLUS20720',
         'title': 'Romance of the Three Kingdoms VIII',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/faca6e46-d2ea-4ad2-a4c8-33d81409cd96.png',
+        'pic0': 'https://images.launchbox-app.com/d1a78027-39b5-4b23-8eb2-e39ce83db9d6.png',
+        'pic1': 'https://images.launchbox-app.com/r2_88515fb5-409a-433c-8bed-544b428e2419.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Romance%20of%20the%20Three%20Kingdoms%20VIII%20(USA).pdf',
     },
@@ -11599,26 +11599,26 @@ games_ntsc_u = {
     'SLUS21584': {
         'id': 'SLUS21584',
         'title': 'Romance of the Three Kingdoms XI',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f2a72fa0-f143-4dd4-8b3b-af9e315e7011.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_0218ad4c-57de-4fc1-8e7d-d4e78257b568.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Romance%20of%20the%20Three%20Kingdoms%20XI%20(USA).pdf',
     },
     'SLUS21263': {
         'id': 'SLUS21263',
         'title': 'ROMANCING SAGA',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f991b2be-b617-4e8d-b05b-f31f09f166f2.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/f11df5c4-e5c1-4ad8-a63f-4be0e272680e.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Romancing%20SaGa-%20Ministrel%20Song%20(USA).pdf',
     },
     'SLUS20340': {
         'id': 'SLUS20340',
         'title': 'RPG Maker II',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/85624bc1-c045-4c3b-bfff-fc5b7d242288.jpg',
+        'pic0': 'https://images.launchbox-app.com/64a2626e-1aa8-41c4-a6dd-002c20159a41.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/RPG%20Maker%20II%20(USA).pdf',
@@ -11635,8 +11635,8 @@ games_ntsc_u = {
     'SLUS20491': {
         'id': 'SLUS20491',
         'title': 'RTX - RED ROCK',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d030725e-f784-44ee-b7e2-f50e035eb4dc.jpg',
+        'pic0': 'https://images.launchbox-app.com/8cfa8a06-f4df-425b-a644-ea5328c0acc2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/RTX%20Red%20Rock%20(USA).pdf',
@@ -11671,8 +11671,8 @@ games_ntsc_u = {
     'SLUS20174': {
         'id': 'SLUS20174',
         'title': 'Rumble Racing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/663bdd1f-befe-4622-9fca-d77eb0075bb1.jpg',
+        'pic0': 'https://images.launchbox-app.com/8820715e-5df4-4c20-8c59-d17ac8a503b9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rumble%20Racing%20(USA).pdf',
@@ -11680,17 +11680,17 @@ games_ntsc_u = {
     'SLUS20970': {
         'id': 'SLUS20970',
         'title': 'RUMBLE ROSES',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1864aa7a-a9a4-4bce-bbfe-6d08aaa9d94b.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/1a01a924-31a5-4687-9254-05ee2ce3960d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rumble%20Roses%20(USA).pdf',
     },
     'SLUS20109': {
         'id': 'SLUS20109',
         'title': 'RUNE - VIKING WARLORD',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f6dd7511-b164-4bb2-9862-31810fcc4936.jpg',
+        'pic0': 'https://images.launchbox-app.com/a1eeb7ba-412c-44d7-a728-aa8ee092de22.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rune-%20Viking%20Warlord%20(USA).pdf',
@@ -11698,9 +11698,9 @@ games_ntsc_u = {
     'SLUS20471': {
         'id': 'SLUS20471',
         'title': 'RYGAR - THE LEGENDARY ADVENTURE',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2d33e796-cfd6-4cc5-aac9-e29e9725cec3.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/f84223d6-0033-4ebc-b774-e0e0142f74b0.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Rygar-%20The%20Legendary%20Adventure%20(USA).pdf',
     },
@@ -11716,26 +11716,26 @@ games_ntsc_u = {
     'SLUS21927': {
         'id': 'SLUS21927',
         'title': 'Sakura Wars - So Long My Love',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/401e088d-89d1-41b1-b853-b67aaff1ba35.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/a176508d-08a9-48c7-8366-21c19d1caebc.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sakura%20Wars-%20So%20Long,%20My%20Love%20(USA).pdf',
     },
     'SLUS21930': {
         'id': 'SLUS21930',
         'title': 'Sakura Wars - So Long My Love',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/401e088d-89d1-41b1-b853-b67aaff1ba35.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/a176508d-08a9-48c7-8366-21c19d1caebc.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sakura%20Wars-%20So%20Long,%20My%20Love%20(USA).pdf',
     },
     'SLUS20378': {
         'id': 'SLUS20378',
         'title': 'Salt Lake 2002',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a2b98371-52fa-4679-be01-47f2dd847513.jpg',
+        'pic0': 'https://images.launchbox-app.com/d6793330-c901-4151-b8a7-17604d7168d6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Salt%20Lake%202002%20(USA).pdf',
@@ -11752,9 +11752,9 @@ games_ntsc_u = {
     'SLUS20899': {
         'id': 'SLUS20899',
         'title': 'SAMURAI JACK - THE SHADOW OF AKU',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/5971d732-c738-42df-8b92-b4ae4dd88d60.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/3c56c581-7639-4d1e-8d58-c8a8548cb349.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Samurai%20Jack-%20The%20Shadow%20of%20Aku%20(USA).pdf',
     },
@@ -11779,17 +11779,17 @@ games_ntsc_u = {
     'SLUS21080': {
         'id': 'SLUS21080',
         'title': 'Samurai Warriors - Xtreme Legends',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/adcf9fa5-1042-4fa8-ae38-823d6afc8002.png',
+        'pic0': 'https://images.launchbox-app.com/c67f358a-1fa6-49b9-b15e-2f53252b021e.png',
+        'pic1': 'https://images.launchbox-app.com/b99d1aa6-af72-46ae-a0fb-5c67f31b5d35.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Samurai%20Warriors-%20Xtreme%20Legends%20(USA).pdf',
     },
     'SLUS21462': {
         'id': 'SLUS21462',
         'title': 'Samurai Warriors 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ffb42de7-7f2d-4564-90c3-76fcee22cf73.png',
+        'pic0': 'https://images.launchbox-app.com/c0212257-1353-4bca-8c2d-e9e8d2818b48.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Samurai%20Warriors%202%20(USA).pdf',
@@ -11797,8 +11797,8 @@ games_ntsc_u = {
     'SLUS21585': {
         'id': 'SLUS21585',
         'title': 'Samurai Warriors 2 - Empires',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ba410622-4741-4d5c-9f90-94c6e9626f6b.jpg',
+        'pic0': 'https://images.launchbox-app.com/88a72317-9feb-4107-9610-df2a7c8e463f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Samurai%20Warriors%202-%20Empires%20(USA).pdf',
@@ -11815,17 +11815,17 @@ games_ntsc_u = {
     'SLUS21187': {
         'id': 'SLUS21187',
         'title': 'SAMURAI WESTERN',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/c20e83b0-4138-4de1-a30d-b7dc17136586.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/680b7914-5c89-4bc0-9e12-97c23550d617.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Samurai%20Western%20(USA).pdf',
     },
     'SLUS20640': {
         'id': 'SLUS20640',
         'title': 'Saturday Night Speedway',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1536060c-4a41-421f-b12b-b132f0caa6ca.jpg',
+        'pic0': 'https://images.launchbox-app.com/5f54f923-7e28-45c5-9a6e-4b208bb73bc0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Saturday%20Night%20Speedway%20(USA).pdf',
@@ -11833,8 +11833,8 @@ games_ntsc_u = {
     'SLUS20430': {
         'id': 'SLUS20430',
         'title': 'Savage Skies',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/21378eea-6b8c-4f21-bbfd-85a7f5990c8c.jpg',
+        'pic0': 'https://images.launchbox-app.com/c07524a1-f8dd-43e7-ad67-5f9e8929b58c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Savage%20Skies%20(USA).pdf',
@@ -11842,8 +11842,8 @@ games_ntsc_u = {
     'SLUS21817': {
         'id': 'SLUS21817',
         'title': 'SBK - Superbike World Championship',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5511a638-b112-4220-9ad4-9ee1982feaba.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_c22f4982-e2f0-4470-bba0-4431fb3daa06.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SBK%20Superbike%20World%20Championship%20(USA).pdf',
@@ -11851,9 +11851,9 @@ games_ntsc_u = {
     'SLUS20957': {
         'id': 'SLUS20957',
         'title': 'SCALER',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/21a67f20-b177-4b32-8d54-fbaf23317ca3.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/f70765ab-e2d1-442c-a99a-3ecd6127fb19.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Scaler%20(USA).pdf',
     },
@@ -11896,8 +11896,8 @@ games_ntsc_u = {
     'SLUS20701': {
         'id': 'SLUS20701',
         'title': 'SCOOBY-DOO! - MYSTERY MAYHEM',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/96fee564-222f-4e6b-b3cf-ccccf4ca5465.jpg',
+        'pic0': 'https://images.launchbox-app.com/0141b609-3e42-48de-87fe-ff1033b91c7a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Scooby-Doo!%20Mystery%20Mayhem%20(USA).pdf',
@@ -11914,8 +11914,8 @@ games_ntsc_u = {
     'SLUS21091': {
         'id': 'SLUS21091',
         'title': 'SCOOBY-DOO! - UNMASKED',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/56e56e94-bce7-44a7-9337-ae3c04228c58.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e327308-5000-4b7b-8157-24e29f048de8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Scooby-Doo!%20Unmasked%20(USA).pdf',
@@ -11923,8 +11923,8 @@ games_ntsc_u = {
     'SLUS21850': {
         'id': 'SLUS21850',
         'title': 'Score International - Baja 1000',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5fbf7520-74f0-4330-a9cc-27c3b76c3524.jpg',
+        'pic0': 'https://images.launchbox-app.com/14e967a0-6631-430f-8a71-44602f459efe.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/BAJA%201000%20(Score%20International)%20(USA).pdf',
@@ -11932,8 +11932,8 @@ games_ntsc_u = {
     'SLUS20698': {
         'id': 'SLUS20698',
         'title': 'SD GUNDAM FORCE - SHOWDOWN!',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/039daec2-ecc7-49fb-88e5-91f15288019a.jpg',
+        'pic0': 'https://images.launchbox-app.com/fbb2045a-fc1e-46ab-af08-28aa3e3d9c93.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SD%20Gundam%20Force-%20Showdown!%20(USA).pdf',
@@ -11941,8 +11941,8 @@ games_ntsc_u = {
     'SLUS21741': {
         'id': 'SLUS21741',
         'title': 'Sea Monsters - A Prehistoric Adventure',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/041f1f6d-465e-41ca-b46a-8cd503fbb79b.jpg',
+        'pic0': 'https://images.launchbox-app.com/7638f07f-3326-4683-9001-60cba3c49908.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sea%20Monsters-%20A%20Prehistoric%20Adventure%20(USA).pdf',
@@ -11968,9 +11968,9 @@ games_ntsc_u = {
     'SCUS97623': {
         'id': 'SCUS97623',
         'title': 'SECRET AGENT CLANK',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/4b877171-7a01-48f4-aaa5-51fc2621f0fd.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/be28b478-a748-42ba-9011-32fed4b8e4ee.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Secret%20Agent%20Clank%20(USA).pdf',
     },
@@ -11995,8 +11995,8 @@ games_ntsc_u = {
     'SLUS20606': {
         'id': 'SLUS20606',
         'title': 'SEEK & DESTROY',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/r2_a24ff01a-d20a-4077-b834-4e7b8f05935e.jpg',
+        'pic0': 'https://images.launchbox-app.com/a19f0d8a-eea7-4e57-be52-7a21e0157e82.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Seek%20and%20Destroy%20(USA).pdf',
@@ -12012,8 +12012,8 @@ games_ntsc_u = {
     'SLUS21009': {
         'id': 'SLUS21009',
         'title': 'SEGA CLASSIC COLLECTION',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/02680f85-7bab-47df-94de-b5b13838b903.jpg',
+        'pic0': 'https://images.launchbox-app.com/d06ad38c-87e9-486c-ab11-d0582a4804e6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sega%20Classics%20Collection%20(USA).pdf',
@@ -12030,8 +12030,8 @@ games_ntsc_u = {
     'SLUS20509': {
         'id': 'SLUS20509',
         'title': 'Sega Soccer Slam',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b1322698-20e6-4736-a8de-7b3c9d1d56e9.jpg',
+        'pic0': 'https://images.launchbox-app.com/93a8c491-0e34-4f64-a325-97cd4186f5c4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sega%20Soccer%20Slam%20(USA).pdf',
@@ -12039,8 +12039,8 @@ games_ntsc_u = {
     'SLUS20480': {
         'id': 'SLUS20480',
         'title': 'Sega Sports Tennis',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d220a9fe-51f6-4864-9302-415bceff65b6.jpg',
+        'pic0': 'https://images.launchbox-app.com/379615fa-23e4-44fe-a77b-7432fad795fb.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sega%20Sports%20Tennis%20(USA).pdf',
@@ -12048,8 +12048,8 @@ games_ntsc_u = {
     'SLUS20999': {
         'id': 'SLUS20999',
         'title': 'Sega Superstars',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a3bd6c89-3b8d-4783-a9ca-dd7c7bc2239f.jpg',
+        'pic0': 'https://images.launchbox-app.com/d6f339c4-7a67-49d4-9b2e-18ff93d04faa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sega%20SuperStars%20(USA).pdf',
@@ -12066,8 +12066,8 @@ games_ntsc_u = {
     'SLUS20907': {
         'id': 'SLUS20907',
         'title': 'Serious Sam - Next Encounter',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/7780feee-3f0b-4d7c-a69a-4d7ed1455568.jpg',
+        'pic0': 'https://images.launchbox-app.com/e1efe6e0-2317-47bb-8929-53eed70d3a36.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Serious%20Sam-%20Next%20Encounter%20(USA).pdf',
@@ -12076,7 +12076,7 @@ games_ntsc_u = {
         'id': 'SLUS20621',
         'title': 'SEVEN SAMURAI 20XX',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ecac5b9c-4175-4409-a63f-fe111f6d7248.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Seven%20Samurai%2020XX%20(USA).pdf',
@@ -12156,17 +12156,17 @@ games_ntsc_u = {
     'SLUS21261': {
         'id': 'SLUS21261',
         'title': 'SHADOW THE HEDGEHOG',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/621e3689-a7ab-490d-8991-72e4fd2c2306.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/9e63ab1d-7275-4882-a1de-b6bbf3c7f8e0.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shadow%20the%20Hedgehog%20(USA).pdf',
     },
     'SLUS20953': {
         'id': 'SLUS20953',
         'title': 'SHAMAN KING - POWER OF SPIRIT',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b9f17956-aacb-4bda-9996-f0d3f9e1f9f5.jpg',
+        'pic0': 'https://images.launchbox-app.com/3ff6c7e5-236b-4041-b0f8-03b056573102.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shaman%20King-%20Power%20of%20Spirit%20(USA).pdf',
@@ -12192,9 +12192,9 @@ games_ntsc_u = {
     'SLUS20828': {
         'id': 'SLUS20828',
         'title': 'ShellShock - Nam \'67',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/68366bef-b973-47ef-b9e8-858e17061514.png',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/2476847c-41e4-48c5-9f84-c871043cbbf3.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/ShellShock-%20Nam%20\'67%20(USA).pdf',
     },
@@ -12291,9 +12291,9 @@ games_ntsc_u = {
     'SLUS21567': {
         'id': 'SLUS21567',
         'title': 'SHINING FORCE EXA',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/208948fe-8c01-4ef6-9e5d-b89e82d729dc.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/0dcb909c-63fb-4003-aeae-a47baf7695fd.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shining%20Force%20EXA%20(USA).pdf',
     },
@@ -12309,26 +12309,26 @@ games_ntsc_u = {
     'SLUS21063': {
         'id': 'SLUS21063',
         'title': 'SHINING TEARS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/6b67a5f9-2a15-4441-ac2e-a244f97da307.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/6cd13950-80ef-43f7-a5a3-079622cb967b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shining%20Tears%20(USA).pdf',
     },
     'SLUS20459': {
         'id': 'SLUS20459',
         'title': 'SHINOBI',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2677ec22-f248-44e2-adbb-89cc829891d1.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/15b8d0d7-268a-4eca-b30e-5c4deb55342f.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shinobi%20(USA).pdf',
     },
     'SLUS21857': {
         'id': 'SLUS21857',
         'title': 'Short Track Racing - Trading Paint',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/4d9e7cae-9338-4254-bf77-019c5b8d8e9f.jpg',
+        'pic0': 'https://images.launchbox-app.com/f68636a8-ee64-4c7c-9b17-7cdee710a0fb.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Short%20Track%20Racing-%20Trading%20Paint%20(USA).pdf',
@@ -12336,8 +12336,8 @@ games_ntsc_u = {
     'SLUS21017': {
         'id': 'SLUS21017',
         'title': 'Showdown - Legends of Wrestling',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e2bc1a02-40b5-43e2-a4d5-ae0a2720b33b.jpg',
+        'pic0': 'https://images.launchbox-app.com/9f1ac4eb-d9e9-4d8e-9989-61e1b0c0d762.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Showdown-%20Legends%20of%20Wrestling%20(USA).pdf',
@@ -12399,8 +12399,8 @@ games_ntsc_u = {
     'SLUS20078': {
         'id': 'SLUS20078',
         'title': 'SILENT SCOPE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/04f3e9d7-7bee-44f9-bb97-1a1d2477edde.jpg',
+        'pic0': 'https://images.launchbox-app.com/bb08e1d9-7b4b-43cc-be60-368cc25a37e2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Silent%20Scope%20(USA).pdf',
@@ -12417,8 +12417,8 @@ games_ntsc_u = {
     'SLUS20514': {
         'id': 'SLUS20514',
         'title': 'Silent Scope 3',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/89fe8193-28b6-40ca-9abc-c2748d7980d2.jpg',
+        'pic0': 'https://images.launchbox-app.com/4bf28f8f-7f01-47b5-814c-6c70915c5a07.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Silent%20Scope%203%20(USA).pdf',
@@ -12471,8 +12471,8 @@ games_ntsc_u = {
     'SCUS97642': {
         'id': 'SCUS97642',
         'title': 'SingStar Abba',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ba3f8cf0-08d2-4f2b-992b-73fab02470c5.jpg',
+        'pic0': 'https://images.launchbox-app.com/ff3e52ea-feba-4db3-a22b-acbbd2c51190.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20ABBA%20(USA).pdf',
@@ -12517,7 +12517,7 @@ games_ntsc_u = {
         'id': 'SCUS94346',
         'title': 'SingStar Latino',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/c7c3c503-f0a5-4c98-95a9-c5940aa6bc52.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20Latino%20(USA).pdf',
@@ -12525,8 +12525,8 @@ games_ntsc_u = {
     'SCUS97640': {
         'id': 'SCUS97640',
         'title': 'SingStar Legends',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1689fa18-70ff-46d5-81ea-6ec4ced0a96d.jpg',
+        'pic0': 'https://images.launchbox-app.com/2518ced7-4bfe-4fd7-888b-046e398079a9.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20Legends%20(USA).pdf',
@@ -12552,8 +12552,8 @@ games_ntsc_u = {
     'SCUS97649': {
         'id': 'SCUS97649',
         'title': 'SingStar Pop Vol.2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/7866f2d2-ab9b-422f-94d8-e2310ff49ef6.jpg',
+        'pic0': 'https://images.launchbox-app.com/d589d9f8-1c59-4931-a74c-199fbd30d5d8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20Pop%20Vol.%202%20(USA).pdf',
@@ -12561,9 +12561,9 @@ games_ntsc_u = {
     'SCUS97643': {
         'id': 'SCUS97643',
         'title': 'SingStar Queen',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/01877f19-3075-429e-b21f-ddd08ae87a38.jpg',
+        'pic0': 'https://images.launchbox-app.com/ba7bffa6-85db-4fbd-89c4-5ce0f08fbfbe.png',
+        'pic1': 'https://images.launchbox-app.com/1a8e7beb-a2ba-4fa5-9801-8e3f567570b5.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20Queen%20(USA).pdf',
     },
@@ -12597,8 +12597,8 @@ games_ntsc_u = {
     'SLUS20886': {
         'id': 'SLUS20886',
         'title': 'SITTING DUCKS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d24e6bdd-0dcc-4e8a-9b0f-9490e34eebb6.png',
+        'pic0': 'https://images.launchbox-app.com/889a7fe8-af25-4000-bff8-cf24ec666dbc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sitting%20Ducks%20(USA).pdf',
@@ -12606,8 +12606,8 @@ games_ntsc_u = {
     'SLUS21839': {
         'id': 'SLUS21839',
         'title': 'SKI & SHOOT',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b9cf8c7b-d8c7-40aa-8668-195e884c21ab.jpg',
+        'pic0': 'https://images.launchbox-app.com/1f9a4462-4ce4-4f34-8d30-5f2f2f6fa3cf.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ski%20and%20Shoot%20(USA).pdf',
@@ -12642,8 +12642,8 @@ games_ntsc_u = {
     'SLUS20363': {
         'id': 'SLUS20363',
         'title': 'SLED STORM',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a26671ef-1511-431c-b3cf-1baf0bbb1e84.jpg',
+        'pic0': 'https://images.launchbox-app.com/baf14b7b-2ad6-4371-ac33-46bc162ce79d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sled%20Storm%20(USA).pdf',
@@ -12678,17 +12678,17 @@ games_ntsc_u = {
     'SLUS20620': {
         'id': 'SLUS20620',
         'title': 'SMASH CARS',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/824797d8-c079-47e8-8f4f-6c1b17584302.jpg',
+        'pic0': 'https://images.launchbox-app.com/2487c79d-05a4-46f3-8c70-6dfd30691b5d.png',
+        'pic1': 'https://images.launchbox-app.com/r2_a2012204-1af6-4606-8bff-4c89730a0f59.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Smash%20Cars%20(USA).pdf',
     },
     'SLUS20286': {
         'id': 'SLUS20286',
         'title': 'SMASH COURT TENNIS PRO TOURNAMENT',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/dd65ee62-8ee9-4716-8713-773ef2bf08cd.jpg',
+        'pic0': 'https://images.launchbox-app.com/78ff5123-440e-4cd6-877f-47e13bf2a6ed.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Smash%20Court%20Tennis%20Pro%20Tournament%20(USA).pdf',
@@ -12723,9 +12723,9 @@ games_ntsc_u = {
     'SLUS21231': {
         'id': 'SLUS21231',
         'title': 'Snipers Elite',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/ef4ac77d-5dcc-4310-95b6-ba13cfc23e63.jpg',
+        'pic0': 'https://images.launchbox-app.com/68f39362-d327-4a7f-83d4-35d9f4af8cae.png',
+        'pic1': 'https://images.launchbox-app.com/1474177f-1591-4d1a-aa32-1cdd1c537795.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sniper%20Elite%20(USA).pdf',
     },
@@ -12741,8 +12741,8 @@ games_ntsc_u = {
     'SLUS21130': {
         'id': 'SLUS21130',
         'title': 'SnoCross 2 featuring Blair Morgan',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b5a740b5-ed7a-4874-a2b7-0ca2d0c4973e.jpg',
+        'pic0': 'https://images.launchbox-app.com/7c8752af-9c71-43c4-903d-aa29987d1a84.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SnoCross%202-%20featuring%20Blair%20Morgan%20(USA).pdf',
@@ -12759,8 +12759,8 @@ games_ntsc_u = {
     'SLUS20196': {
         'id': 'SLUS20196',
         'title': 'Soccer America - International Cup',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5176016f-f25b-4101-ba7a-9f9e71106e85.jpg',
+        'pic0': 'https://images.launchbox-app.com/8061887d-254e-4745-8ccc-3be91d9d48ba.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Soccer%20America-%20International%20Cup%20(USA).pdf',
@@ -12768,8 +12768,8 @@ games_ntsc_u = {
     'SCUS97134': {
         'id': 'SCUS97134',
         'title': 'SOCOM - U.S. NAVY SEALS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fd517ba1-a94a-4ce4-b15d-14ce71a00674.jpg',
+        'pic0': 'https://images.launchbox-app.com/aae3e156-9b56-4df5-838a-818e603bbf12.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SOCOM-%20U.S.%20Navy%20SEALs%20(USA).pdf',
@@ -12777,8 +12777,8 @@ games_ntsc_u = {
     'SCUS97230': {
         'id': 'SCUS97230',
         'title': 'SOCOM - U.S. NAVY SEALS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fd517ba1-a94a-4ce4-b15d-14ce71a00674.jpg',
+        'pic0': 'https://images.launchbox-app.com/aae3e156-9b56-4df5-838a-818e603bbf12.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SOCOM-%20U.S.%20Navy%20SEALs%20(USA).pdf',
@@ -12786,8 +12786,8 @@ games_ntsc_u = {
     'SCUS97545': {
         'id': 'SCUS97545',
         'title': 'SOCOM - U.S. Navy SEALs - Combined Assault',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a0718045-14bc-4a26-8406-340a64975049.jpg',
+        'pic0': 'https://images.launchbox-app.com/812bd0fa-2a99-4bce-9c0b-1eea0e8ea788.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SOCOM-%20U.S.%20Navy%20SEALs-%20Combined%20Assault%20(USA).pdf',
@@ -12795,8 +12795,8 @@ games_ntsc_u = {
     'SCUS97275': {
         'id': 'SCUS97275',
         'title': 'SOCOM II - U.S. Navy SEALs',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/33f4e151-0718-4fdb-9343-23f828872bd3.jpg',
+        'pic0': 'https://images.launchbox-app.com/4308805c-1b9a-40b3-85fa-ae94ea0a3318.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SOCOM-%20U.S.%20Navy%20SEALs%20II%20(USA).pdf',
@@ -12804,8 +12804,8 @@ games_ntsc_u = {
     'SCUS97474': {
         'id': 'SCUS97474',
         'title': 'SOCOM 3 - U.S. Navy SEALs',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a6c5b21d-685c-4dd5-b8d0-bb6a7cb33cbf.jpg',
+        'pic0': 'https://images.launchbox-app.com/06e4e921-ea68-4d2b-bcdd-0bc8e55d6d04.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SOCOM-%20U.S.%20Navy%20SEALs%203%20(USA).pdf',
@@ -12814,7 +12814,7 @@ games_ntsc_u = {
         'id': 'SLUS20084',
         'title': 'SOLDIER OF FORTUNE - GOLD EDITION',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_718798e5-2fee-45f3-8858-9cad811a9d43.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Soldier%20of%20Fortune-%20Gold%20Edition%20(USA).pdf',
@@ -12822,18 +12822,18 @@ games_ntsc_u = {
     'SLUS20718': {
         'id': 'SLUS20718',
         'title': 'SONIC HEROES',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ee68d1a9-0164-4f59-810e-7d4af371781c.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/195976e2-a0ff-4f94-be4a-74ec4a0dac13.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sonic%20Heroes%20(USA).pdf',
     },
     'SLUS20917': {
         'id': 'SLUS20917',
         'title': 'Sonic Mega Collection Plus',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d32bea19-3db6-4609-ae40-b4def895f111.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/2679101b-dd8c-4384-b034-6dcbae37ed02.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sonic%20Mega%20Collection%20Plus%20(USA).pdf',
     },
@@ -12858,9 +12858,9 @@ games_ntsc_u = {
     'SLUS21846': {
         'id': 'SLUS21846',
         'title': 'SONIC UNLEASHED',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/bae553d6-0771-48a4-92da-8d0c82b04f43.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/35da39b6-59d0-49af-9579-0526f0735ff2.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sonic%20Unleashed%20(USA).pdf',
     },
@@ -12903,9 +12903,9 @@ games_ntsc_u = {
     'SLUS20807': {
         'id': 'SLUS20807',
         'title': 'SPACE CHANNEL 5 - SPECIAL EDITION',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/066e2937-d748-4b53-8696-c440a516e96e.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/0cfb74f9-4038-425b-9d29-170ffaede2a1.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Space%20Channel%205%20Special%20Edition%20(USA).pdf',
     },
@@ -12921,18 +12921,18 @@ games_ntsc_u = {
     'SLUS21212': {
         'id': 'SLUS21212',
         'title': 'Spartan - Total Warrior',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/51a9ab59-b993-41b2-91aa-39bded9db215.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_b6e3eb3b-4bc0-4bc8-95f8-432e372620c6.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Spartan-%20Total%20Warrior%20(USA).pdf',
     },
     'SLUS20707': {
         'id': 'SLUS20707',
         'title': 'Spawn- Armageddon',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/fe900c9e-0f31-4372-b6c3-d882e12ef88e.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_fc9ffa7d-ef5e-4ecc-a6f0-42394bc49a91.png',
+        'pic1': 'https://images.launchbox-app.com/dc46fc34-9dd0-43f2-ad7b-b820c23c614f.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Spawn-%20Armageddon%20(USA).pdf',
     },
@@ -12957,9 +12957,9 @@ games_ntsc_u = {
     'SLUS20482': {
         'id': 'SLUS20482',
         'title': 'SPHINX AND THE CURSED MUMMY',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/a6e25a6c-0c6e-408b-bb1c-abc550f81868.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/912c4565-6dc1-487e-a47d-79133bc4fcd4.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sphinx%20and%20the%20Cursed%20Mummy%20(USA).pdf',
     },
@@ -13002,17 +13002,17 @@ games_ntsc_u = {
     'SLUS21822': {
         'id': 'SLUS21822',
         'title': 'Spider-Man - Web of Shadows - Amazing Allies Edition',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_58a72e00-8010-442f-9c5f-ccd5258c2aa1.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/577d9550-094a-4443-a178-1cba21a70737.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Spider-Man-%20Web%20of%20Shadows%20(Amazing%20Allies%20Edition)%20(USA).pdf',
     },
     'SLUS20223': {
         'id': 'SLUS20223',
         'title': 'SPLASHDOWN',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/cc9f0d78-99e6-4df5-980d-9bb952b974a9.jpg',
+        'pic0': 'https://images.launchbox-app.com/b6278417-c4aa-45de-8750-e211c157cda4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Splashdown%20(USA).pdf',
@@ -13092,8 +13092,8 @@ games_ntsc_u = {
     'SLUS21418': {
         'id': 'SLUS21418',
         'title': 'Sprint Cars - Road to Knoxville',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8801fb41-9ad5-417b-8e1e-90f0e6bd6409.jpg',
+        'pic0': 'https://images.launchbox-app.com/6e4f79a7-2707-4692-b0cb-c04dd8d8af60.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sprint%20Cars-%20Road%20to%20Knoxville%20(USA).pdf',
@@ -13101,8 +13101,8 @@ games_ntsc_u = {
     'SLUS21601': {
         'id': 'SLUS21601',
         'title': 'Sprint Cars 2 - Showdown at Eldora',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b96f3cb0-578b-40f4-885a-2ba5149d270b.jpg',
+        'pic0': 'https://images.launchbox-app.com/9d2c3852-6aa9-4bda-9ed9-d29017e105ce.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sprint%20Cars%202-%20Showdown%20at%20Eldora%20(USA).pdf',
@@ -13110,9 +13110,9 @@ games_ntsc_u = {
     'SLUS20856': {
         'id': 'SLUS20856',
         'title': 'SPY FICTION',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/9e8753cf-d53d-4b62-96f9-d396e0d24a09.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/afdd172e-eaae-4bd2-8566-aa96b60081ca.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Spy%20Fiction%20(USA).pdf',
     },
@@ -13128,9 +13128,9 @@ games_ntsc_u = {
     'SLUS21421': {
         'id': 'SLUS21421',
         'title': 'Spy Hunter - Nowhere to Run',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/b787a9ba-4fb2-470d-b53c-18b32475911f.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/c8b697bd-05d0-4cdf-9541-ab494d13e914.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Spy%20Hunter-%20Nowhere%20To%20Run%20(USA).pdf',
     },
@@ -13173,8 +13173,8 @@ games_ntsc_u = {
     'SLUS20095': {
         'id': 'SLUS20095',
         'title': 'SSX',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ac68d92d-0e00-4a45-9d7a-ae024a0845b8.jpg',
+        'pic0': 'https://images.launchbox-app.com/2d9e7bc1-8087-4a9e-b68b-ce4f6d3204a6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SSX%20(USA).pdf',
@@ -13182,8 +13182,8 @@ games_ntsc_u = {
     'SLUS21278': {
         'id': 'SLUS21278',
         'title': 'SSX - On Tour',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/dbb79285-698d-4a45-aa77-6fe00cabe2ad.jpg',
+        'pic0': 'https://images.launchbox-app.com/991b403b-8870-4ce2-9bbc-25fd105704c6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SSX-%20On%20Tour%20(USA).pdf',
@@ -13191,9 +13191,9 @@ games_ntsc_u = {
     'SLUS20772': {
         'id': 'SLUS20772',
         'title': 'SSX 3',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2f7c6f09-09f4-4f32-9649-6a57eccfa581.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/25533f05-cf99-42eb-95f6-7e0fd14ed465.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SSX%203%20(USA).pdf',
     },
@@ -13218,8 +13218,8 @@ games_ntsc_u = {
     'SLUS21259': {
         'id': 'SLUS21259',
         'title': 'Stacked with Daniel Negreanu',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8086d007-34a7-43fe-b6a5-e02375e05c8b.jpg',
+        'pic0': 'https://images.launchbox-app.com/ccc7570b-00a3-4ee1-a9ce-f9b32ee8956a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Stacked%20with%20Daniel%20Negreanu%20(USA).pdf',
@@ -13245,8 +13245,8 @@ games_ntsc_u = {
     'SLUS21630': {
         'id': 'SLUS21630',
         'title': 'Star Trek - Conquest',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/291fcc71-c25b-445f-a794-a7ce86cb66ae.jpg',
+        'pic0': 'https://images.launchbox-app.com/dbda7e8e-b8a0-4239-aa66-646285ce86ae.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Star%20Trek-%20Conquest%20(USA).pdf',
@@ -13254,8 +13254,8 @@ games_ntsc_u = {
     'SLUS21396': {
         'id': 'SLUS21396',
         'title': 'Star Trek - Encounters',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/03c41cac-a079-456a-80c7-3244b7d42630.jpg',
+        'pic0': 'https://images.launchbox-app.com/bafe0097-9ea5-41ea-82fc-26446ac9b30e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Star%20Trek-%20Encounters%20(USA).pdf',
@@ -13263,8 +13263,8 @@ games_ntsc_u = {
     'SLUS20112': {
         'id': 'SLUS20112',
         'title': 'STAR TREK - SHATTERED UNIVERSE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/dbb3522f-3bef-4977-9074-fa33bc4e931a.jpg',
+        'pic0': 'https://images.launchbox-app.com/f96f15ec-a8b6-4edc-adb5-ee5eaeb3b2a6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Star%20Trek-%20Shattered%20Universe%20(USA).pdf',
@@ -13272,9 +13272,9 @@ games_ntsc_u = {
     'SLUS20227': {
         'id': 'SLUS20227',
         'title': 'Star Trek Voyager - Elite Force',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0c67887e-6013-4c46-83b5-1e130ceb1e06.png',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/421e5121-566b-412c-906c-135273a81406.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Star%20Trek%20Voyager-%20Elite%20Force%20(USA).pdf',
     },
@@ -13326,8 +13326,8 @@ games_ntsc_u = {
     'SLUS20268': {
         'id': 'SLUS20268',
         'title': 'STAR WARS - RACER REVENGE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/553c8a22-8eb2-46b9-a434-3531695de2f7.jpg',
+        'pic0': 'https://images.launchbox-app.com/1e163309-b371-4223-84c3-14a0ca78a280.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Star%20Wars-%20Racer%20Revenge%20(USA).pdf',
@@ -13353,9 +13353,9 @@ games_ntsc_u = {
     'SLUS20510': {
         'id': 'SLUS20510',
         'title': 'STAR WARS - THE CLONE WARS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f0eb5c26-f828-429e-9af9-4d72dbae5824.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/01bb02dc-276e-4e1e-8d64-16fd06c28d12.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Star%20Wars-%20The%20Clone%20Wars%20(USA).pdf',
     },
@@ -13398,8 +13398,8 @@ games_ntsc_u = {
     'SLUS20966': {
         'id': 'SLUS20966',
         'title': 'STATE OF EMERGENCY 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fa358c2e-f4d3-47b2-8e37-eaaa9627f36b.png',
+        'pic0': 'https://images.launchbox-app.com/b6bb7e7b-f00b-4727-b5b1-2eee61f286ef.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/State%20of%20Emergency%202%20(USA).pdf',
@@ -13425,8 +13425,8 @@ games_ntsc_u = {
     'SLUS21099': {
         'id': 'SLUS21099',
         'title': 'Stolen',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1044548e-fdda-4e87-b70f-cbf14ed50232.png',
+        'pic0': 'https://images.launchbox-app.com/797e47f0-cc7e-4a6a-a19d-c618e6374567.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Stolen%20(USA).pdf',
@@ -13434,8 +13434,8 @@ games_ntsc_u = {
     'SLUS21497': {
         'id': 'SLUS21497',
         'title': 'STRAWBERRY SHORTCAKE - THE SWEET DREAMS GAME',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1f457957-b17b-4550-8551-b23cf02db695.jpg',
+        'pic0': 'https://images.launchbox-app.com/c8473b78-0e36-4d7d-94db-0048cb82f7cc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Strawberry%20Shortcake-%20The%20Sweet%20Dreams%20Game%20(USA).pdf',
@@ -13470,8 +13470,8 @@ games_ntsc_u = {
     'SLUS20299': {
         'id': 'SLUS20299',
         'title': 'Street Hoops',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8d502941-175d-463c-91da-85f412fdafea.jpg',
+        'pic0': 'https://images.launchbox-app.com/3c529127-eca3-411f-a994-e8ea64a5455d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Street%20Hoops%20(USA).pdf',
@@ -13479,8 +13479,8 @@ games_ntsc_u = {
     'SLUS20182': {
         'id': 'SLUS20182',
         'title': 'STRETCH PANIC',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/57a3531d-f8be-41ad-848a-0d4a0a4d68ce.png',
+        'pic0': 'https://images.launchbox-app.com/73447761-53a8-45b2-a8ac-de2790e3e6dc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Stretch%20Panic%20(USA).pdf',
@@ -13506,8 +13506,8 @@ games_ntsc_u = {
     'SLUS20218': {
         'id': 'SLUS20218',
         'title': 'Stunt GP',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e6940278-b472-4c4a-a91a-f44d9a3a912b.jpg',
+        'pic0': 'https://images.launchbox-app.com/42a3c449-cb60-4a58-9690-da425904ce92.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Stunt%20GP%20(USA).pdf',
@@ -13524,9 +13524,9 @@ games_ntsc_u = {
     'SLUS21626': {
         'id': 'SLUS21626',
         'title': 'Stuntman - Ignition',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/33464cd9-44de-45bc-ad9c-14c8de2e4878.png',
+        'pic0': 'https://images.launchbox-app.com/9ebc8bf5-080e-462c-976a-ff4e0159bcee.png',
+        'pic1': 'https://images.launchbox-app.com/r2_8ad25782-ec1e-4d71-9f6f-965f050d3759.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Stuntman-%20Ignition%20(USA).pdf',
     },
@@ -13569,17 +13569,17 @@ games_ntsc_u = {
     'SLUS22145': {
         'id': 'SLUS22145',
         'title': 'Suikoden Tactics',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/f27d7f20-6fd1-4890-a43d-5e12c751e86f.jpg',
+        'pic0': 'https://images.launchbox-app.com/9639fb10-2e9c-450e-a216-b97b82d4e80c.png',
+        'pic1': 'https://images.launchbox-app.com/5f22e369-1908-48ac-92ee-1d89d5fa3341.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Suikoden%20Tactics%20(USA).pdf',
     },
     'SLUS21786': {
         'id': 'SLUS21786',
         'title': 'SUMMER ATHLETICS - THE ULTIMATE CHALLENGE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5682ce1f-321e-475d-ab5c-8ecee9ad07bc.jpg',
+        'pic0': 'https://images.launchbox-app.com/f6634a5f-a550-4028-895e-0f4524b7e7b3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Summer%20Athletics-%20The%20Ultimate%20Challenge%20(USA).pdf',
@@ -13587,9 +13587,9 @@ games_ntsc_u = {
     'SLUS20634': {
         'id': 'SLUS20634',
         'title': 'SUMMER HEAT BEACH VOLLEYBALL',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/9214c46c-0598-4188-9efd-df4c54981383.jpg',
+        'pic0': 'https://images.launchbox-app.com/f111919b-a5bb-4247-81f3-e208e8da7cd5.png',
+        'pic1': 'https://images.launchbox-app.com/0d3f477c-6eb2-41af-8b13-c46a7672a649.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Summer%20Heat%20Beach%20Volleyball%20(USA).pdf',
     },
@@ -13614,8 +13614,8 @@ games_ntsc_u = {
     'SLUS20208': {
         'id': 'SLUS20208',
         'title': 'Sunny Garcia Surfing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/cc677ea5-2511-483c-a6c0-210d11c46d9b.jpg',
+        'pic0': 'https://images.launchbox-app.com/0ff2397b-b9db-4f3b-acad-6e8639cea988.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sunny%20Garcia%20Surfing%20(USA).pdf',
@@ -13632,8 +13632,8 @@ games_ntsc_u = {
     'SLUS20460': {
         'id': 'SLUS20460',
         'title': 'Super Bust-A-Move 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1c70ee9b-82e4-48eb-b5b0-04b7baa27637.jpg',
+        'pic0': 'https://images.launchbox-app.com/9f88940b-394d-4011-8c17-67319e760135.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Super%20Bust-A-Move%202%20(USA).pdf',
@@ -13641,26 +13641,26 @@ games_ntsc_u = {
     'SLUS21442': {
         'id': 'SLUS21442',
         'title': 'Super Dragon Ball Z',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/2ea4ec90-c412-4a0a-b133-73afe089a0f1.jpg',
+        'pic0': 'https://images.launchbox-app.com/8937d8af-42fb-4fb0-bdeb-1d1802136817.png',
+        'pic1': 'https://images.launchbox-app.com/0db49d8e-b471-4c12-b3a6-c4fe4273c54b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Super%20Dragon%20Ball%20Z%20(USA).pdf',
     },
     'SLUS21272': {
         'id': 'SLUS21272',
         'title': 'SUPER MONKEY BALL ADVENTURE',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/23373041-1608-41cd-a2f9-541d13c25e72.jpg',
+        'pic0': 'https://images.launchbox-app.com/e9eb258f-4aec-46c2-ae87-ffcaeff590e0.png',
+        'pic1': 'https://images.launchbox-app.com/dc65d62f-c3a4-4a81-98d5-c9563d677835.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Super%20Monkey%20Ball%20Adventure%20(USA).pdf',
     },
     'SLUS20918': {
         'id': 'SLUS20918',
         'title': 'SUPER MONKEY BALL DELUXE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/145049a0-bdd3-4eee-9dc9-82cf6a35ef06.jpg',
+        'pic0': 'https://images.launchbox-app.com/fcda0321-41b7-4be0-bfaf-bfa1f95ce2e5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Super%20Monkey%20Ball%20Deluxe%20(USA).pdf',
@@ -13668,8 +13668,8 @@ games_ntsc_u = {
     'SLUS21450': {
         'id': 'SLUS21450',
         'title': 'Super PickUps',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fa988968-0b45-46f1-9729-1379e0c8cde6.jpg',
+        'pic0': 'https://images.launchbox-app.com/77ef38aa-1b28-446d-b548-227278345d67.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Super%20PickUps%20(USA).pdf',
@@ -13677,8 +13677,8 @@ games_ntsc_u = {
     'SLUS20748': {
         'id': 'SLUS20748',
         'title': 'Super Truck Racing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/9d00ed4f-684d-4eeb-b304-fed2b84dcd3a.jpg',
+        'pic0': 'https://images.launchbox-app.com/7899abdb-d11f-4f8b-b673-1b132d907e40.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Super%20Trucks%20Racing%20(USA).pdf',
@@ -13686,8 +13686,8 @@ games_ntsc_u = {
     'SLUS20012': {
         'id': 'SLUS20012',
         'title': 'Supercar Street Challenge',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b70f503d-d84d-417e-9819-c7b841472742.jpg',
+        'pic0': 'https://images.launchbox-app.com/334a1f2d-008a-4ccb-9cb6-33ff45e0fd95.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Supercar%20Street%20Challenge%20(USA).pdf',
@@ -13695,9 +13695,9 @@ games_ntsc_u = {
     'SLUS20235': {
         'id': 'SLUS20235',
         'title': 'SUPERMAN - SHADOW OF APOKOLIPS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/8bc6f6c2-6b4b-4803-ba4f-3e113822f8d6.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/0178ef98-3588-421d-a707-de87219e4353.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Superman-%20Shadow%20of%20Apokolips%20(USA).pdf',
     },
@@ -13713,8 +13713,8 @@ games_ntsc_u = {
     'SLUS20092': {
         'id': 'SLUS20092',
         'title': 'Surfing H3O',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f30a4692-4415-4d1f-917e-545aa393c85a.jpg',
+        'pic0': 'https://images.launchbox-app.com/ae1d2359-7a05-4f48-8af5-200a9e305a3a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Surfing%20H30%20(USA).pdf',
@@ -13722,9 +13722,9 @@ games_ntsc_u = {
     'SLUS21572': {
         'id': 'SLUS21572',
         'title': 'Surf\'s Up',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/09cb8003-e59d-4d93-ab5d-dd1a9f27c5b4.jpg',
+        'pic0': 'https://images.launchbox-app.com/1b614c51-a644-4b4a-a5b2-31e1cd33ab71.png',
+        'pic1': 'https://images.launchbox-app.com/r2_c9564ada-63fe-49cc-bb79-46c61822b73d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Surf\'s%20Up%20(USA).pdf',
     },
@@ -13749,8 +13749,8 @@ games_ntsc_u = {
     'SLUS20912': {
         'id': 'SLUS20912',
         'title': 'Suzuki TT Superbikes - Real Road Racing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2d44c4d8-22c7-47b6-806d-205ac90d1155.jpg',
+        'pic0': 'https://images.launchbox-app.com/0262c735-1c3d-4661-acd2-a7720df05686.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Suzuki%20TT%20Superbikes-%20Real%20Road%20Racing%20Championship%20(USA).pdf',
@@ -13758,8 +13758,8 @@ games_ntsc_u = {
     'SLUS21863': {
         'id': 'SLUS21863',
         'title': 'Suzuki TT Superbikes - Real Road Racing Championship',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8d31dce9-8179-4fae-8115-439af88b25bc.jpg',
+        'pic0': 'https://images.launchbox-app.com/a2e4bb02-2cf7-44b6-8109-d66cbcc8b5f0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Suzuki%20TT%20Superbikes-%20Real%20Road%20Racing%20Championship%20(USA).pdf',
@@ -13767,8 +13767,8 @@ games_ntsc_u = {
     'SLUS21691': {
         'id': 'SLUS21691',
         'title': 'Swashbucklers - Blue vs. Grey',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/39752f52-1b96-4cc2-b760-d92ac4530986.png',
+        'pic0': 'https://images.launchbox-app.com/5c5b5903-aa96-497b-836c-5101c5c2d6e5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Swashbucklers-%20Blue%20Vs.%20Grey%20(USA).pdf',
@@ -13776,8 +13776,8 @@ games_ntsc_u = {
     'SLUS20433': {
         'id': 'SLUS20433',
         'title': 'SWAT - Global Strike Team',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3ed5ec88-7e62-4cea-ab83-9f294a8bb875.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_d4d6f37e-fce7-4266-832a-b756ad7ba2f0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SWAT-%20Global%20Strike%20Team%20(USA).pdf',
@@ -13785,9 +13785,9 @@ games_ntsc_u = {
     'SLUS20096': {
         'id': 'SLUS20096',
         'title': 'SWING AWAY GOLF',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/c1cc5e80-3f92-4517-afc3-08117effe3d5.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/a8cdad4a-d258-46a6-a76c-ea8b3f7a11dd.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Swing%20Away%20Golf%20(USA).pdf',
     },
@@ -13830,8 +13830,8 @@ games_ntsc_u = {
     'SLUS20800': {
         'id': 'SLUS20800',
         'title': 'TAIKO DRUM MASTER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3350dacd-f671-4865-8f20-92400c00e7df.jpg',
+        'pic0': 'https://images.launchbox-app.com/10522988-fc30-4782-aea2-ae1136b82b60.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Taiko%20Drum%20Master%20(USA).pdf',
@@ -13866,8 +13866,8 @@ games_ntsc_u = {
     'SLUS20952': {
         'id': 'SLUS20952',
         'title': 'TAK 2 - THE STAFF OF DREAMS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/cd09bcbc-b394-40b3-a84b-46fc63935786.jpg',
+        'pic0': 'https://images.launchbox-app.com/1f806159-175d-463c-9c99-8ddc6090933d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tak%202-%20The%20Staff%20of%20Dreams%20(USA).pdf',
@@ -13884,8 +13884,8 @@ games_ntsc_u = {
     'SLUS20519': {
         'id': 'SLUS20519',
         'title': 'TAK AND THE POWER OF JUJU',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f1c298d9-683b-41fd-b633-3ae6e5c3a1e8.jpg',
+        'pic0': 'https://images.launchbox-app.com/1955bf85-855d-48b5-9cad-dfae4feb2f81.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tak%20and%20the%20Power%20of%20Juju%20(USA).pdf',
@@ -13911,9 +13911,9 @@ games_ntsc_u = {
     'SLUS20236': {
         'id': 'SLUS20236',
         'title': 'TAZ - WANTED',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d16efff3-973c-4d42-9fa3-99ee7e1d018c.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/20dfb30c-d6e8-4493-98f7-a3f3e8cb4c24.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Taz-%20Wanted%20(USA).pdf',
     },
@@ -13965,8 +13965,8 @@ games_ntsc_u = {
     'SLUS21904': {
         'id': 'SLUS21904',
         'title': 'Teenage Mutant Ninja Turtles - Smash Up',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/897ec738-5b5e-4081-908a-18c0eab4da92.png',
+        'pic0': 'https://images.launchbox-app.com/131caba0-22b5-4791-a721-451e3f44ed40.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Teenage%20Mutant%20Ninja%20Turtles-%20Smash-Up%20(USA).pdf',
@@ -14010,17 +14010,17 @@ games_ntsc_u = {
     'SLUS20001': {
         'id': 'SLUS20001',
         'title': 'TEKKEN TAG TOURNAMENT',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0af270f9-0c2f-49b2-9bd6-03b53a262556.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/2d95d9b0-f0eb-4bdf-8628-c60191e5c64b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tekken%20Tag%20Tournament%20(USA).pdf',
     },
     'SLUS21129': {
         'id': 'SLUS21129',
         'title': 'Tenchu - Fatal Shadows',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8fdba94c-42ee-4bec-a877-06974f8bd069.jpg',
+        'pic0': 'https://images.launchbox-app.com/41d3dc45-943e-44f6-898f-aed8840809b7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tenchu-%20Fatal%20Shadows%20(USA).pdf',
@@ -14046,8 +14046,8 @@ games_ntsc_u = {
     'SLUS20852': {
         'id': 'SLUS20852',
         'title': 'Terminator 3 - The Redemption',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/567b1d1f-6616-45a1-907d-e27fe5e78979.jpg',
+        'pic0': 'https://images.launchbox-app.com/cf5ac8b6-4e7a-4f6f-993a-9b6efd7c1cca.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Terminator%203-%20The%20Redemption%20(USA).pdf',
@@ -14100,8 +14100,8 @@ games_ntsc_u = {
     'SLUS21618': {
         'id': 'SLUS21618',
         'title': 'TH3 PLAN',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/edb01d9e-5342-4737-ba46-0ff2b52dcee8.jpg',
+        'pic0': 'https://images.launchbox-app.com/be083683-df4d-430f-92d1-580aafe6c486.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Plan,%20Th3%20(USA).pdf',
@@ -14118,8 +14118,8 @@ games_ntsc_u = {
     'SLUS21592': {
         'id': 'SLUS21592',
         'title': 'The Adventures of Darwin',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6d624247-03cd-4436-91f9-9358268a5c86.jpg',
+        'pic0': 'https://images.launchbox-app.com/28ed416b-87d3-4095-8992-aa953cf376f3.png',
     #    'pic1': 
     #    'snd0':
          'manual': 'https://www.videogamemanual.com/PS2/Adventures%20of%20Darwin,%20The%20(USA).pdf',
@@ -14127,8 +14127,8 @@ games_ntsc_u = {
     'SLUS20887': {
         'id': 'SLUS20887',
         'title': 'THE ADVENTURES OF JIMMY NEUTRON - BOY GENIUS - ATTACK OF THE TWONKIES',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3686bfe5-0cbb-440e-9e03-ccbac16eb411.png',
+        'pic0': 'https://images.launchbox-app.com/bf1f0974-9afd-47b7-aa0a-4679fbc982b4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Jimmy%20Neutron%20Boy%20Genius,%20The%20Adventures%20of-%20Attack%20of%20the%20Twonkies%20(USA).pdf',
@@ -14136,26 +14136,26 @@ games_ntsc_u = {
     'SLUS21415': {
         'id': 'SLUS21415',
         'title': 'THE ANT BULLY',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/5f1b3397-410c-46b9-a7a7-c3e330a00165.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/3f9e42d7-595e-48d8-ab64-b20595adf7ed.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ant%20Bully,%20The%20(USA).pdf',
     },
     'SLUS20803': {
         'id': 'SLUS20803',
         'title': 'THE BARD\'S TALE',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/cef7df5a-1011-4cab-aacd-c0f6254aecf7.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/7f3e4f1b-1539-49e9-9d79-51de499e915e.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Bard\'s%20Tale,%20The%20(USA).pdf',
     },
     'SLUS21175': {
         'id': 'SLUS21175',
         'title': 'The Bible Game',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/94fa97a1-3402-4f5d-b3a6-21df35c0225a.jpg',
+        'pic0': 'https://images.launchbox-app.com/e16de3c2-57e1-43ce-a95a-a45b5fd06a2c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Bible%20Game,%20The%20(USA).pdf',
@@ -14181,9 +14181,9 @@ games_ntsc_u = {
     'SLUS20069': {
         'id': 'SLUS20069',
         'title': 'THE BOUNCER',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/508df089-4424-4c1f-b4fb-1b0892015459.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/c2a3f709-1a3e-48a6-8f28-f3a2d7b7d7a1.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Bouncer,%20The%20(USA).pdf',
     },
@@ -14208,8 +14208,8 @@ games_ntsc_u = {
     'SLUS21443': {
         'id': 'SLUS21443',
         'title': 'THE DA VINCI CODE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/49f8dddf-4300-4bd3-9b89-3908cec5f3bd.jpg',
+        'pic0': 'https://images.launchbox-app.com/6fb91f51-3cad-4a88-8cb2-2a8c37edf6f0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/DaVinci%20Code,%20The%20(USA).pdf',
@@ -14235,8 +14235,8 @@ games_ntsc_u = {
     'SLUS20959': {
         'id': 'SLUS20959',
         'title': 'The Dukes of Hazzard - Return of the General Lee',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/0a902127-bfe7-4277-9caf-6e06a3341d38.jpg',
+        'pic0': 'https://images.launchbox-app.com/b0540b97-bb96-461e-8ed9-6d408c37d876.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Dukes%20of%20Hazzard,%20The-%20Return%20of%20the%20General%20Lee%20(USA).pdf',
@@ -14244,9 +14244,9 @@ games_ntsc_u = {
     'SLUS20661': {
         'id': 'SLUS20661',
         'title': 'THE FAIRLY ODDPARENTS! - BREAKING DA RULES',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/85160d91-6cce-4680-9d96-9978d76d015d.jpg',
+        'pic0': 'https://images.launchbox-app.com/3aa08eb4-3d82-4a87-85a7-451d79e9b392.png',
+        'pic1': 'https://images.launchbox-app.com/25945d21-05a6-4c55-be83-1b5ea2d717d3.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Fairly%20Odd%20Parents,%20The-%20Breakin\'%20Da%20Rules%20(USA).pdf',
     },
@@ -14263,7 +14263,7 @@ games_ntsc_u = {
         'id': 'SLUS21449',
         'title': 'THE FAST & THE FURIOUS',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/add1a55d-5757-419c-9f7f-2bfe2b47e37d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Fast%20and%20the%20Furious,%20The-%20Tokyo%20Drift%20(USA).pdf',
@@ -14289,8 +14289,8 @@ games_ntsc_u = {
     'SLUS21385': {
         'id': 'SLUS21385',
         'title': 'THE GODFATHER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/008a24be-f595-487f-bb49-a19dfd7afaa9.jpg',
+        'pic0': 'https://images.launchbox-app.com/840fe53f-99cf-485e-90b9-12716da7bc8b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Godfather,%20The%20-%20The%20Game%20(USA).pdf',
@@ -14298,8 +14298,8 @@ games_ntsc_u = {
     'SLUS21406': {
         'id': 'SLUS21406',
         'title': 'THE GODFATHER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/008a24be-f595-487f-bb49-a19dfd7afaa9.jpg',
+        'pic0': 'https://images.launchbox-app.com/840fe53f-99cf-485e-90b9-12716da7bc8b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Godfather,%20The%20-%20The%20Game%20(USA).pdf',
@@ -14316,8 +14316,8 @@ games_ntsc_u = {
     'SLUS20670': {
         'id': 'SLUS20670',
         'title': 'THE GREAT ESCAPE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/362e8bd9-84a0-4d76-9606-817d831b47e0.jpg',
+        'pic0': 'https://images.launchbox-app.com/c4aecc0c-252f-4008-805d-5e2a0be290d4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Great%20Escape,%20The%20(USA).pdf',
@@ -14343,8 +14343,8 @@ games_ntsc_u = {
     'SLUS21712': {
         'id': 'SLUS21712',
         'title': 'The History Channel - Battle for the Pacific',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/1d79872a-e4d7-45fe-af54-5ba90fc9775a.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_cce64204-59f3-4040-8c90-1a64c8b907ea.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/History%20Channel-%20Battle%20for%20the%20Pacific%20(USA).pdf',
@@ -14352,8 +14352,8 @@ games_ntsc_u = {
     'SLUS21474': {
         'id': 'SLUS21474',
         'title': 'The History Channel - Civil War - A Nation Divided',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8223f2f2-ff27-402c-a027-206ffbef8084.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_d7d3f399-7a5a-4202-88c7-6595e792d130.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/History%20Channel-%20Civil%20War%20-%20A%20Nation%20Divided%20(USA).pdf',
@@ -14361,25 +14361,25 @@ games_ntsc_u = {
     'SLUS21835': {
         'id': 'SLUS21835',
         'title': 'The History Channel - Civil War - Secret Mission',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/7c45d79c-7103-48aa-a71d-13f7c0ee466a.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_6287bac8-df23-4081-b8df-c5f92107506d.png',
     #    'pic1': 
     #    'snd0': 
     },
     'SLUS20655': {
         'id': 'SLUS20655',
         'title': 'THE HOBBIT - THE PRELUDE TO THE LORD OF THE RINGS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/69c88ac2-0884-49c4-9662-29f81f296b4c.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/a93da107-dd43-406b-9fc0-f9310453f0ef.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Hobbit,%20The%20(USA).pdf',
     },
     'SLUS21335': {
         'id': 'SLUS21335',
         'title': 'The Hustle - Detroit Streets',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5ec25cb9-26bf-41b6-9f01-2b87a9ea3144.png',
+        'pic0': 'https://images.launchbox-app.com/223ffbbe-2e00-4311-9699-a5b430cf21ae.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Hustle,%20The-%20Detroit%20Streets%20(USA).pdf',
@@ -14396,9 +14396,9 @@ games_ntsc_u = {
     'SLUS20941': {
         'id': 'SLUS20941',
         'title': 'The Incredible Hulk - Ultimate Destruction',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/49e98b97-f5da-48d4-8cf9-670839bc1d7b.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/eb5b6433-608e-46fe-a9b9-585652f72b84.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Incredible%20Hulk,%20The-%20Ultimate%20Destruction%20(USA).pdf',
     },
@@ -14414,27 +14414,27 @@ games_ntsc_u = {
     'SLUS21816': {
         'id': 'SLUS21816',
         'title': 'The King of Fighters \'98 - Ultimate Match',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_a587d6f8-175a-4511-b70b-c86e5e0ae197.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/c0fcb1fc-f270-4d94-b7d4-a69c879e1367.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/King%20of%20Fighters%20\'98%20Ultimate%20Match%20(USA).pdf',
     },
     'SLUS20834': {
         'id': 'SLUS20834',
         'title': 'The King of Fighters 2000 & 2001',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/r2_aad928cd-e2fa-4463-9536-a155adb8097e.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f7571fc-2481-4e05-9e09-12ca226ac711.png',
+        'pic1': 'https://images.launchbox-app.com/df2690bf-e014-402f-8e9b-e36cbb15d92e.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/King%20of%20Fighters%202000-2001,%20The%20(USA).pdf',
     },
     'SLUS20839': {
         'id': 'SLUS20839',
         'title': 'The King of Fighters 2000 & 2001',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/r2_aad928cd-e2fa-4463-9536-a155adb8097e.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f7571fc-2481-4e05-9e09-12ca226ac711.png',
+        'pic1': 'https://images.launchbox-app.com/df2690bf-e014-402f-8e9b-e36cbb15d92e.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/King%20of%20Fighters%202000-2001,%20The%20(USA).pdf',
     },
@@ -14504,8 +14504,8 @@ games_ntsc_u = {
     'SLUS20045': {
         'id': 'SLUS20045',
         'title': 'The Legend of Alon D\'ar',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3a172ff7-e81c-4eb7-805d-673833df72da.jpg',
+        'pic0': 'https://images.launchbox-app.com/b75a6e78-5a58-4af2-b495-5860704c597f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Legend%20of%20Alon%20D\'ar,%20The%20(USA).pdf',
@@ -14558,37 +14558,37 @@ games_ntsc_u = {
     'SLUS20770': {
         'id': 'SLUS20770',
         'title': 'THE LORD OF THE RINGS - THE RETURN OF THE KING',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/23cbd84b-8342-468b-8789-7bc55ada4465.jpg',
+        'pic0': 'https://images.launchbox-app.com/a2c782a2-0d9b-44fa-8e9c-feb94bec7bfd.png',
+        'pic1': 'https://images.launchbox-app.com/2f97b723-2fed-4835-afec-3b516da00e9b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OgwgsXS526Y', 
         'manual': 'https://www.videogamemanual.com/PS2/Lord%20of%20the%20Rings,%20The-%20Return%20of%20the%20King%20(USA).pdf',
     },
     'SLUS21027': {
         'id': 'SLUS21027',
         'title': 'THE LORD OF THE RINGS - THE THIRD AGE',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/a4906b9d-7443-41a6-958c-804629c64032.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_a3e7f840-6104-4520-ad0c-2b98e2e84049.png',
+        'pic1': 'https://images.launchbox-app.com/2a57d078-26eb-4454-b73d-710593f19421.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=3Y3Vg6gulCE', 
         'manual': 'https://www.videogamemanual.com/PS2/Lord%20of%20the%20Rings,%20The-%20The%20Third%20Age%20(USA).pdf',
     },
     'SLUS20578': {
         'id': 'SLUS20578',
         'title': 'THE LORD OF THE RINGS - THE TWO TOWERS',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/b2f446c4-70d1-426c-a65f-82bbd2d7152a.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_b434946d-15db-43be-bd3b-0a7c9e900040.png',
+        'pic1': 'https://images.launchbox-app.com/62b64bf8-dd01-4bc4-b5bc-c1c3680af3e3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-HimYqDSdY0', 
         'manual': 'https://www.videogamemanual.com/PS2/Lord%20of%20the%20Rings,%20The-%20The%20Two%20Towers%20(USA).pdf',
     },
     'SCUS97140': {
         'id': 'SCUS97140',
         'title': 'The Mark of Kri',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/7375a1b4-25b0-4228-9d6d-6e6f1b1f411e.jpg',
+        'pic0': 'https://images.launchbox-app.com/45c2970d-822d-44f2-b2a9-2eb825c7dd3a.png',
+        'pic1': 'https://images.launchbox-app.com/34b8415f-f04f-4c5d-85ee-115ce7f266c9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=8XCW-tr4_BI', 
         'manual': 'https://www.videogamemanual.com/PS2/Mark%20of%20Kri,%20The%20(USA).pdf',
     },
     'SLUS21273': {
@@ -14621,46 +14621,46 @@ games_ntsc_u = {
     'SLUS21802': {
         'id': 'SLUS21802',
         'title': 'The Naked Brothers - The Videogame',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/855bd623-7bdc-4327-8b5c-485c0b620ceb.jpg',
+        'pic0': 'https://images.launchbox-app.com/e1539f94-259a-4247-911c-7bca87ef2828.png',
+        'pic1': 'https://images.launchbox-app.com/r2_c0b633ba-8999-4695-b8f7-979c5928b1ce.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Naked%20Brothers%20Band,%20The%20(Rock%20University%20Presents)-%20The%20Video%20Game%20(USA).pdf',
     },
     'SLUS21071': {
         'id': 'SLUS21071',
         'title': 'THE NIGHTMARE OF DRUAGA - FUSHIGINO DUNGEON',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/d48fb872-0c0d-4156-b645-07232cfc1ca6.jpg',
+        'pic0': 'https://images.launchbox-app.com/f4b4bfca-7c4f-4250-84f4-5f53b5a6d634.png',
+        'pic1': 'https://images.launchbox-app.com/0dbfc283-deb8-4974-ab64-a58b1f481860.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Nightmare%20of%20Druaga-%20Fushigino%20Dungeon%20(USA).pdf',
     },
     'SLUS20028': {
         'id': 'SLUS20028',
         'title': 'The Operative - No One Lives Forever',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/65ab4103-ceaa-4809-a388-c2952a55c6da.jpg',
     #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'pic1': 'https://images.launchbox-app.com/f66d8af3-d47a-43d7-8d7e-f5aeb687d8a3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=73BwDLdOvWo', 
         'manual': 'https://www.videogamemanual.com/PS2/Operative,%20The-%20No%20One%20Lives%20Forever%20(USA).pdf',
     },
     'SLUS20989': {
         'id': 'SLUS20989',
         'title': 'The Polar Express',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/ff1d78e2-e38f-4d2e-bc0c-514245c563a4.jpg',
+        'pic0': 'https://images.launchbox-app.com/af6c1eab-63c1-40f7-ab6c-712d280297f9.png',
+        'pic1': 'https://images.launchbox-app.com/r2_abb01e5a-324d-48f5-bd19-2252fea44574.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Polar%20Express,%20The%20(USA).pdf',
     },
     'SLUS20585': {
         'id': 'SLUS20585',
         'title': 'The Powerpuff Girls - Relish Rampage',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/74efd613-2b8b-4c6e-b7bc-47463caa48d3.jpg',
+        'pic0': 'https://images.launchbox-app.com/9a85dafd-2114-4d84-bb5a-f976ce3ccd4a.png',
+        'pic1': 'https://images.launchbox-app.com/5034880d-e56a-4c63-a83c-07b9e6a9a4bf.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=ZNR4LCdhkz4', 
         'manual': 'https://www.videogamemanual.com/PS2/Powerpuff%20Girls,%20The-%20Relish%20Rampage%20(USA).pdf',
     },
     'SLUS20864': {
@@ -14684,9 +14684,9 @@ games_ntsc_u = {
     'SLUS20424': {
         'id': 'SLUS20424',
         'title': 'The Scorpion King - Rise of the Akkadian',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/87173e12-7727-4f72-a6a3-c264177b2a67.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/353845af-afe3-41d7-a8a4-c2fd9e34a42a.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Scorpion%20King,%20The-%20Rise%20of%20the%20Akkadian%20(USA).pdf',
     },
@@ -14738,9 +14738,9 @@ games_ntsc_u = {
     'SLUS20114': {
         'id': 'SLUS20114',
         'title': 'The Simpsons - Skateboarding',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/5564ac22-60a8-4492-90f3-3a49267751f9.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/55c83c18-2614-4414-acde-5e7818e792b8.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Simpsons,%20The-%20Skateboarding%20(USA).pdf',
     },
@@ -14756,28 +14756,28 @@ games_ntsc_u = {
     'SLUS21265': {
         'id': 'SLUS21265',
         'title': 'THE SIMS 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/b7a082be-88a1-49c8-8afa-cbb6b95a8256.jpg',
     #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'pic1': 'https://images.launchbox-app.com/6b2b5698-e77e-4499-a771-5cd1ddcc5401.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=83KYDVgZpCw', 
         'manual': 'https://www.videogamemanual.com/PS2/Sims%202,%20The%20(USA).pdf',
     },
     'SLUS21664': {
         'id': 'SLUS21664',
         'title': 'The Sims 2 - Castaway',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/r2_2267483c-bd1d-4d28-ab47-5bc0fdd0104e.jpg',
+        'pic0': 'https://images.launchbox-app.com/dd9d318e-46c9-467c-8c04-dc52cee25cc7.png',
+        'pic1': 'https://images.launchbox-app.com/r2_ccf7d4a2-434d-47c5-9593-03556d9f254b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ybe2mzed3fE', 
         'manual': 'https://www.videogamemanual.com/PS2/Sims%202,%20The-%20Castaway%20(USA).pdf',
     },
     'SLUS21536': {
         'id': 'SLUS21536',
         'title': 'The Sims 2 - Pets',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/010e86da-8de9-4fae-9ce3-d41395d028c0.jpg',
     #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'pic1': 'https://images.launchbox-app.com/r2_6a0db05d-9bdc-4f67-b71b-1ab1cc513fba.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_7nXBklRnpI', 
         'manual': 'https://www.videogamemanual.com/PS2/Sims%202,%20The-%20Pets%20(USA).pdf',
     },
     'SLUS20842': {
@@ -14792,28 +14792,28 @@ games_ntsc_u = {
     'SLUS21388': {
         'id': 'SLUS21388',
         'title': 'The Sopranos - Road to respect',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/6b6d3c86-d59b-45ec-b1ac-ee9a73d3c9c1.jpg',
+        'pic0': 'https://images.launchbox-app.com/ffc6498e-8737-4b10-8b02-eb5c8303b03f.png',
+        'pic1': 'https://images.launchbox-app.com/d1aae64f-90de-4eef-b72d-6945deb7181a.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sopranos,%20The-%20Road%20To%20Respect%20(USA).pdf',
     },
     'SLUS21549': {
         'id': 'SLUS21549',
         'title': 'The Sopranos - Road To Respect (Limited Edition)',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/6b6d3c86-d59b-45ec-b1ac-ee9a73d3c9c1.jpg',
+        'pic0': 'https://images.launchbox-app.com/ffc6498e-8737-4b10-8b02-eb5c8303b03f.png',
+        'pic1': 'https://images.launchbox-app.com/d1aae64f-90de-4eef-b72d-6945deb7181a.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sopranos,%20The-%20Road%20To%20Respect%20(Limited%20Edition)%20(USA).pdf',
     },
     'SLUS21716': {
         'id': 'SLUS21716',
         'title': 'The Spiderwick Chronicles',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/b940c660-0014-4bdd-8055-21a8ca691d76.jpg',
+        'pic0': 'https://images.launchbox-app.com/37bc38b2-5e4f-46dc-a442-d048dee0c6f7.png',
+        'pic1': 'https://images.launchbox-app.com/r2_43353c8d-609a-4146-b398-0eb96ad9fb73.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=B0TMYwzQWHs', 
         'manual': 'https://www.videogamemanual.com/PS2/Spiderwick%20Chronicles,%20The%20(USA).pdf',
     },
     'SLUS20636': {
@@ -14837,19 +14837,19 @@ games_ntsc_u = {
     'SLUS21852': {
         'id': 'SLUS21852',
         'title': 'The Tale of Despereaux',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/f871cb78-ce0f-44f7-8609-769530f4803a.jpg',
+        'pic0': 'https://images.launchbox-app.com/c4778e39-d59a-4230-b024-248426d03893.png',
+        'pic1': 'https://images.launchbox-app.com/r2_b1ebe9ec-b063-4d00-9af2-04bcfd245276.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tale%20of%20Despereaux,%20The%20(USA).pdf',
     },
     'SLUS20391': {
         'id': 'SLUS20391',
         'title': 'The Terminator - Dawn of Fate',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ebd7c4e5-6e39-45b4-a7a8-8f29cd5d0814.jpg',
     #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'pic1': 'https://images.launchbox-app.com/a0fda32d-ada2-4c88-bca7-4f3c8b67297d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=AcvUraNiXBk', 
         'manual': 'https://www.videogamemanual.com/PS2/Terminator,%20The-%20Dawn%20of%20Fate%20(USA).pdf',
     },
     'SLUS20371': {
@@ -14927,45 +14927,45 @@ games_ntsc_u = {
     'SLUS21264': {
         'id': 'SLUS21264',
         'title': 'Tiger Woods PGA Tour \'06',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/768ef4b2-4666-4449-86c6-ed96aacf2da1.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_451cc6ef-4dd1-4672-a3b8-7b986127520d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%2006%20(USA).pdf',
     },
     'SLUS21483': {
         'id': 'SLUS21483',
         'title': 'Tiger Woods PGA Tour \'07',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/901faf7a-f745-4ee3-b477-4efeb6e61966.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_4d556a04-42af-43a2-b9e0-654907ff6f41.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%2007%20(USA).pdf',
     },
     'SLUS21646': {
         'id': 'SLUS21646',
         'title': 'Tiger Woods PGA Tour \'08',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f96952bb-5a18-4490-a99c-79935b3f7529.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_41533f92-8067-4f5e-ab8f-85ef41213f4a.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%2008%20(USA).pdf',
     },
     'SLUS21772': {
         'id': 'SLUS21772',
         'title': 'Tiger Woods PGA Tour \'09',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7a4cd8cf-b5d9-4bab-bcbe-c4903ad8c634.png',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_7591c0f7-f00c-4504-a0a9-492d56d94c7c.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%2009%20(USA).pdf',
     },
     'SLUS21877': {
         'id': 'SLUS21877',
         'title': 'Tiger Woods PGA Tour \'10',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/f4ed515f-ed49-417c-a880-1071d4d30e0d.jpg',
+        'pic0': 'https://images.launchbox-app.com/9f286c3c-861b-4835-b722-463f936491a8.png',
+        'pic1': 'https://images.launchbox-app.com/r2_0e1b14f4-ffef-4654-98c8-554f39e9deb6.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%2010%20(USA).pdf',
     },
@@ -15008,45 +15008,45 @@ games_ntsc_u = {
     'SLUS21002': {
         'id': 'SLUS21002',
         'title': 'Tiger Woods PGA Tour 2005',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/e3fc3336-8833-475d-b780-d96649566d32.jpg',
+        'pic0': 'https://images.launchbox-app.com/7700ae22-a0b8-4aeb-81f5-d1df649892c0.png',
+        'pic1': 'https://images.launchbox-app.com/r2_e4701b30-bb38-48a3-9053-10b33586bcfe.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%202005%20(USA).pdf',
     },
     'SLUS20860': {
         'id': 'SLUS20860',
         'title': 'TIM BURTON\'S THE NIGHTMARE BEFORE CHRISTMAS - OOGIE\'S REVENGE',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/e380ad1d-0a5f-414b-9129-acdb824e8356.jpg',
+        'pic0': 'https://images.launchbox-app.com/bc710172-5ca6-4b7b-867d-49e3646ff790.png',
+        'pic1': 'https://images.launchbox-app.com/r2_902adb58-8295-4892-94d2-d13197814f99.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Nightmare%20Before%20Christmas,%20The%20(Tim%20Burton\'s)-%20Oogie\'s%20Revenge%20(USA).pdf',
     },
     'SLUS20927': {
         'id': 'SLUS20927',
         'title': 'TIME CRISIS - CRISIS ZONE',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/61d125dd-589c-4432-a9cf-18f6ebe65591.jpg',
+        'pic0': 'https://images.launchbox-app.com/8be296b7-abe9-40cd-bb1e-8236fc49e6c8.png',
+        'pic1': 'https://images.launchbox-app.com/171ef47a-c108-4ad2-9a2a-85389b90240d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Time%20Crisis-%20Crisis%20Zone%20(USA).pdf',
     },
     'SLUS20219': {
         'id': 'SLUS20219',
         'title': 'Time Crisis II',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/c0caeee7-bbe3-47fd-aecd-57b1c9b1dde5.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_20d4e6ae-af69-453f-8c32-72bc51f6596a.png',
+        'pic1': 'https://images.launchbox-app.com/8fdde0a1-5b4c-41fb-9162-781e9f29ed50.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Time%20Crisis%20II%20(USA).pdf',
     },
     'SLUS20645': {
         'id': 'SLUS20645',
         'title': 'Time Crisis 3',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/9ad96c16-10db-450e-90be-5ee0993151f2.png',
+        'pic0': 'https://images.launchbox-app.com/1d28ee28-5674-4d25-9ff4-ef5870fb6735.png',
+        'pic1': 'https://images.launchbox-app.com/r2_632f7bc7-111c-44fc-bf27-62d041180131.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Time%20Crisis%203%20(USA).pdf',
     },
@@ -15071,18 +15071,18 @@ games_ntsc_u = {
     'SLUS21148': {
         'id': 'SLUS21148',
         'title': 'TimeSplitters 3 - Future Perfect',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/0e92afa8-2fca-4f6b-be2c-096b81352b4f.jpg',
+        'pic0': 'https://images.launchbox-app.com/6cd7b5e9-852e-461e-ac8e-2a82abb70a70.png',
+        'pic1': 'https://images.launchbox-app.com/262b6106-a0b8-4f39-b836-05f0e9950396.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/TimeSplitters-%20Future%20Perfect%20(USA).pdf',
     },
     'SLUS21787': {
         'id': 'SLUS21787',
         'title': 'TNA iMPACT!',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/32cf9873-23b3-41d6-918d-588253f053b2.jpg',
+        'pic0': 'https://images.launchbox-app.com/6da357e5-71cf-464b-bb27-f25a6d0f6572.png',
+        'pic1': 'https://images.launchbox-app.com/cf5d6b70-d1c3-4a88-b7b1-e0e40e0dd865.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/TNA%20Impact!%20(USA).pdf',
     },
@@ -15098,9 +15098,9 @@ games_ntsc_u = {
     'SLUS21182': {
         'id': 'SLUS21182',
         'title': 'TOCA Race Driver 3 - The Ultimate Racing Simulator',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/38bf53eb-b815-42db-a78b-029552a3970a.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_fbeb4231-265c-4125-894d-1044935b2996.png',
+        'pic1': 'https://images.launchbox-app.com/r2_9fc893ac-5602-4f47-a875-107e94f9aea6.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/ToCA%20Race%20Driver%203%20(USA).pdf',
     },
@@ -15116,9 +15116,9 @@ games_ntsc_u = {
     'SLUS20831': {
         'id': 'SLUS20831',
         'title': 'Tokyo Xtreme Racer 3',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/014b48dd-e5cb-4df2-b431-3b408474db88.png',
+        'pic0': 'https://images.launchbox-app.com/43815468-da5c-4a66-be3a-2fa174af65ff.png',
+        'pic1': 'https://images.launchbox-app.com/881b3d72-35bb-49f8-a2f5-3de701074b03.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tokyo%20Xtreme%20Racer%203%20(USA).pdf',
     },
@@ -15134,18 +15134,18 @@ games_ntsc_u = {
     'SLUS21394': {
         'id': 'SLUS21394',
         'title': 'Tokyo Xtreme Racer - Drift 2',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/dc192b1b-b0b4-48c8-a989-f441f632beed.jpg',
+        'pic0': 'https://images.launchbox-app.com/588f1166-943f-4814-895c-b4434d59e679.png',
+        'pic1': 'https://images.launchbox-app.com/2ddeaa59-abb9-458e-bf79-3209a0190f90.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tokyo%20Xtreme%20Racer-%20DRIFT%202%20(USA).pdf',
     },
     'SLUS20189': {
         'id': 'SLUS20189',
         'title': 'Tokyo Xtreme Racer - Zero',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/7606bf12-07de-449c-b7c4-a00517e5dff3.jpg',
+        'pic0': 'https://images.launchbox-app.com/1d9a8178-cfcb-4bbc-9ec6-6b111fd4e6cb.png',
+        'pic1': 'https://images.launchbox-app.com/bd9573e6-8dee-4ace-a02e-9eff2b3751c1.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tokyo%20Xtreme%20Racer%20Zero%20(USA).pdf',
     },
@@ -15170,9 +15170,9 @@ games_ntsc_u = {
     'SLUS21422': {
         'id': 'SLUS21422',
         'title': 'Tom Clancy\'s Ghost Recon - Advanced Warfighter',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/df1b7c57-daf5-49e2-bade-6302e1c1943c.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/aa50e7eb-a334-4e47-926b-c2a8d11f3093.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Ghost%20Recon-%20Advanced%20Warfighter%20(USA).pdf',
     },
@@ -15197,9 +15197,9 @@ games_ntsc_u = {
     'SLUS21144': {
         'id': 'SLUS21144',
         'title': 'Tom Clancy\'s Rainbow Six - Lockdown',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/3ee48381-0829-4ab3-9e09-6b2b6329772e.jpg',
+        'pic0': 'https://images.launchbox-app.com/1f553173-67aa-4ec5-bef3-14827fc5a60b.png',
+        'pic1': 'https://images.launchbox-app.com/5d5c33fc-39e3-4852-85ea-fd479131754b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Rainbow%20Six-%20Lockdown%20(USA).pdf',
     },
@@ -15224,9 +15224,9 @@ games_ntsc_u = {
     'SLUS21137': {
         'id': 'SLUS21137',
         'title': 'Tom Clancy\'s Splinter Cell - Chaos Theory',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/c90e006a-f239-4537-8acd-f9d482437fcc.jpg',
+        'pic0': 'https://images.launchbox-app.com/e96310f9-f4d2-4b23-b0cd-ae6c24b448f6.png',
+        'pic1': 'https://images.launchbox-app.com/2a707484-ea02-4816-bef9-00ce1b369aef.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Splinter%20Cell-%20Chaos%20Theory%20(USA).pdf',
     },
@@ -15242,27 +15242,27 @@ games_ntsc_u = {
     'SLUS20958': {
         'id': 'SLUS20958',
         'title': 'Tom Clancy\'s Splinter Cell - Pandora Tomorrow',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/267a622d-81e3-4590-9043-59791b66ddf5.jpg',
+        'pic0': 'https://images.launchbox-app.com/72b60a46-a012-41ac-896c-c13cf96f18b6.png',
+        'pic1': 'https://images.launchbox-app.com/e8428c61-caf9-4ded-8f36-278f31b9d197.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Splinter%20Cell-%20Pandora%20Tomorrow%20(USA).pdf',
     },
     'SLUS21208': {
         'id': 'SLUS21208',
         'title': 'TONY HAWK\'S AMERICAN WASTELAND',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/973d32b0-f330-495f-868c-25ca53aacfac.jpg',
+        'pic0': 'https://images.launchbox-app.com/04a35b3f-702a-4a36-a58b-f20fe1de2d21.png',
+        'pic1': 'https://images.launchbox-app.com/b1643ca7-5761-4093-aba0-3e6b238d60f6.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20American%20Wasteland%20(USA).pdf',
     },
     'SLUS21295': {
         'id': 'SLUS21295',
         'title': 'Tony Hawk\'s American Wasteland (Collector\'s Edition)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/5ea996c8-cc60-4e58-8f8c-cd4b0a0317fc.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/b1643ca7-5761-4093-aba0-3e6b238d60f6.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20American%20Wasteland%20(Collector\'s%20Edition)%20(USA).pdf',
     },
@@ -15278,9 +15278,9 @@ games_ntsc_u = {
     'SLUS20013': {
         'id': 'SLUS20013',
         'title': 'Tony Hawk\'s Pro Skater 3',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0699102e-ac0c-4196-9c2d-f0a61d869de1.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/1cd66e9e-c832-444d-8470-dd3ba90ce7a9.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20Pro%20Skater%203%20(USA).pdf',
     },
@@ -15296,18 +15296,18 @@ games_ntsc_u = {
     'SLUS21444': {
         'id': 'SLUS21444',
         'title': 'Tony Hawk\'s Project 8',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/23001142-8e17-4bbe-aa2f-ded59d21fe51.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_038b5741-8bbc-4a07-8838-aa3b8410944d.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20Project%208%20(USA).pdf',
     },
     'SLUS21616': {
         'id': 'SLUS21616',
         'title': 'Tony Hawk\'s Proving Ground',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/f3b57989-65c3-45d2-897e-a119bc8fa660.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7d28892-d52f-44c3-85fb-673975eec9c4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_230e5c94-7fe8-4e1e-8e45-15cc652521c5.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20Proving%20Ground%20(USA).pdf',
     },
@@ -15323,9 +15323,9 @@ games_ntsc_u = {
     'SLUS20965': {
         'id': 'SLUS20965',
         'title': 'Tony Hawk\'s Underground 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/96370226-7d9f-4959-808b-5566e4cb3e7b.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/3b461d4d-cd64-42b3-886c-bc40347d3c25.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20Underground%202%20(USA).pdf',
     },
@@ -15422,9 +15422,9 @@ games_ntsc_u = {
     'SLUS21881': {
         'id': 'SLUS21881',
         'title': 'Transformers - Revenge of the Fallen',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f8885ab9-fef1-4b02-a163-f800a56243ad.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/d5a4781f-261e-4095-a233-3728880b9c66.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Transformers-%20Revenge%20of%20the%20Fallen%20(USA).pdf',
     },
@@ -15449,9 +15449,9 @@ games_ntsc_u = {
     'SLUS21255': {
         'id': 'SLUS21255',
         'title': 'Trapt',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/0b1bf9f1-35d1-4c35-809d-62a928c2ce0d.jpg',
+        'pic0': 'https://images.launchbox-app.com/ce19584e-0d00-49ef-b3d0-6b4f793d6783.png',
+        'pic1': 'https://images.launchbox-app.com/17ed13f8-21a6-47cb-8fe3-0aff868343b8.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Trapt%20(USA).pdf',
     },
@@ -15647,8 +15647,8 @@ games_ntsc_u = {
     'SLUS21366': {
         'id': 'SLUS21366',
         'title': 'Ultimate Board Game Collection',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/20adda7f-5342-4113-ab75-4648be40a201.jpg',
+        'pic0': 'https://images.launchbox-app.com/a37bf592-319f-4782-8825-dc8727bb3df3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ultimate%20Board%20Game%20Collection%20(USA).pdf',
@@ -15656,9 +15656,9 @@ games_ntsc_u = {
     'SLUS20870': {
         'id': 'SLUS20870',
         'title': 'Ultimate Spider-Man',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/a496aff2-16ff-46b4-9353-9b0e3ffe1c63.jpg',
+        'pic0': 'https://images.launchbox-app.com/0eaba1bd-d88c-4075-9790-fc3f80e09a9e.png',
+        'pic1': 'https://images.launchbox-app.com/15912020-19e6-492c-9c6f-a8ca68872d94.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ultimate%20Spider-Man%20(USA).pdf',
     },
@@ -15674,17 +15674,17 @@ games_ntsc_u = {
     'SLUS20985': {
         'id': 'SLUS20985',
         'title': 'Under the Skin',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/2114c65e-1b3b-4d82-8bf0-47b8ed2bfbba.jpg',
+        'pic0': 'https://images.launchbox-app.com/36e6a689-8542-4361-ad77-2322a6c86e91.png',
+        'pic1': 'https://images.launchbox-app.com/79cc6d65-4058-43cc-878c-ca0cc0df53fd.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Under%20the%20Skin%20(USA).pdf',
     },
     'SLUS20173': {
         'id': 'SLUS20173',
         'title': 'Unison - Rebels of Rhythm and Dance',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c4cfee32-05e7-447b-a28a-5964c8b62ea0.jpg',
+        'pic0': 'https://images.launchbox-app.com/b492d9a5-32a0-4070-a35d-6b14892bb67c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Unison-%20Rebels%20of%20Rhythm%20and%20Dance%20(USA).pdf',
@@ -15701,8 +15701,8 @@ games_ntsc_u = {
     'SLUS20034': {
         'id': 'SLUS20034',
         'title': 'Unreal Tournament',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ba1d8c87-1d45-4dc4-99e6-0d01b7da749b.jpg',
+        'pic0': 'https://images.launchbox-app.com/39eff874-a5f7-4e24-9081-492186f723c4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Unreal%20Tournament%20(USA).pdf',
@@ -15710,8 +15710,8 @@ games_ntsc_u = {
     'SLUS21390': {
         'id': 'SLUS21390',
         'title': 'Urban Chaos - Riot Response',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/046d81d2-8b4c-4d76-ac93-bc508ee007f0.jpg',
+        'pic0': 'https://images.launchbox-app.com/99f43fd0-5d50-4d63-842a-058900876bf7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Urban%20Chaos-%20Riot%20Response%20(USA).pdf',
@@ -15728,8 +15728,8 @@ games_ntsc_u = {
     'SLUS20496': {
         'id': 'SLUS20496',
         'title': 'V-Rally 3',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/eb18112a-31a9-421c-b3e9-9b46d8bd081e.jpg',
+        'pic0': 'https://images.launchbox-app.com/54a280a5-97a9-450e-bce7-fd1e9638de5b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/V-Rally%203%20(USA).pdf',
@@ -15746,16 +15746,16 @@ games_ntsc_u = {
     'SLUS20221': {
         'id': 'SLUS20221',
         'title': 'Vampire Night',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/04d9ba33-e452-433e-8c0c-f1bfbaf60b27.png',
+        'pic0': 'https://images.launchbox-app.com/d3727512-04e8-4307-be40-fe1fb6a47ec5.png',
+        'pic1': 'https://images.launchbox-app.com/ce345f6a-fd27-488c-a3df-97137a20037f.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Vampire%20Night%20(USA).pdf',
     },
     'SLUS20738': {
         'id': 'SLUS20738',
         'title': 'Van Helsing',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2b37d8d6-e838-44e5-b4d5-4418d7d8f7fa.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15764,8 +15764,8 @@ games_ntsc_u = {
     'SLUS20383': {
         'id': 'SLUS20383',
         'title': 'Vexx',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/989641cf-fe89-4fbb-b7ed-4c760665d99f.png',
+        'pic0': 'https://images.launchbox-app.com/9536cd24-412c-4c2a-a05c-73d465578513.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Vexx%20(USA).pdf',
@@ -15773,8 +15773,8 @@ games_ntsc_u = {
     'SLUS20282': {
         'id': 'SLUS20282',
         'title': 'Victorious Boxers - Ippo\'s Road to Glory',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/91c8b611-20da-46dd-bfc2-fe091c44a02d.jpg',
+        'pic0': 'https://images.launchbox-app.com/60664e7e-15e6-49b7-96f9-099289b23660.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Victorious%20Boxers-%20Ippo\'s%20Road%20To%20Glory%20(USA).pdf',
@@ -15782,8 +15782,8 @@ games_ntsc_u = {
     'SLUS21204': {
         'id': 'SLUS21204',
         'title': 'Victorious Boxers 2 - Fighting Spirit',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fd287210-8669-48d8-991c-d58861266df8.jpg',
+        'pic0': 'https://images.launchbox-app.com/2af3bdd5-5d8a-4e26-94d6-5399300e1e50.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Victorious%20Boxers%202-%20Fighting%20Spirit%20(USA).pdf',
@@ -15791,8 +15791,8 @@ games_ntsc_u = {
     'SLUS21068': {
         'id': 'SLUS21068',
         'title': 'VIETCONG - PURPLE HAZE',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6150a20c-194d-4790-a44c-109766eb110f.jpg',
+        'pic0': 'https://images.launchbox-app.com/8919c5cb-d1f4-4dd5-bb75-ad7e58c0cb5a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Vietcong-%20Purple%20Haze%20(USA).pdf',
@@ -15800,26 +15800,26 @@ games_ntsc_u = {
     'SLUS20951': {
         'id': 'SLUS20951',
         'title': 'Viewtiful Joe',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/1755d077-77a3-4565-9a6e-944dd9490a16.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_d49545e9-3f76-4a51-9b85-243807ddcba0.png',
+        'pic1': 'https://images.launchbox-app.com/r2_395bd2f6-be9c-4c15-9f95-a0c6ddd63b2d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Viewtiful%20Joe%20(USA).pdf',
     },
     'SLUS20939': {
         'id': 'SLUS20939',
         'title': 'Viewtiful Joe 2',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/7c12fc0b-c7d3-4c1d-bbe7-01a7bb56e54d.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_27f832bf-636d-4990-9c00-bed3933aaa59.png',
+        'pic1': 'https://images.launchbox-app.com/r2_ab4f9401-3178-4f9b-9e77-cfc8262cafd1.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Viewtiful%20Joe%202%20(USA).pdf',
     },
     'SLUS20323': {
         'id': 'SLUS20323',
         'title': 'Virtua Fighter 4',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/baca2713-f944-4941-9db0-43188cd2ef91.jpg',
+        'pic0': 'https://images.launchbox-app.com/1c2c2f58-32eb-4830-b9e6-d10cb4f6a77a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Virtua%20Fighter%204%20(USA).pdf',
@@ -15828,7 +15828,7 @@ games_ntsc_u = {
         'id': 'SLUS20616',
         'title': 'Virtua Fighter 4 - Evolution',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/932a7dd2-fa3f-41b5-8499-b3cb3c9ec093.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Virtua%20Fighter%204-%20Evolution%20(GH)%20(USA).pdf',
@@ -15836,8 +15836,8 @@ games_ntsc_u = {
     'SLUS20977': {
         'id': 'SLUS20977',
         'title': 'Virtua Quest',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/0bb6f19e-a370-465f-a72d-d0e2896417c5.jpg',
+        'pic0': 'https://images.launchbox-app.com/b7d5f82b-b566-4873-b6dd-7b228e27dfd7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Virtua%20Quest%20(USA).pdf',
@@ -15845,7 +15845,7 @@ games_ntsc_u = {
     'SLUS20418': {
         'id': 'SLUS20418',
         'title': 'Wakeboarding Unleashed featuring Shaun Murray',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/85adaa05-de21-46a5-af40-c7889609b184.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15854,8 +15854,8 @@ games_ntsc_u = {
     'SLUS21312': {
         'id': 'SLUS21312',
         'title': 'Wallace & Gromit - The Curse of the Were-Rabbit',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8c870a6c-9f80-478e-a414-b5fbad26869a.jpg',
+        'pic0': 'https://images.launchbox-app.com/3c06f5c6-529d-4e69-bc33-7f562da19052.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wallace%20%26%20Gromit-%20The%20Curse%20of%20the%20Were-Rabbit%20(USA).pdf',
@@ -15863,8 +15863,8 @@ games_ntsc_u = {
     'SLUS20647': {
         'id': 'SLUS20647',
         'title': 'WALLACE & GROMIT IN PROJECT ZOO',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c108319c-3b5e-4833-bab7-cd9e7b1938f8.jpg',
+        'pic0': 'https://images.launchbox-app.com/89b54dc2-02dd-4bde-9cae-7aed341f4b52.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wallace%20%26%20Gromit%20in%20Project%20Zoo%20(USA).pdf',
@@ -15872,8 +15872,8 @@ games_ntsc_u = {
     'SLUS20075': {
         'id': 'SLUS20075',
         'title': 'Walt Disney - The Jungle Book - Rhythm N\'Groove',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a667e0ae-b92b-42a0-9bf6-e7aa0becc47e.jpg',
+        'pic0': 'https://images.launchbox-app.com/70dc8a3c-6c1b-46fa-8976-98d252cee20a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Jungle%20Book,%20The%20(Walt%20Disney\'s)-%20Rhythm%20n\'%20Groove%20(USA).pdf',
@@ -15881,9 +15881,9 @@ games_ntsc_u = {
     'SCUS91197': {
         'id': 'SCUS91197',
         'title': 'War of the Monsters',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/564820e0-622c-4061-82cd-8382937ecfd9.jpg',
+        'pic0': 'https://images.launchbox-app.com/96812896-f59e-405e-956b-6f36a36eaa01.png',
+        'pic1': 'https://images.launchbox-app.com/58c1cf2b-1259-44a2-9f7e-106de2655bc2.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/War%20of%20the%20Monsters%20(USA).pdf',
     },
@@ -15899,8 +15899,8 @@ games_ntsc_u = {
     'SLUS20006': {
         'id': 'SLUS20006',
         'title': 'Warriors of Might and Magic',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/bacebdc5-9882-4bae-bd6e-4512ba46fb54.jpg',
+        'pic0': 'https://images.launchbox-app.com/e75e1b5f-04a6-4dd3-a30f-04d24f2641ca.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Warriors%20of%20Might%20%26%20Magic%20(USA).pdf',
@@ -15908,8 +15908,8 @@ games_ntsc_u = {
     'SLUS21662': {
         'id': 'SLUS21662',
         'title': 'Warriors Orochi',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a9f0635a-dedd-4483-81fa-f725fefb9e49.jpg',
+        'pic0': 'https://images.launchbox-app.com/2483152c-5925-4b8b-a423-083d223e8aa5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Warriors%20Orochi%20(USA).pdf',
@@ -15917,8 +15917,8 @@ games_ntsc_u = {
     'SLUS21803': {
         'id': 'SLUS21803',
         'title': 'Warriors Orochi 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b6c1cab3-18d4-4193-8d1f-3e0244098a1d.png',
+        'pic0': 'https://images.launchbox-app.com/d97799e3-4a5e-4b3b-a419-c0d276350f9a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Warriors%20Orochi%202%20(USA).pdf',
@@ -15926,8 +15926,8 @@ games_ntsc_u = {
     'SLUS21387': {
         'id': 'SLUS21387',
         'title': 'Warship Gunner 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/832c2f8e-34a5-4703-a1a4-dfbc4c6abc86.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7110d78-26cb-48fb-bbcc-76cd4de8e433.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Warship%20Gunner%202%20(USA).pdf',
@@ -15935,8 +15935,8 @@ games_ntsc_u = {
     'SLUS20313': {
         'id': 'SLUS20313',
         'title': 'WAVE RALLY',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/47ae7fd3-f5ca-4773-95fd-e02d4d86c5cd.jpg',
+        'pic0': 'https://images.launchbox-app.com/78bc5b8f-75a7-40be-94d9-ebd676b82bff.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wave%20Rally%20(USA).pdf',
@@ -15944,8 +15944,8 @@ games_ntsc_u = {
     'SLUS20407': {
         'id': 'SLUS20407',
         'title': 'WAY OF THE SAMURAI',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/18c2eb13-fe69-4321-b142-816643869fe3.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_b8860273-43ab-4fc8-b62e-e3b76a795808.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Way%20of%20the%20Samurai%20(USA).pdf',
@@ -15953,26 +15953,26 @@ games_ntsc_u = {
     'SLUS20893': {
         'id': 'SLUS20893',
         'title': 'Way of the Samurai 2',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/be15483a-c25a-4e6e-bf96-f4e14d807148.jpg',
+        'pic0': 'https://images.launchbox-app.com/f3a54aca-af02-4336-a572-52600ccc607b.png',
+        'pic1': 'https://images.launchbox-app.com/43b0a02b-3f8b-42f6-a25b-4afc04ba5284.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Way%20of%20the%20Samurai%202%20(USA).pdf',
     },
     'SLUS21230': {
         'id': 'SLUS21230',
         'title': 'WE LOVE KATAMARI',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f300b729-4061-48fa-bd4a-3001225ca71c.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/r2_a5a5c6dd-7651-4451-932d-97ee57ee0104.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/We%20Love%20Katamari%20(USA).pdf',
     },
     'SLUS20790': {
         'id': 'SLUS20790',
         'title': 'Wheel of Fortune',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/093a2c35-e2d4-478b-abd7-de92fa6efb6b.jpg',
+        'pic0': 'https://images.launchbox-app.com/3db98e8a-f653-4582-8c17-1a3eb6819a96.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wheel%20of%20Fortune%20(USA).pdf',
@@ -15980,8 +15980,8 @@ games_ntsc_u = {
     'SLUS20684': {
         'id': 'SLUS20684',
         'title': 'WHIPLASH',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d133bc28-ca9f-4f39-82db-dcc74877d877.jpg',
+        'pic0': 'https://images.launchbox-app.com/edacb554-aa75-437e-89af-6328f4ede94e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Whiplash%20(USA).pdf',
@@ -15989,17 +15989,17 @@ games_ntsc_u = {
     'SLUS20489': {
         'id': 'SLUS20489',
         'title': 'Whirl Tour',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/6569dcc6-0942-4f9d-a0a9-e14e8bdcf3ec.jpg',
+        'pic0': 'https://images.launchbox-app.com/f6173aa5-8743-41d4-a57f-dcf09a4c4e00.png',
+        'pic1': 'https://images.launchbox-app.com/7c5e1f26-be58-4091-8719-b40ae119c75e.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Whirl%20Tour%20(USA).pdf',
     },
     'SLUS20599': {
         'id': 'SLUS20599',
         'title': 'Whiteout',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/845252fc-f4db-41fd-9a53-0abb91a22293.jpg',
+        'pic0': 'https://images.launchbox-app.com/14bb5f7f-0da5-4593-97b1-a44d80a17387.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Whiteout%20(USA).pdf',
@@ -16043,8 +16043,8 @@ games_ntsc_u = {
     'SLUS20108': {
         'id': 'SLUS20108',
         'title': 'Wild Wild Racing',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3bfb9ace-0110-45c1-8762-449ab0e77ad4.jpg',
+        'pic0': 'https://images.launchbox-app.com/22550b83-4d39-4d65-943c-7f2eab92e8a8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wild%20Wild%20Racing%20(USA).pdf',
@@ -16052,8 +16052,8 @@ games_ntsc_u = {
     'SLUS20160': {
         'id': 'SLUS20160',
         'title': 'Winback - Covert Operation',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f7645e4d-8cac-4a54-8de0-15b123d241ca.jpg',
+        'pic0': 'https://images.launchbox-app.com/dfbdf463-d4b0-403b-b3e0-2447e721170c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WinBack-%20Covert%20Operations%20(USA).pdf',
@@ -16061,16 +16061,16 @@ games_ntsc_u = {
     'SLUS20947': {
         'id': 'SLUS20947',
         'title': 'Winback 2 - Project Poseidon',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/dda9c99f-39bc-4994-97d4-977f5ebfbc36.jpg',
+        'pic0': 'https://images.launchbox-app.com/72fb6847-2c33-4053-a6c0-a94cb5d490f4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_695a9a3f-8863-4308-974b-6a0a7c92cec8.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WinBack%202-%20Project%20Poseidon%20(USA).pdf',
     },
     'SLUS21464': {
         'id': 'SLUS21464',
         'title': 'Winning Eleven - Pro Evolution Soccer 2007',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/e7f677da-9709-4c04-9f8c-c1d25ea0ecbc.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -16078,8 +16078,8 @@ games_ntsc_u = {
     'SLUS20623': {
         'id': 'SLUS20623',
         'title': 'Winning Eleven 6 - World Soccer – International',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/4c9dc45d-3401-43f2-82f9-c3feaad7257b.jpg',
+        'pic0': 'https://images.launchbox-app.com/8760b354-0e1e-4658-8c66-0fb0f7de9b62.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Soccer%20Winning%20Eleven%206%20International%20(USA).pdf',
@@ -16087,8 +16087,8 @@ games_ntsc_u = {
     'SLUS20863': {
         'id': 'SLUS20863',
         'title': 'Winning Eleven 7 - World Soccer – International',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ca70b91f-1c9e-4b22-a3a4-f43dcdbd6ec3.jpg',
+        'pic0': 'https://images.launchbox-app.com/3ebda09c-a98e-4a23-9eaf-95ec8ed854e8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Soccer%20Winning%20Eleven%207%20International%20(USA).pdf',
@@ -16096,8 +16096,8 @@ games_ntsc_u = {
     'SLUS21117': {
         'id': 'SLUS21117',
         'title': 'Winning Eleven 8 - World Soccer – International',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3fe5e8dc-f86f-4f67-bbf5-398eb3def9c3.jpg',
+        'pic0': 'https://images.launchbox-app.com/cbe271ed-205c-49d2-902a-37261f9513bc.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Soccer%20Winning%20Eleven%208%20International%20(USA).pdf',
@@ -16105,17 +16105,17 @@ games_ntsc_u = {
     'SLUS21220': {
         'id': 'SLUS21220',
         'title': 'Winning Eleven 9 - World Soccer – International',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/cc0828c2-5993-4ef2-808e-17ce7afaf91e.png',
+        'pic0': 'https://images.launchbox-app.com/57776e58-c8ab-4f7e-a037-c96d9cb60c8e.png',
+        'pic1': 'https://images.launchbox-app.com/626f6276-b90b-44ed-9d50-dd92a5995326.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Soccer%20Winning%20Eleven%209%20International%20(USA).pdf',
     },
     'SLUS21849': {
         'id': 'SLUS21849',
         'title': 'Winter Sports 2 - The Ultimate Challenge',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/23bb24ea-8795-4382-b5a4-46c161e17015.png',
+        'pic0': 'https://images.launchbox-app.com/r2_8e6dc682-98d8-4263-8a75-adfaded70ab4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Winter%20Sports%202-%20The%20Next%20Challenge%20(USA).pdf',
@@ -16123,8 +16123,8 @@ games_ntsc_u = {
     'SLUS21713': {
         'id': 'SLUS21713',
         'title': 'Winter Sports 2008 - The Ultimate Challenge',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/06d94855-7af6-4f22-8c9f-eaae5392c4f5.jpg',
+        'pic0': 'https://images.launchbox-app.com/5c2cc39d-e219-47e1-bd89-92bd383e7304.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Winter%20Sports%202008-%20The%20Ultimate%20Challenge%20(USA).pdf',
@@ -16132,8 +16132,8 @@ games_ntsc_u = {
     'SLUS20462': {
         'id': 'SLUS20462',
         'title': 'Wipeout Fusion',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/474ab0d8-fce2-4c48-b272-7e31e71b3c9a.jpg',
+        'pic0': 'https://images.launchbox-app.com/940cd3fd-dfb1-40c6-92fb-ee638b5a50aa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wipeout%20Fusion%20(USA).pdf',
@@ -16141,8 +16141,8 @@ games_ntsc_u = {
     'SLUS21156': {
         'id': 'SLUS21156',
         'title': 'WITHOUT WARNING',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2b3e0658-c0f4-495f-bb76-af6329509c4a.jpg',
+        'pic0': 'https://images.launchbox-app.com/2cc7c4a3-2109-49df-84a6-3242a1d7a5e1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Without%20Warning%20(USA).pdf',
@@ -16150,7 +16150,7 @@ games_ntsc_u = {
     'SLUS20259': {
         'id': 'SLUS20259',
         'title': 'Wizardry - Tale of the Forsaken Land',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/8d35a491-763c-4b96-967a-e454fd49c99b.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -16159,8 +16159,8 @@ games_ntsc_u = {
     'SLUS21742': {
         'id': 'SLUS21742',
         'title': 'Women\'s Volleyball Championship',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/76f12e53-3bf1-42fe-b301-2a6aeaebd776.jpg',
+        'pic0': 'https://images.launchbox-app.com/fe54d9ce-c64f-4935-a12f-2dc54a814160.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Women\'s%20Volleyball%20Championship%20(USA).pdf',
@@ -16168,8 +16168,8 @@ games_ntsc_u = {
     'SLUS20341': {
         'id': 'SLUS20341',
         'title': 'Woody Woodpecker - Escape from Buzz Buzzard Park',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/657db200-8bd5-4be9-bd89-2367d7f9b112.jpg',
+        'pic0': 'https://images.launchbox-app.com/4bda1fbd-c5ab-45b5-b66d-a6f9325eca28.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Woody%20Woodpecker-%20Escape%20from%20Buzz%20Buzzard%20Park%20(USA).pdf',
@@ -16178,7 +16178,7 @@ games_ntsc_u = {
         'id': 'SLUS21340',
         'title': 'World Championship Cards',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/729e4718-1d6a-4667-9980-390c0aafa470.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Championship%20Cards%20(USA).pdf',
@@ -16186,8 +16186,8 @@ games_ntsc_u = {
     'SLUS21457': {
         'id': 'SLUS21457',
         'title': 'World Championship Paintball',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3b659a37-98ab-4153-8160-6a79b638f132.jpg',
+        'pic0': 'https://images.launchbox-app.com/a3baf2cc-a9d1-4964-82ed-10aea1378efe.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Championship%20Paintball%20(USA).pdf',
@@ -16195,8 +16195,8 @@ games_ntsc_u = {
     'SLUS21028': {
         'id': 'SLUS21028',
         'title': 'WORLD CHAMPIONSHIP POKER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/aec8349a-3c68-4f5c-8438-915c4191bd14.jpg',
+        'pic0': 'https://images.launchbox-app.com/4f06f4d0-0e39-497d-9942-697ceb6c4820.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Championship%20Poker%20(USA).pdf',
@@ -16204,8 +16204,8 @@ games_ntsc_u = {
     'SLUS21176': {
         'id': 'SLUS21176',
         'title': 'World Championship Poker 2 featuring Howard Lederer',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b3fcf335-c596-4870-bb1e-3633238db21f.jpg',
+        'pic0': 'https://images.launchbox-app.com/a2c44f30-3b23-4fc9-a4cb-b42b8f6fdb4e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Championship%20Poker%202-%20Featuring%20Howard%20Lederer%20(USA).pdf',
@@ -16213,8 +16213,8 @@ games_ntsc_u = {
     'SLUS21412': {
         'id': 'SLUS21412',
         'title': 'World Championship Poker featuring Howard Lederer - All in',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3debbb51-f9b5-4031-9b0b-5309e66ffde6.jpg',
+        'pic0': 'https://images.launchbox-app.com/2143b487-8dd0-4e16-a929-a5334cf9ae88.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Championship%20Poker-%20Featuring%20Howard%20Lederer%20-%20All%20In%20(USA).pdf',
@@ -16222,8 +16222,8 @@ games_ntsc_u = {
     'SLUS20760': {
         'id': 'SLUS20760',
         'title': 'World Championship Pool 2004',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/5ae40136-a371-4cc0-a063-3a8e228f1c63.jpg',
+        'pic0': 'https://images.launchbox-app.com/ad920c68-9cfb-4948-9d4b-f59f4323983c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Championship%20Pool%202004%20(USA).pdf',
@@ -16231,8 +16231,8 @@ games_ntsc_u = {
     'SLUS20005': {
         'id': 'SLUS20005',
         'title': 'World Destruction League - Thunder Tanks',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e17182c8-c325-4c42-bfdd-468048c6f415.jpg',
+        'pic0': 'https://images.launchbox-app.com/07fd134d-92c5-46a2-a767-f86aec3dc173.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Destruction%20League-%20Thunder%20Tanks%20(USA).pdf',
@@ -16240,8 +16240,8 @@ games_ntsc_u = {
     'SLUS20007': {
         'id': 'SLUS20007',
         'title': 'World Destruction League - War Jetz',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ec8159f9-a294-4537-acc5-7f2d9463f1df.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_eed8d78e-71d3-42bb-8233-629cd66afd2f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Destruction%20League-%20War%20Jetz%20(USA).pdf',
@@ -16249,8 +16249,8 @@ games_ntsc_u = {
     'SLUS21725': {
         'id': 'SLUS21725',
         'title': 'World Heroes Anthology',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c09ec1cc-93b5-4087-b5e2-88fa37586f50.jpg',
+        'pic0': 'https://images.launchbox-app.com/f58df7df-076b-4198-9d51-26b63cf1fb97.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Heroes%20Anthology%20(USA).pdf',
@@ -16258,9 +16258,9 @@ games_ntsc_u = {
     'SLUS20283': {
         'id': 'SLUS20283',
         'title': 'World of Outlaws - Sprint Cars 2002',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/5943d521-3c88-414c-91ec-dd87ff596add.jpg',
+        'pic0': 'https://images.launchbox-app.com/c054ab4f-31e7-4976-94b9-6ad77bd1f6bf.png',
+        'pic1': 'https://images.launchbox-app.com/r2_d99c17d4-d19b-4224-bb07-846c45065573.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20of%20Outlaws-%20Sprint%20Cars%202002%20(USA).pdf',
     },
@@ -16276,8 +16276,8 @@ games_ntsc_u = {
     'SLUS20611': {
         'id': 'SLUS20611',
         'title': 'World Series Baseball 2K3',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/40c529f6-ff2a-4d73-a425-a9fcf3d1ea50.jpg',
+        'pic0': 'https://images.launchbox-app.com/a0ef0b02-93e9-45dd-b323-90c4a854162c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Series%20Baseball%202K3%20(USA).pdf',
@@ -16285,8 +16285,8 @@ games_ntsc_u = {
     'SLUS21301': {
         'id': 'SLUS21301',
         'title': 'World Series of Poker',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/164af536-2c57-4ec5-86f8-71d764178351.jpg',
+        'pic0': 'https://images.launchbox-app.com/5a2b8b66-3adf-4efc-a9ab-c60a09f59017.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Series%20of%20Poker%20(USA).pdf',
@@ -16294,8 +16294,8 @@ games_ntsc_u = {
     'SLUS21491': {
         'id': 'SLUS21491',
         'title': 'World Series of Poker - Tournament of Champions',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f136387f-7f20-4d5e-be37-bcb4c21c011a.jpg',
+        'pic0': 'https://images.launchbox-app.com/f515f1bb-2a89-40bf-a9ea-4f65efb3020a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Series%20of%20Poker-%20Tournament%20of%20Champions%20(USA).pdf',
@@ -16303,17 +16303,17 @@ games_ntsc_u = {
     'SLUS21686': {
         'id': 'SLUS21686',
         'title': 'World Series of Poker 2008 - Battle for the Bracelets',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/cb239063-b64e-44e4-a619-4b3f58d53c05.jpg',
+        'pic0': 'https://images.launchbox-app.com/8cac1191-357f-4216-b7b0-6cef45cd40d2.png',
+        'pic1': 'https://images.launchbox-app.com/r2_6a498cd3-5bb7-48b8-9e5c-01cf870c7e0d.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Series%20of%20Poker%202008-%20Battle%20for%20the%20Bracelets%20(USA).pdf',
     },
     'SCUS97172': {
         'id': 'SCUS97172',
         'title': 'WORLD TOUR SOCCER 2002',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e20bec25-842f-4afd-a35c-926e444ebfac.png',
+        'pic0': 'https://images.launchbox-app.com/87f722f7-7b0e-4a6a-b81e-1880617b3be3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Tour%20Soccer%202002%20(USA).pdf',
@@ -16321,8 +16321,8 @@ games_ntsc_u = {
     'SCUS97233': {
         'id': 'SCUS97233',
         'title': 'World Tour Soccer 2003',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2d55f427-5d35-4ebb-b8af-aaefaa66ed92.jpg',
+        'pic0': 'https://images.launchbox-app.com/c4b6e45e-2a30-4aa2-af73-c01a230f6e43.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Tour%20Soccer%202003%20(USA).pdf',
@@ -16330,8 +16330,8 @@ games_ntsc_u = {
     'SCUS97365': {
         'id': 'SCUS97365',
         'title': 'World Tour Soccer 2005',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3e75b95a-f56b-47b7-b7ef-6da19381ff66.png',
+        'pic0': 'https://images.launchbox-app.com/9b807481-596d-4f53-8abc-c34a05d64950.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Tour%20Soccer%202005%20(USA).pdf',
@@ -16339,8 +16339,8 @@ games_ntsc_u = {
     'SCUS97463': {
         'id': 'SCUS97463',
         'title': 'World Tour Soccer 2006',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/bdef27b3-40c2-43ff-b657-1e3cf935177c.jpg',
+        'pic0': 'https://images.launchbox-app.com/532dabc9-2674-470a-9c6e-81eaf8bc831a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/World%20Tour%20Soccer%202006%20(USA).pdf',
@@ -16348,17 +16348,17 @@ games_ntsc_u = {
     'SLUS20894': {
         'id': 'SLUS20894',
         'title': 'WORMS 3D',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/42a0df7d-a27d-4785-b3b7-1be455691705.jpg',
+        'pic0': 'https://images.launchbox-app.com/8b5efabc-c7ff-4202-b5bf-ed6ae11520cd.png',
+        'pic1': 'https://images.launchbox-app.com/7d4f7118-55ae-460f-a025-8c875bf668a2.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Worms%203D%20(USA).pdf',
     },
     'SLUS21093': {
         'id': 'SLUS21093',
         'title': 'Worms Forts - Under Siege!',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/8984d572-34f8-4830-8b33-fb25e7271127.jpg',
+        'pic0': 'https://images.launchbox-app.com/47665fcc-8e2a-4dfc-9901-7ca348645f2f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Worms%20Forts-%20Under%20Siege!%20(USA).pdf',
@@ -16366,8 +16366,8 @@ games_ntsc_u = {
     'SLUS20840': {
         'id': 'SLUS20840',
         'title': 'Wrath Unleashed',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/84df41a9-11e5-4103-8f93-81d4b8fb5e19.jpg',
+        'pic0': 'https://images.launchbox-app.com/1069d24b-221d-46d1-9e42-34db8bf9803b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wrath%20Unleashed%20(USA).pdf',
@@ -16375,8 +16375,8 @@ games_ntsc_u = {
     'SLUS20419': {
         'id': 'SLUS20419',
         'title': 'WRC - World Rally Championship',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/r2_fb1391e1-ed3d-4123-99eb-7055b654251e.jpg',
+        'pic0': 'https://images.launchbox-app.com/55888b82-eaae-49e0-9314-973fcc554b51.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WRC-%20World%20Rally%20Championship%20(USA).pdf',
@@ -16384,8 +16384,8 @@ games_ntsc_u = {
     'SLUS20431': {
         'id': 'SLUS20431',
         'title': 'WRECKLESS - THE YAKUZA MISSIONS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/50ccc004-70a0-4a69-b279-98c6a159fcb0.jpg',
+        'pic0': 'https://images.launchbox-app.com/d5c086d8-7aa9-4813-8740-719e128d96c7.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Wreckless-%20The%20Yakuza%20Missions%20(USA).pdf',
@@ -16393,8 +16393,8 @@ games_ntsc_u = {
     'SLUS20357': {
         'id': 'SLUS20357',
         'title': 'WTA TOUR TENNIS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2265df46-88cf-476b-9793-15e739c87538.jpg',
+        'pic0': 'https://images.launchbox-app.com/6f3d0724-a10e-4828-82f5-eb4230f2fcaa.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WTA%20Tour%20Tennis%20(USA).pdf',
@@ -16402,8 +16402,8 @@ games_ntsc_u = {
     'SLUS21940': {
         'id': 'SLUS21940',
         'title': 'WWE ALL STARS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/af03f05e-befc-4af1-b3d1-f3f1cfdc11a5.jpg',
+        'pic0': 'https://images.launchbox-app.com/3529a3c6-64bc-48b7-ad6d-15f6039f5cf4.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20All-Stars%20(USA).pdf',
@@ -16411,8 +16411,8 @@ games_ntsc_u = {
     'SLUS20385': {
         'id': 'SLUS20385',
         'title': 'WWE Crush Hour',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d09958bb-cf95-4fab-b686-109b5f38f477.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e204b5a-c76e-4351-8c72-baf26841871a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20Crush%20Hour%20(USA).pdf',
@@ -16420,17 +16420,17 @@ games_ntsc_u = {
     'SLUS20787': {
         'id': 'SLUS20787',
         'title': 'WWE Smackdown! - Here Comes the Pain',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f1dbdd06-4bc9-44ac-b0ec-5fdb784c465f.jpg',
     #    'pic0': 
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/2635687d-02f3-42f3-96a3-aaa323874626.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!-%20Here%20Comes%20the%20Pain!%20(USA).pdf',
     },
     'SLUS20316': {
         'id': 'SLUS20316',
         'title': 'WWE Smackdown! - Just Bring It!',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/r2_35268d05-91f1-4d8e-bff1-ae17e2801de1.png',
+        'pic0': 'https://images.launchbox-app.com/50fc563b-9039-4426-b5d9-21bfdfc94bb5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWF%20SmackDown!%20Just%20Bring%20It!%20(USA).pdf',
@@ -16438,8 +16438,8 @@ games_ntsc_u = {
     'SLUS20483': {
         'id': 'SLUS20483',
         'title': 'WWE Smackdown! - Shut Your Mouth',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f593b23b-b2e4-47f3-a066-3ffc7342cf61.jpg',
+        'pic0': 'https://images.launchbox-app.com/68b203d3-3d75-41e6-a88a-45be1068b957.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20Shut%20Your%20Mouth%20(USA).pdf',
@@ -16447,8 +16447,8 @@ games_ntsc_u = {
     'SLUS21060': {
         'id': 'SLUS21060',
         'title': 'WWE Smackdown! vs. RAW',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/61278682-132f-49c5-bb21-ec37b540a22a.jpg',
+        'pic0': 'https://images.launchbox-app.com/b580b18f-8e66-4fea-bad9-867ab8640099.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%20(USA).pdf',
@@ -16456,9 +16456,9 @@ games_ntsc_u = {
     'SLUS21286': {
         'id': 'SLUS21286',
         'title': 'WWE Smackdown! vs. RAW 2006',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/7775a038-8f7a-45f4-a623-cc75d2781266.jpg',
+        'pic0': 'https://images.launchbox-app.com/73ceb6ea-55a8-47bf-9cf4-17df6bf5e9b0.png',
+        'pic1': 'https://images.launchbox-app.com/18bb9094-19e9-4571-90a9-241c361cdaa7.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%202006%20(USA).pdf',
     },
@@ -16466,7 +16466,7 @@ games_ntsc_u = {
         'id': 'SLUS21427',
         'title': 'WWE Smackdown! vs. RAW 2007',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/ff54797b-cc13-4509-a3a8-d7f4b2ca93e3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%202007%20(USA).pdf',
@@ -16474,8 +16474,8 @@ games_ntsc_u = {
     'SLUS21645': {
         'id': 'SLUS21645',
         'title': 'WWE Smackdown! vs. RAW 2008',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/bc796915-f2e7-46ed-81ab-490da98f5065.png',
+        'pic0': 'https://images.launchbox-app.com/3a17cfa9-d4c4-488c-b09d-36062f956288.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%202008%20(USA).pdf',
@@ -16483,16 +16483,16 @@ games_ntsc_u = {
     'SLUS21810': {
         'id': 'SLUS21810',
         'title': 'WWE Smackdown! vs. RAW 2009',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/87b05194-1ab1-4925-8daa-1cc6cc842c61.png',
+        'pic0': 'https://images.launchbox-app.com/bfd2b115-4baa-4864-8171-4eab92f8c80f.png',
+        'pic1': 'https://images.launchbox-app.com/49869e4a-bb0e-4d68-b1a5-9644c3dd1d91.jpg',
     #    'snd0': 
     },
     'SLUS21901': {
         'id': 'SLUS21901',
         'title': 'WWE Smackdown! vs. RAW 2010',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/52caa539-4ad0-4b23-a360-08fbcbb4048c.jpg',
+        'pic0': 'https://images.launchbox-app.com/e278576e-049f-4f2e-9f7e-c1d48356076a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%202010%20(USA).pdf',
@@ -16500,8 +16500,8 @@ games_ntsc_u = {
     'SLUS21939': {
         'id': 'SLUS21939',
         'title': 'WWE Smackdown! vs. RAW 2011',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/00f2d3d0-8993-4d2d-9eef-867bfef39fe6.jpg',
+        'pic0': 'https://images.launchbox-app.com/f2838f23-c58c-430b-bc5d-6fd08d21215a.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%202011%20(USA).pdf',
@@ -16509,8 +16509,8 @@ games_ntsc_u = {
     'SLUS20094': {
         'id': 'SLUS20094',
         'title': 'X Squad',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b0463d5d-fa35-47af-a8c4-7ca9fbe24eb2.jpg',
+        'pic0': 'https://images.launchbox-app.com/d2ee2f3e-08bb-45e2-8277-8d2aeeeaf40f.png',
     #    'pic1': 
     #    'snd0':
         'manual': 'https://www.videogamemanual.com/PS2/X-Squad%20(USA).pdf',
@@ -16689,8 +16689,8 @@ games_ntsc_u = {
     'SLUS20278': {
         'id': 'SLUS20278',
         'title': 'YANYA CABALLISTA - CITY SKATER',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2d767634-1903-4ef8-b698-aecb7ef589b8.jpg',
+        'pic0': 'https://images.launchbox-app.com/bf4b8766-d564-47b0-b6a0-8b8f63a6fac5.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Yanya%20Caballista%20(USA).pdf',
@@ -16698,8 +16698,8 @@ games_ntsc_u = {
     'SLUS21149': {
         'id': 'SLUS21149',
         'title': 'Yourself Fitness',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/abcfe60e-2a86-4cee-ac42-c38bfbac13ca.jpg',
+        'pic0': 'https://images.launchbox-app.com/9bad2550-9c46-4b8d-9280-c25a09b16bb6.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Yourself!Fitness%20(USA).pdf',
@@ -16707,9 +16707,9 @@ games_ntsc_u = {
     'SLUS20980': {
         'id': 'SLUS20980',
         'title': 'Y\'S THE ARK OF NAPISHTIM',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/06d1a565-7f0e-4a0b-b2c9-6709ca4de069.jpg',
+        'pic0': 'https://images.launchbox-app.com/0f0701f9-5284-4dde-95f9-fe6e9c00da6c.png',
+        'pic1': 'https://images.launchbox-app.com/9b9efaf8-5bf4-4b31-af90-20100258c394.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Ys-%20The%20Ark%20of%20Napishtim%20(USA).pdf',
     },
@@ -16725,8 +16725,8 @@ games_ntsc_u = {
     'SLUS20940': {
         'id': 'SLUS20940',
         'title': 'Yu-Gi-Oh! - Capsule Monster Coliseumt',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/df0ee011-0e91-41d1-9a3f-e57d0daaf804.jpg',
+        'pic0': 'https://images.launchbox-app.com/03206e46-2149-46c1-95b0-9107b4aa644f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Yu-Gi-Oh!%20Capsule%20Monster%20Coliseum%20(USA).pdf',
@@ -16734,17 +16734,17 @@ games_ntsc_u = {
     'SLUS20515': {
         'id': 'SLUS20515',
         'title': 'Yu-Gi-Oh! - The Duelists of the Roses',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/cedac086-642d-44b9-bc2a-8616d4343327.jpg',
+        'pic0': 'https://images.launchbox-app.com/533eee79-b152-4573-90bf-a20fa4897b2e.png',
+        'pic1': 'https://images.launchbox-app.com/3b02b62d-bd10-46b5-b3c7-6f0fa10a4f1b.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Yu-Gi-Oh!%20The%20Duelists%20of%20the%20Roses%20(USA).pdf',
     },
     'SLUS21683': {
         'id': 'SLUS21683',
         'title': 'Yu-Gi-Oh! GX - The Beginning of Destiny',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e07cbb6e-211e-48ce-a4be-453d7bd77845.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_ad35a116-f0e6-446c-a689-75ada2dbdc55.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Yu-Gi-Oh!%20GX-%20The%20Beginning%20of%20Destiny%20(USA).pdf',
@@ -16752,9 +16752,9 @@ games_ntsc_u = {
     'SLUS20528': {
         'id': 'SLUS20528',
         'title': 'Zapper - One Wicked Cricket',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/8c285722-4edc-44ff-a33e-ecd585593b10.jpg',
+        'pic0': 'https://images.launchbox-app.com/ef9e23cd-4b46-475a-9063-9183e419e292.png',
+        'pic1': 'https://images.launchbox-app.com/r2_81eeca78-4f2a-4ae8-8dbb-bdaf5b692054.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Zapper-%20One%20Wicked%20Cricket%20(USA).pdf',
     },
@@ -16770,8 +16770,8 @@ games_ntsc_u = {
     'SLUS21363': {
         'id': 'SLUS21363',
         'title': 'ZatchBell! - Mamodo Fury',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/991e8886-bfc0-4548-b836-5c2598fa4e2f.jpg',
+        'pic0': 'https://images.launchbox-app.com/34e926c4-c651-4901-a5a1-39bae447270b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Zatchbell!-%20Mamodo%20Fury%20(USA).pdf',
@@ -16779,8 +16779,8 @@ games_ntsc_u = {
     'SLUS21336': {
         'id': 'SLUS21336',
         'title': 'Zathura',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/0610fb60-731f-4185-abce-87c1b509d5b0.jpg',
+        'pic0': 'https://images.launchbox-app.com/23c634ce-84a4-4e39-b7a2-c2b3175945b2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Zathura-%20A%20Space%20Adventure%20(USA).pdf',
@@ -16811,7 +16811,7 @@ games_ntsc_u = {
     'SCUS97479': {
         'id': 'SCUS97479',
         'title': 'ATV Offroad Fury 4',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/b0f5136f-eb61-479f-bf63-aedb0db080ab.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -16819,72 +16819,72 @@ games_ntsc_u = {
     'SLUS20703': {
         'id': 'SLUS20703',
         'title': 'AirForce Delta Strike',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/33699683-eb00-4f52-a98c-600cf1cc114f.jpg',
+        'pic0': 'https://images.launchbox-app.com/03cfdefa-bb55-4fea-a57b-9913b9618e45.png',
         #'pic1':
         #'snd0':
     },
     'SLUS21761': {
         'id': 'SLUS21761',
         'title': 'B-Boy',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/d0443942-4f99-4b92-992f-b8bf5079efa3.jpg',
+        'pic0': 'https://images.launchbox-app.com/7d96ddde-a9b4-47f1-bf95-bf0bf46eacd2.png',
         #'pic1':
         #'snd0':
     },
     'SLUS21695': {
         'id': 'SLUS21695',
         'title': 'DreamWorks Bee Movie Game',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/5e653081-d36d-47f3-a666-0a98b9835adf.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_a6ae7290-bf1d-4872-9d1e-1f6dce9a3538.png',
         #'pic1':
         #'snd0':
     },
     'SLUS21792': {
         'id': 'SLUS21792',
         'title': "Mercenaries 2 - L'enfer des Favelas",
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/afdb54e6-ef5c-4656-b7eb-1e9f647c0d8b.jpg',
+        'pic0': 'https://images.launchbox-app.com/e0d757e6-273c-4d0f-b6ba-1390d01531b7.png',
         #'pic1':
         #'snd0':
     },
     'SLUS21617': {
         'id': 'SLUS21617',
         'title': 'Spider-Man 3',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/3db66c63-edcb-484e-a2fa-52559a9bc89a.jpg',
+        'pic0': 'https://images.launchbox-app.com/3c4db9f4-af11-419b-af21-291bcb2b2001.png',
         #'pic1':
         #'snd0':
     },
     'SLUS21245': {
         'id': 'SLUS21245',
         'title': 'Suikoden Tactics',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/f27d7f20-6fd1-4890-a43d-5e12c751e86f.jpg',
+        'pic0': 'https://images.launchbox-app.com/9639fb10-2e9c-450e-a216-b97b82d4e80c.png',
+        'pic1': 'https://images.launchbox-app.com/5f22e369-1908-48ac-92ee-1d89d5fa3341.jpg',
+    #    'snd0': 
     },
     'SLUS20039': {
         'id': 'SLUS20039',
         'title': 'Top Gear Dare Devil',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/6a77c8c0-c8fd-4a21-932b-7795e1ab721a.jpg',
+        'pic0': 'https://images.launchbox-app.com/9038e3aa-1b44-4901-8fdb-b20b0c00e6f8.png',
         #'pic1':
         #'snd0':
     },
     'SLUS21581': {
         'id': 'SLUS21581',
         'title': 'UEFA Champions League 2006-2007',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/29d2e47b-f409-485d-81ae-1a464f95476c.jpg',
+        'pic0': 'https://images.launchbox-app.com/f504ea3b-85d4-4820-8606-5ca3a13da010.png',
         #'pic1':
         #'snd0':
     },
     'SCUS97197': {
         'id': 'SCUS97197',
         'title': 'War of the Monsters',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/564820e0-622c-4061-82cd-8382937ecfd9.jpg',
+        'pic0': 'https://images.launchbox-app.com/96812896-f59e-405e-956b-6f36a36eaa01.png',
         #'pic1':
         #'snd0':
     },
