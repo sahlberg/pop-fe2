@@ -40,7 +40,8 @@ jobs:
       - name: Install ATRACDENC
         run:   |
           Invoke-WebRequest -OutFile atracdenc-x86_0.1.1.zip https://github.com/dcherednik/atracdenc/releases/download/0.1.1/atracdenc-win-x86_0.1.1.zip
-          unzip -j atracdenc-x86_0.1.1 -x README.TXT
+          # windows-2022 pwsh no longer has unzip. 7z is on the runner.
+          7z e atracdenc-x86_0.1.1.zip atracdenc.exe -y
       - name: Build PSL1GHT
         run:   |
           git clone http://github.com/sahlberg/PSL1GHT
@@ -60,7 +61,7 @@ jobs:
       - name: Install FFMPEG
         run:   |
           Invoke-WebRequest -OutFile ffmpeg-release-essentials.zip https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip
-          unzip -j ffmpeg-release-essentials.zip -x */doc/* -x */presets/* -x */README.txt -x */LICENSE -x */bin/ffplay.exe -x */bin/ffprobe.exe
+          7z e ffmpeg-release-essentials.zip ffmpeg.exe -r -y
       - name: Build pop-fe2
         run:   |
           pyinstaller --collect-all yt_dlp pop-fe2.py
