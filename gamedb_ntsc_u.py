@@ -3289,7 +3289,7 @@ games_ntsc_u = {
         'id': 'SLUS21909',
         'title': 'DJ Hero (Bundled with DJ Turntable Controller)',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_b5f319bc-b842-4bd2-b038-a8c91d15286e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/DJ%20Hero%20(USA).pdf',
@@ -4350,7 +4350,7 @@ games_ntsc_u = {
     'SCUS97400': {
         'id': 'SCUS97400',
         'title': 'EyeToy - Groove (With EyeToy)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/70180073-65a7-4e6a-b5d3-0f929c7f307c.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -4368,7 +4368,7 @@ games_ntsc_u = {
     'SCUS97497': {
         'id': 'SCUS97497',
         'title': 'EyeToy - Kinetic (With EyeToy)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0b9e6074-dc38-4006-a943-3065c4c5f690.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -4404,7 +4404,7 @@ games_ntsc_u = {
     'SCUS97495': {
         'id': 'SCUS97495',
         'title': 'EyeToy - Play 2 (With EyeToy)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/b2fe5f7a-d4bc-4862-a8bc-ce4800e7db31.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -4449,7 +4449,7 @@ games_ntsc_u = {
     'SLUS21734': {
         'id': 'SLUS21734',
         'title': 'Falling Stars 	 (E)(F)(G)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f8041d45-e4eb-49d2-8914-8cae407d31e9.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -4467,7 +4467,7 @@ games_ntsc_u = {
     'SLUS21446': {
         'id': 'SLUS21446',
         'title': 'Family Feud 	 (E)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/58c37f91-f2c1-479d-9bd9-26876989833b.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -4914,7 +4914,7 @@ games_ntsc_u = {
     'SLUS20724': {
         'id': 'SLUS20724',
         'title': 'FIREFIGHTER F.D. 18',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ac2411da-b4e2-4ed2-8ffe-46e1e9bf08d2.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -5411,8 +5411,8 @@ games_ntsc_u = {
         'title': 'GITAROO MAN',
         'icon0': 'https://images.launchbox-app.com/300d5f9e-95d8-406a-9ecb-b4ef188555eb.jpg',
         'pic0': 'https://images.launchbox-app.com/e7b8a719-3b87-4eea-a7ea-759014a4af80.png',
-    #    'pic1': 
-    #    'snd0': 
+        'pic1': 'https://images.launchbox-app.com/3b113179-049c-43fd-9543-ee646a744031.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y_QKGNE36tw', 
         'manual': 'https://www.videogamemanual.com/PS2/Gitaroo%20Man%20(USA).pdf',
     },
     'SLUS20793': {
@@ -7617,7 +7617,7 @@ games_ntsc_u = {
     'SLUS21034': {
         'id': 'SLUS21034',
         'title': 'Magix Music Maker (Deluxe Edition)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/731bcae8-cd61-4488-8541-086ede918b51.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -9732,9 +9732,9 @@ games_ntsc_u = {
     'SLUS21267': {
         'id': 'SLUS21267',
         'title': 'Need for Speed - Most Wanted (Greatest Hits)',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
+        'icon0': 'https://images.launchbox-app.com/1ca80c9b-5ade-4655-93c4-3dab49b0e0e7.jpg',
+        'pic0': 'https://images.launchbox-app.com/06e64532-a58c-4dc3-9b17-829248ed30ff.png',
+        'pic1': 'https://images.launchbox-app.com/68a49ded-c919-487d-ba1d-4cab37ffcb4c.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Need%20for%20Speed-%20Most%20Wanted%20(USA).pdf',
     },
@@ -9914,7 +9914,7 @@ games_ntsc_u = {
         'title': 'NFL Street 2',
         'icon0': 'https://images.launchbox-app.com/71b99384-5698-4c6f-b03c-64dcd45befd5.jpg',
         'pic0': 'https://images.launchbox-app.com/03fff22f-1e5c-4b34-89d1-c13e7aceb6b6.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/fbed5b9b-eef8-48dd-a11e-ca613d6f4093.png',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/NFL%20Street%202%20(USA).pdf',
     },
@@ -10146,7 +10146,7 @@ games_ntsc_u = {
     'SLUS21469': {
         'id': 'SLUS21469',
         'title': 'Nicktoons - Battle for Volcano Island',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/3f00fc8b-b7f5-4f45-b43e-ad3539715f6f.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10155,7 +10155,7 @@ games_ntsc_u = {
     'SLUS21073': {
         'id': 'SLUS21073',
         'title': 'Nicktoons Movin\'',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/4e163097-abb6-4413-bf57-c4d9459c4c15.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10200,8 +10200,8 @@ games_ntsc_u = {
     'SLUS21868': {
         'id': 'SLUS21868',
         'title': 'Nobunaga\'s Ambition - Iron Triangle',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/20c7d0d7-7a15-4cc3-88ce-a943425317f9.jpg',
+        'pic0': 'https://images.launchbox-app.com/3421a44f-758f-4c2a-99d4-da401c1930e0.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Nobunaga\'s%20Ambition-%20Iron%20Triangle%20(USA).pdf',
@@ -10209,7 +10209,7 @@ games_ntsc_u = {
     'SLUS21721': {
         'id': 'SLUS21721',
         'title': 'Nobunaga\'s Ambition - Rise to Power',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/84da3d5e-f67a-4b03-8d5d-5b83cd8a1058.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10434,7 +10434,7 @@ games_ntsc_u = {
     'SLUS20197': {
         'id': 'SLUS20197',
         'title': 'Pac-Man Fever',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0d9bacd8-8dd3-49a5-ad5c-07df69922ca6.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10497,7 +10497,7 @@ games_ntsc_u = {
     'SLUS21773': {
         'id': 'SLUS21773',
         'title': 'PDC World Championship Darts 2008',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/f85a09ad-4e00-48d2-9c5e-df769b869305.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10515,7 +10515,7 @@ games_ntsc_u = {
     'SLUS21675': {
         'id': 'SLUS21675',
         'title': 'PETZ - CATZ 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_c397dc99-7f16-40fb-a2f3-a3962e6c0a05.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10533,7 +10533,7 @@ games_ntsc_u = {
     'SLUS21689': {
         'id': 'SLUS21689',
         'title': 'Petz - Horsez 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1f078a8e-62f8-4fd3-bc02-4c365a96b27a.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10578,7 +10578,7 @@ games_ntsc_u = {
     'SLUS21589': {
         'id': 'SLUS21589',
         'title': 'Pinball Hall of Fame - The Williams Collection',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_92e41a8e-525e-492f-9184-b962f50283e2.png',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -10641,7 +10641,7 @@ games_ntsc_u = {
     'SLUS20988': {
         'id': 'SLUS20988',
         'title': 'PLAYBOY - THE MANSION',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/881d90c6-5e05-481d-b803-c3c0467b6f54.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11001,7 +11001,7 @@ games_ntsc_u = {
     'SLUS21934': {
         'id': 'SLUS21934',
         'title': 'Rapala Pro Bass Fishing',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/31dfc3a1-973f-46ca-8b17-852cd9eaa70e.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11070,7 +11070,7 @@ games_ntsc_u = {
     'SLUS21501': {
         'id': 'SLUS21501',
         'title': 'RAW DANGER!',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/71e9b149-987c-452d-af34-b2a7a51ea6fa.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11123,7 +11123,7 @@ games_ntsc_u = {
     'SLUS20054': {
         'id': 'SLUS20054',
         'title': 'Ready 2 Rumble Boxing - Round 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/44e6fc5f-deab-465a-9f24-47e9734de487.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11132,7 +11132,7 @@ games_ntsc_u = {
     'SLUS20032': {
         'id': 'SLUS20032',
         'title': 'Real Pool',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/cf16f97e-6448-48c6-90bd-1b13671136b9.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11482,7 +11482,7 @@ games_ntsc_u = {
     'SLUS21758': {
         'id': 'SLUS21758',
         'title': 'Rock Band - Track Pack Volume 1',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ffcf2e9d-bc99-4a42-9922-e8456bb0a897.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11545,7 +11545,7 @@ games_ntsc_u = {
     'SLUS20746': {
         'id': 'SLUS20746',
         'title': 'ROGUE OPS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_4aac1640-1dfc-4d9d-a8d3-faab73d0e46a.png',
         'pic0': 'https://images.launchbox-app.com/r2_f8f0c84f-00e9-40fc-b85f-75e1a0f01caa.png',
     #    'pic1': 
     #    'snd0': 
@@ -11653,7 +11653,7 @@ games_ntsc_u = {
     'SLUS20443': {
         'id': 'SLUS20443',
         'title': 'RUGRATS - ROYAL RANSOM',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/6de65390-8851-4446-9893-0435331c4fa6.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11806,7 +11806,7 @@ games_ntsc_u = {
     'SLUS21726': {
         'id': 'SLUS21726',
         'title': 'Samurai Warriors 2 - Xtreme Legends',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/40bc849c-2d2d-4052-8d57-86fd88ad93e1.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -11905,7 +11905,7 @@ games_ntsc_u = {
     'SLUS20349': {
         'id': 'SLUS20349',
         'title': 'SCOOBY-DOO! - NIGHT OF THE 100 FRIGHTS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/c1dacd16-3f24-4191-b1b4-45d5e5617ab0.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12021,8 +12021,8 @@ games_ntsc_u = {
     'SLUS21542': {
         'id': 'SLUS21542',
         'title': 'Sega Genesis Collection',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f0fb78a3-59b0-452a-be49-f90613abc95c.jpg',
+        'pic0': 'https://images.launchbox-app.com/47f0457b-20d2-4c91-b8a1-af849d9879e1.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sega%20Genesis%20Collection%20(USA).pdf',
@@ -12075,7 +12075,7 @@ games_ntsc_u = {
     'SLUS20621': {
         'id': 'SLUS20621',
         'title': 'SEVEN SAMURAI 20XX',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2fd9578c-42e8-48d3-95d0-5c6d0633d976.png',
         'pic0': 'https://images.launchbox-app.com/ecac5b9c-4175-4409-a63f-fe111f6d7248.png',
     #    'pic1': 
     #    'snd0': 
@@ -12093,8 +12093,8 @@ games_ntsc_u = {
     'SLUS21326': {
         'id': 'SLUS21326',
         'title': 'Shadow Hearts - From The New World',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ad58a6e5-56d9-47d5-a961-dffaaa7f53d5.jpg',
+        'pic0': 'https://images.launchbox-app.com/1c19a3eb-34cf-473e-85f5-ba4b3a253674.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shadow%20Hearts-%20From%20the%20New%20World%20(USA).pdf',
@@ -12120,8 +12120,8 @@ games_ntsc_u = {
     'SLUS20413': {
         'id': 'SLUS20413',
         'title': 'Shadow Man - 2econd Coming',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/77def22d-57b3-48b7-83fa-0efabf1d33bf.jpg',
+        'pic0': 'https://images.launchbox-app.com/9a39dcde-45f4-4b20-8393-09f4f5598fb2.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shadow%20Man-%202econd%20Coming%20(USA).pdf',
@@ -12138,8 +12138,8 @@ games_ntsc_u = {
     'SLUS20902': {
         'id': 'SLUS20902',
         'title': 'SHADOW OF ROME',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ce022020-050d-4665-b82b-35b384b15893.jpg',
+        'pic0': 'https://images.launchbox-app.com/5fcfe0c1-d08f-42ed-8c34-f993f67d9299.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shadow%20of%20Rome%20(USA).pdf',
@@ -12210,7 +12210,7 @@ games_ntsc_u = {
     'SLUS20271': {
         'id': 'SLUS20271',
         'title': 'Shifters',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1417a09d-a800-4941-a9df-90cc6cf0ee79.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12300,8 +12300,8 @@ games_ntsc_u = {
     'SLUS21206': {
         'id': 'SLUS21206',
         'title': 'SHINING FORCE NEO',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f33cd796-ff68-49af-ad2b-d1d5b8d23aa4.jpg',
+        'pic0': 'https://images.launchbox-app.com/c7f8f29c-c6b0-4e0c-b84d-b0802895735e.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Shining%20Force%20NEO%20(USA).pdf',
@@ -12426,7 +12426,7 @@ games_ntsc_u = {
     'SLUS20085': {
         'id': 'SLUS20085',
         'title': 'SILPHEED - THE LOST PLANET',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/e573ca07-031b-4b86-968c-730c42f45725.png',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12435,8 +12435,8 @@ games_ntsc_u = {
     'SCUS97622': {
         'id': 'SCUS97622',
         'title': 'SINGSTAR 80\'S',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/da1cbc83-bf1a-469d-ac1c-d00a58439d91.jpg',
+        'pic0': 'https://images.launchbox-app.com/de0a1619-bb98-47af-b0f7-e1637e9a3e87.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20\'80s%20(USA).pdf',
@@ -12444,8 +12444,8 @@ games_ntsc_u = {
     'SCUS97616': {
         'id': 'SCUS97616',
         'title': 'SINGSTAR 80\'S',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/da1cbc83-bf1a-469d-ac1c-d00a58439d91.jpg',
+        'pic0': 'https://images.launchbox-app.com/de0a1619-bb98-47af-b0f7-e1637e9a3e87.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/SingStar%20\'80s%20(USA).pdf',
@@ -12462,7 +12462,7 @@ games_ntsc_u = {
     'SCUS97626': {
         'id': 'SCUS97626',
         'title': 'SingStar 90\'s (With Microphone)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_385b583e-9ebc-4874-a1e7-9896b2624372.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12480,7 +12480,7 @@ games_ntsc_u = {
     'SCUS97612': {
         'id': 'SCUS97612',
         'title': 'SingStar Amped (Game Only)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1c398c7b-d418-4d2c-8aa5-b4e2758e3a5c.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12498,7 +12498,7 @@ games_ntsc_u = {
     'SCUS97651': {
         'id': 'SCUS97651',
         'title': 'SingStar Country(Game Only)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/592ba31a-1a17-4b20-b269-453c8484d136.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12516,7 +12516,7 @@ games_ntsc_u = {
     'SCUS94346': {
         'id': 'SCUS94346',
         'title': 'SingStar Latino',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/9b53786c-4fcb-4d60-9bb7-7a4c88a638bb.png',
         'pic0': 'https://images.launchbox-app.com/c7c3c503-f0a5-4c98-95a9-c5940aa6bc52.png',
     #    'pic1': 
     #    'snd0': 
@@ -12570,7 +12570,7 @@ games_ntsc_u = {
     'SCUS97590': {
         'id': 'SCUS97590',
         'title': 'SingStar Rocks!(Game Only)',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/edd5ffea-d3fb-4dcc-8ea6-4cf6ea9a25b3.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12615,7 +12615,7 @@ games_ntsc_u = {
     'SLUS21591': {
         'id': 'SLUS21591',
         'title': 'Ski-Doo Snow X Racing',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ad83f6e9-aea8-4885-9701-ee4e2cc4294c.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12651,8 +12651,8 @@ games_ntsc_u = {
     'SCUS97198': {
         'id': 'SCUS97198',
         'title': 'SLY COOPER AND THE THIEVIUS RACCOONUS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/57581aae-9f5a-42a2-8f7e-44cc9a90a969.jpg',
+        'pic0': 'https://images.launchbox-app.com/f7e3f987-6987-42cc-99dd-0f5d0b0c9486.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sly%20Cooper%20and%20the%20Thievius%20Raccoonus%20(USA).pdf',
@@ -12660,8 +12660,8 @@ games_ntsc_u = {
     'SCUS97316': {
         'id': 'SCUS97316',
         'title': 'SLY 2 - BAND OF THIEVES',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/08f70f05-c7a6-47d4-95f9-7509de9da429.jpg',
+        'pic0': 'https://images.launchbox-app.com/90e7d3f3-1bc0-4064-a675-06e0cedffb11.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sly%202-%20Band%20of%20Thieves%20(USA).pdf',
@@ -12696,7 +12696,7 @@ games_ntsc_u = {
     'SLUS20933': {
         'id': 'SLUS20933',
         'title': 'SMASH COURT TENNIS PRO TOURNAMENT 2',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/57a40f23-4b1d-47c1-8b31-f49458fa9a1b.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12813,7 +12813,7 @@ games_ntsc_u = {
     'SLUS20084': {
         'id': 'SLUS20084',
         'title': 'SOLDIER OF FORTUNE - GOLD EDITION',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_dc94b67d-6311-4978-a72e-6c5856186b00.png',
         'pic0': 'https://images.launchbox-app.com/r2_718798e5-2fee-45f3-8858-9cad811a9d43.png',
     #    'pic1': 
     #    'snd0': 
@@ -12885,8 +12885,8 @@ games_ntsc_u = {
     'SLUS21603': {
         'id': 'SLUS21603',
         'title': 'SOUL NOMAD & THE WORLD EATERS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/e4a9fd67-f4b6-430d-a1cd-3841343c7f66.jpg',
+        'pic0': 'https://images.launchbox-app.com/d8c5c240-d87d-4c9c-87cb-82f152477826.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Soul%20Nomad%20%26%20The%20World%20Eaters%20(USA).pdf',
@@ -12894,7 +12894,7 @@ games_ntsc_u = {
     'SLUS20806': {
         'id': 'SLUS20806',
         'title': 'SPACE CHANNEL 5 - SPECIAL EDITION',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/066e2937-d748-4b53-8696-c440a516e96e.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -12966,10 +12966,10 @@ games_ntsc_u = {
     'SLUS20336': {
         'id': 'SLUS20336',
         'title': 'SPIDER-MAN',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/r2_8596210f-a26e-4c93-a42b-a1c36f8cb071.jpg',
+        'pic0': 'https://images.launchbox-app.com/4978d81d-b879-466b-ad02-428763a0e7b7.png',
+        'pic1': 'https://images.launchbox-app.com/42832fd2-6252-4627-b385-49eff011c1ed.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sC6-sCoS51w', 
         'manual': 'https://www.videogamemanual.com/PS2/Spider-Man-%20The%20Movie%20(USA).pdf',
     },
     'SLUS20776': {
@@ -12984,10 +12984,10 @@ games_ntsc_u = {
     'SLUS21552': {
         'id': 'SLUS21552',
         'title': 'Spider-Man 3',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3db66c63-edcb-484e-a2fa-52559a9bc89a.jpg',
+        'pic0': 'https://images.launchbox-app.com/3c4db9f4-af11-419b-af21-291bcb2b2001.png',
     #    'pic1': 
-    #    'snd0': 
+        'snd0': 'https://www.youtube.com/watch?v=nETDw_h_xQk',
         'manual': 'https://www.videogamemanual.com/PS2/Spider-Man%203%20(USA).pdf',
     },
     'SLUS21600': {
@@ -13209,7 +13209,7 @@ games_ntsc_u = {
     'SLUS20326': {
         'id': 'SLUS20326',
         'title': 'SSX Tricky',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ec2e6c91-9113-49f0-925c-1be4e1f54d8b.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -13380,8 +13380,8 @@ games_ntsc_u = {
     'SLUS20619': {
         'id': 'SLUS20619',
         'title': 'STARSKY & HUTCH',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a4fcb6e1-2748-491c-a2f8-45d97d3fdd91.jpg',
+        'pic0': 'https://images.launchbox-app.com/34aa11ad-98f0-45d9-9748-295d9f2136b3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Starsky%20%26%20Hutch%20(Gotham%20Games)%20(USA).pdf',
@@ -13389,8 +13389,8 @@ games_ntsc_u = {
     'SLUS20214': {
         'id': 'SLUS20214',
         'title': 'STATE OF EMERGENCY',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6b6af328-06e0-449c-b6da-2fe42723b4c3.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_7173cad4-1f89-460c-b79d-463867c39830.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/State%20of%20Emergency%20(USA).pdf',
@@ -13416,7 +13416,7 @@ games_ntsc_u = {
     'SLUS21132': {
         'id': 'SLUS21132',
         'title': 'Stella Deus - The Gate of Eternity',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/522b7c0b-f7a5-472e-8663-8016bab6cbd2.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -13488,7 +13488,7 @@ games_ntsc_u = {
     'SLUS20846': {
         'id': 'SLUS20846',
         'title': 'STRIKE FORCE BOWLING',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0f2e2e8e-3668-4c6d-bcb5-1301d0399059.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -13623,7 +13623,7 @@ games_ntsc_u = {
     'SLUS20115': {
         'id': 'SLUS20115',
         'title': 'Super Bust-A-Move',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/c69ef976-80c1-4335-b2df-d6ce683a4af6.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -13794,8 +13794,8 @@ games_ntsc_u = {
     'SCUS97362': {
         'id': 'SCUS97362',
         'title': 'Syphon Filter - Dark Mirror',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/f7b99e50-1af6-4beb-9ac3-8d991654034e.jpg',
+        'pic0': 'https://images.launchbox-app.com/45559dc4-e354-41c6-b6fb-ec5e33955e34.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Syphon%20Filter-%20Dark%20Mirror%20(USA).pdf',
@@ -13803,8 +13803,8 @@ games_ntsc_u = {
     'SCUS97584': {
         'id': 'SCUS97584',
         'title': 'Syphon Filter - Logan\'s Shadow',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/0332a335-14d2-42ce-a12b-7d40bbb48851.jpg',
+        'pic0': 'https://images.launchbox-app.com/e40ee5e1-d32c-487f-af6f-6af0269d5cc3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Syphon%20Filter-%20Logan\'s%20Shadow%20(USA).pdf',
@@ -13839,8 +13839,8 @@ games_ntsc_u = {
     'SLUS21122': {
         'id': 'SLUS21122',
         'title': 'TAITO LEGENDS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/d930a372-8bfe-47cb-b22f-6602d3bb2d5f.jpg',
+        'pic0': 'https://images.launchbox-app.com/5379117f-3ad9-437d-94cd-c4047f4710ce.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Taito%20Legends%20(USA).pdf',
@@ -13848,8 +13848,8 @@ games_ntsc_u = {
     'SLUS21349': {
         'id': 'SLUS21349',
         'title': 'Taito Legends 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/c31a859a-99fc-4812-884d-8da46dfc5f86.jpg',
+        'pic0': 'https://images.launchbox-app.com/ca73fb7e-68f2-4a70-b799-c6bf0bece679.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Taito%20Legends%202%20(USA).pdf',
@@ -13893,8 +13893,8 @@ games_ntsc_u = {
     'SLUS21201': {
         'id': 'SLUS21201',
         'title': 'TALES OF LEGENDIA',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/edd90377-417a-420f-9170-0e500421bd00.jpg',
+        'pic0': 'https://images.launchbox-app.com/94225120-c778-4c77-93f9-c5b23bb680e8.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tales%20of%20Legendia%20(USA).pdf',
@@ -13902,7 +13902,7 @@ games_ntsc_u = {
     'SLUS21386': {
         'id': 'SLUS21386',
         'title': 'TALES OF THE ABYSS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1e4e73f6-11bd-494c-93e2-714cea0566a2.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -13929,7 +13929,7 @@ games_ntsc_u = {
     'SLUS21183': {
         'id': 'SLUS21183',
         'title': 'TEEN TITANS',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/c289e8ca-4fcb-436c-8f52-26b60ed5a5ac.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -13974,10 +13974,10 @@ games_ntsc_u = {
     'SLUS20328': {
         'id': 'SLUS20328',
         'title': 'Tekken 4',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/41ee11a4-0e82-4d37-b0da-06e8fea1c96d.jpg',
+        'pic0': 'https://images.launchbox-app.com/90e43599-3508-48a0-bc54-3a09404b08dc.png',
+        'pic1': 'https://images.launchbox-app.com/f5677c69-9b3a-451a-add5-2d91b51d72e4.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Lf7DKbfy06o', 
         'manual': 'https://www.videogamemanual.com/PS2/Tekken%204%20(USA).pdf',
     },
     'SLUS21059': {
@@ -14028,7 +14028,7 @@ games_ntsc_u = {
     'SLUS20397': {
         'id': 'SLUS20397',
         'title': 'TENCHU - WRATH OF HEAVEN',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/df97df65-1cae-45cf-9cf3-7c8848af5100.png',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14055,8 +14055,8 @@ games_ntsc_u = {
     'SLUS20213': {
         'id': 'SLUS20213',
         'title': 'Test Drive',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b1e56c5f-c0f3-4a52-be71-4148923afe09.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7d947ce-ce1b-409c-b32a-819d276e181b.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Test%20Drive%20(USA).pdf',
@@ -14073,7 +14073,7 @@ games_ntsc_u = {
     'SLUS20177': {
         'id': 'SLUS20177',
         'title': 'Test Drive - Off-Road - Wide Open',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ba037b2d-8e34-43ce-b6fa-5e760b93a0bf.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14082,7 +14082,7 @@ games_ntsc_u = {
     'SLUS21490': {
         'id': 'SLUS21490',
         'title': 'Test Drive - Unlimited',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/48fb7eee-d6cf-410d-b57f-81f27d08b479.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14109,8 +14109,8 @@ games_ntsc_u = {
     'SLUS20170': {
         'id': 'SLUS20170',
         'title': 'THE ADVENTURES OF COOKIE & CREAM',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/67984b15-fa01-4687-8bf7-8d0d830c704a.jpg',
+        'pic0': 'https://images.launchbox-app.com/6b04cdce-e0ad-4b2e-9e6b-7a7774988a4d.png',
     #    'pic1': 
     #    'snd0': 
          'manual': 'https://www.videogamemanual.com/PS2/Adventures%20of%20Cookie%20&%20Cream,%20The%20(USA).pdf',
@@ -14218,7 +14218,7 @@ games_ntsc_u = {
         'id': 'SLUS20543',
         'title': 'The Document of Metal Gear Solid 2',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_1cfabfa5-73df-4f47-a9de-38c37d1e42a3.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Metal%20Gear%20Solid%202,%20The%20Document%20of%20(USA).pdf',
@@ -14325,7 +14325,7 @@ games_ntsc_u = {
     'SLUS21451': {
         'id': 'SLUS21451',
         'title': 'The Grim Adventures of Billy & Mandy',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7e9c662c-a476-4db2-9110-fc97804a50eb.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14334,7 +14334,7 @@ games_ntsc_u = {
     'SLUS21074': {
         'id': 'SLUS21074',
         'title': 'The Guy Game',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/bee96ecf-3666-40c6-b2cd-6b3f569c7617.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14387,7 +14387,7 @@ games_ntsc_u = {
     'SLUS21765': {
         'id': 'SLUS21765',
         'title': 'The Incredible Hulk',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1570243e-37da-4dd2-a5bf-867c387e6ba7.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14405,7 +14405,7 @@ games_ntsc_u = {
     'SLUS20784': {
         'id': 'SLUS20784',
         'title': 'THE ITALIAN JOB',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/573533be-cac6-4550-b35a-e099831ec322.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14441,7 +14441,7 @@ games_ntsc_u = {
     'SLUS20995': {
         'id': 'SLUS20995',
         'title': 'The King of Fighters 2002 & 2003',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2185886e-bf6f-43e0-9f45-d687975988cb.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14450,7 +14450,7 @@ games_ntsc_u = {
     'SLUS20996': {
         'id': 'SLUS20996',
         'title': 'The King of Fighters 2002 & 2003',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/2185886e-bf6f-43e0-9f45-d687975988cb.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14459,8 +14459,8 @@ games_ntsc_u = {
     'SLUS21365': {
         'id': 'SLUS21365',
         'title': 'The King of Fighters 2006',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a1d362fc-f5a6-4ce0-86a4-ae2bcdce069a.jpg',
+        'pic0': 'https://images.launchbox-app.com/8e5eb6e7-444d-40fb-a05a-0d36b8f94753.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/King%20of%20Fighters%202006,%20The%20(USA).pdf',
@@ -14468,7 +14468,7 @@ games_ntsc_u = {
     'SLUS20923': {
         'id': 'SLUS20923',
         'title': 'The King of Fighters - Maximum Impact',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/88acc282-94d5-468a-8899-e9698c7fb220.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14477,7 +14477,7 @@ games_ntsc_u = {
     'SLUS21554': {
         'id': 'SLUS21554',
         'title': 'The King of Fighters Collection - The Orochi Saga',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d7ea5bba-c7bc-431f-8922-3b53368b2f1a.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14486,7 +14486,7 @@ games_ntsc_u = {
     'SLUS21687': {
         'id': 'SLUS21687',
         'title': 'The King of Fighters XI',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/a73090bc-809c-459f-9166-3cba855e3af7.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14594,8 +14594,8 @@ games_ntsc_u = {
     'SLUS21273': {
         'id': 'SLUS21273',
         'title': 'The Matrix - Path of Neo',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/fe567622-36f0-4852-a127-b057512f5108.png',
+        'pic0': 'https://images.launchbox-app.com/f0430d86-7013-4d98-b67a-b24f76826190.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Matrix,%20The-%20Path%20of%20Neo%20(USA).pdf',
@@ -14603,8 +14603,8 @@ games_ntsc_u = {
     'SLUS20253': {
         'id': 'SLUS20253',
         'title': 'THE MUMMY RETURNS',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/15a88055-1b40-486e-8bd2-93ed0a62f429.jpg',
+        'pic0': 'https://images.launchbox-app.com/442f61cd-3ab9-4597-b501-01bae013991c.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Mummy%20Returns,%20The%20(USA).pdf',
@@ -14612,7 +14612,7 @@ games_ntsc_u = {
     'SLUS21775': {
         'id': 'SLUS21775',
         'title': 'The Mummy - Tomb of the Dragon Emperor',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/88534363-6ae2-44cf-89e6-a16561f96aff.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14675,8 +14675,8 @@ games_ntsc_u = {
     'SLUS20885': {
         'id': 'SLUS20885',
         'title': 'The Red Star',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/6ecebbd1-fae5-4a91-95d2-4199b51247bd.jpg',
+        'pic0': 'https://images.launchbox-app.com/8523e281-dfd7-4544-98ec-3fcde18dee9d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Red%20Star,%20The%20(USA).pdf',
@@ -14693,7 +14693,7 @@ games_ntsc_u = {
     'SLUS21896': {
         'id': 'SLUS21896',
         'title': 'The Secret Saturdays - Beasts of the 5th Sun',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7078b19a-87db-46f1-bb97-25e494aac372.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14747,8 +14747,8 @@ games_ntsc_u = {
     'SLUS20573': {
         'id': 'SLUS20573',
         'title': 'The Sims',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/92ca135c-1a68-4414-ba87-5e4ff0daabd5.jpg',
+        'pic0': 'https://images.launchbox-app.com/a043735b-fdda-4713-a81d-236306037912.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Sims,%20The%20(USA).pdf',
@@ -14783,7 +14783,7 @@ games_ntsc_u = {
     'SLUS20842': {
         'id': 'SLUS20842',
         'title': 'The Sims - Bustin\' Out',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/6b817652-47f6-401f-b69c-82b2656fd139.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14864,7 +14864,7 @@ games_ntsc_u = {
     'SLUS21066': {
         'id': 'SLUS21066',
         'title': 'The Urbz - Sims in the City',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/64b4098c-f7b3-4bfd-ad27-755addbd914a.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14900,7 +14900,7 @@ games_ntsc_u = {
     'SLUS21413': {
         'id': 'SLUS21413',
         'title': 'Thrillville',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7a217a5e-215e-45f8-bfc4-e9b9cfa6dd45.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14909,7 +14909,7 @@ games_ntsc_u = {
     'SLUS21611': {
         'id': 'SLUS21611',
         'title': 'Thrillville - Off the Rails',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/59faf334-a727-48ec-9e76-9e4273d5a49c.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14918,7 +14918,7 @@ games_ntsc_u = {
     'SLUS20232': {
         'id': 'SLUS20232',
         'title': 'Thunderstrike - Operation Phoenix',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/e9acbeb9-f582-4ca6-9dbf-cbddb8248e2c.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14972,7 +14972,7 @@ games_ntsc_u = {
     'SLUS20104': {
         'id': 'SLUS20104',
         'title': 'Tiger Woods PGA Tour 2001',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/33d03b84-675e-4073-9bb7-05ba957f3550.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14981,7 +14981,7 @@ games_ntsc_u = {
     'SLUS20364': {
         'id': 'SLUS20364',
         'title': 'Tiger Woods PGA Tour 2002',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d199fbd9-7e76-41ad-880e-1a76413c3912.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14990,7 +14990,7 @@ games_ntsc_u = {
     'SLUS20572': {
         'id': 'SLUS20572',
         'title': 'Tiger Woods PGA Tour 2003',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/b7f966ae-8596-4e9e-87d2-e1b6b154483f.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -14999,8 +14999,8 @@ games_ntsc_u = {
     'SLUS20757': {
         'id': 'SLUS20757',
         'title': 'Tiger Woods PGA Tour 2004',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/ceb8d208-236b-49b9-9574-272fba6ec0c8.jpg',
+        'pic0': 'https://images.launchbox-app.com/f2b6109d-a262-4251-966d-cf3c9495b230.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tiger%20Woods%20PGA%20Tour%202004%20(USA).pdf',
@@ -15062,10 +15062,10 @@ games_ntsc_u = {
     'SLUS20314': {
         'id': 'SLUS20314',
         'title': 'TIMESPLITTERS 2',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/b89800ad-a1d7-4563-8cc7-7077456377a6.jpg',
+        'pic0': 'https://images.launchbox-app.com/79a6bc77-a904-4e81-b5a9-d49dc350fd1e.png',
+        'pic1': 'https://images.launchbox-app.com/a1246ec5-c3de-41bd-9bc4-ca443ee1e663.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=s69ghGl9z2w', 
         'manual': 'https://www.videogamemanual.com/PS2/TimeSplitters%202%20(USA).pdf',
     },
     'SLUS21148': {
@@ -15089,7 +15089,7 @@ games_ntsc_u = {
     'SLUS21039': {
         'id': 'SLUS21039',
         'title': 'TOCA RACE DRIVER 2 - THE ULTIMATE RACING SIMULATOR',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/b1be08c4-1391-4acb-918b-17f294237e0a.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15107,7 +15107,7 @@ games_ntsc_u = {
     'SLUS21471': {
         'id': 'SLUS21471',
         'title': 'Tokobot Plus - Mysteries of the Karakuri',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/bd788894-a53d-43c9-8801-c4e9b955077b.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15125,7 +15125,7 @@ games_ntsc_u = {
     'SLUS21236': {
         'id': 'SLUS21236',
         'title': 'Tokyo Xtreme Racer - Drift',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/48a6e93c-a322-4f97-8844-437fb19d87c6.png',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15161,8 +15161,8 @@ games_ntsc_u = {
     'SLUS20613': {
         'id': 'SLUS20613',
         'title': 'TOM CLANCY\'S GHOST RECON',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/2ac74a0a-eff6-4b70-ad39-28e16bba6ba1.jpg',
+        'pic0': 'https://images.launchbox-app.com/d378afd2-4711-4561-b6ef-f7653faf4003.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Ghost%20Recon%20(USA).pdf',
@@ -15180,7 +15180,7 @@ games_ntsc_u = {
         'id': 'SLUS20820',
         'title': 'Tom Clancy\'s Ghost Recon - Jungle Storm',
     #    'icon0': 
-    #    'pic0': 
+        'pic0': 'https://images.launchbox-app.com/r2_1267ba57-9ef5-4254-b20a-0be4896a3b66.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Ghost%20Recon-%20Jungle%20Storm%20(USA).pdf',
@@ -15188,8 +15188,8 @@ games_ntsc_u = {
     'SLUS21105': {
         'id': 'SLUS21105',
         'title': 'Tom Clancy\'s Ghost Recon 2',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/4708e647-1d06-46df-b94d-50f42b80e005.jpg',
+        'pic0': 'https://images.launchbox-app.com/e613c05b-1480-441d-b8ce-ad73a6b74b5f.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Ghost%20Recon%202%20(USA).pdf',
@@ -15206,17 +15206,17 @@ games_ntsc_u = {
     'SLUS20883': {
         'id': 'SLUS20883',
         'title': 'TOM CLANCY\'S RAINBOW SIX 3',
-    #    'icon0': 
-    #    'pic0': 
-    #    'pic1': 
-    #    'snd0': 
+        'icon0': 'https://images.launchbox-app.com/53ec7dc2-d40a-4867-88e0-89fe87a585b4.jpg',
+        'pic0': 'https://images.launchbox-app.com/8c09d32b-1c2b-4930-bfac-efdd71468377.png',
+        'pic1': 'https://images.launchbox-app.com/f3c8b4e0-50bb-4ae4-8d74-77ae2ba41b2e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=FlLdT_WGKKA', 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Rainbow%20Six%203%20(USA).pdf',
     },
     'SLUS20652': {
         'id': 'SLUS20652',
         'title': 'TOM CLANCY\'S SPLINTER CELL',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/b8bb3e66-b3b8-452f-b2bf-d1d8e9f7c212.jpg',
+        'pic0': 'https://images.launchbox-app.com/6e8b6eff-911d-4dd9-b708-e6492950b153.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Splinter%20Cell%20(USA).pdf',
@@ -15233,8 +15233,8 @@ games_ntsc_u = {
     'SLUS21356': {
         'id': 'SLUS21356',
         'title': 'Tom Clancy\'s Splinter Cell - Double Agent',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/eed6d2e1-a120-4ca1-ba7c-29e3c7a12d8f.jpg',
+        'pic0': 'https://images.launchbox-app.com/a83676ed-612c-40eb-bc4a-fd6e7b122a19.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tom%20Clancy\'s%20Splinter%20Cell-%20Double%20Agent%20(USA).pdf',
@@ -15269,7 +15269,7 @@ games_ntsc_u = {
     'SLUS21456': {
         'id': 'SLUS21456',
         'title': 'Tony Hawk\'s Downhill Jam',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/9089c206-28ac-4c54-90dc-ddd9f7939b4b.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15287,8 +15287,8 @@ games_ntsc_u = {
     'SLUS20504': {
         'id': 'SLUS20504',
         'title': 'Tony Hawk\'s Pro Skater 4',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/a280ff8b-a53f-436f-acb1-70d94d0116fb.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b0c7063-8fba-45a3-b8b3-9b58dd51728d.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tony%20Hawk\'s%20Pro%20Skater%204%20(USA).pdf',
@@ -15314,7 +15314,7 @@ games_ntsc_u = {
     'SLUS20731': {
         'id': 'SLUS20731',
         'title': 'TONY HAWK\'S UNDERGROUND',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/bd45fa95-a784-44b8-abfa-63d6119c31a8.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15332,7 +15332,7 @@ games_ntsc_u = {
     'SLUS20342': {
         'id': 'SLUS20342',
         'title': 'Top Angler - Real Bass Fishing',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/764d909f-c913-462a-8e2b-b1291c6380c2.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15359,7 +15359,7 @@ games_ntsc_u = {
     'SLUS21222': {
         'id': 'SLUS21222',
         'title': 'Top Spin',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/a827a6e3-9e3e-42cc-938b-211aa97ee0ff.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15377,7 +15377,7 @@ games_ntsc_u = {
     'SLUS20409': {
         'id': 'SLUS20409',
         'title': 'Total Immersion Racing',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7da70361-bf49-419a-96a7-f4b055aa0ee7.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15395,7 +15395,7 @@ games_ntsc_u = {
     'SLUS21795': {
         'id': 'SLUS21795',
         'title': 'Totally Spies! - Totally Party',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/b895794b-0737-4841-aa27-88c2d62ad7a8.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15413,7 +15413,7 @@ games_ntsc_u = {
     'SLUS20668': {
         'id': 'SLUS20668',
         'title': 'Transformers',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/d0b1aac9-0d69-43db-aca9-5f3ef64c7c6e.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15431,7 +15431,7 @@ games_ntsc_u = {
     'SLUS21602': {
         'id': 'SLUS21602',
         'title': 'Transformers - The Game',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/167fdfda-3e41-4421-930b-b80254d232ff.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15440,7 +15440,7 @@ games_ntsc_u = {
     'SLUS20356': {
         'id': 'SLUS20356',
         'title': 'Transworld Surf',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0a3c8973-77e4-473b-8a1c-19c4f131fdc1.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15467,7 +15467,7 @@ games_ntsc_u = {
     'SLUS20931': {
         'id': 'SLUS20931',
         'title': 'Trigger Man',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0f41077d-9c6b-4eda-98c7-7382525bcce5.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15476,7 +15476,7 @@ games_ntsc_u = {
     'SLUS20366': {
         'id': 'SLUS20366',
         'title': 'Triple Play 2002',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/1e61274c-abbb-4132-b775-f095fca2cfd2.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15485,7 +15485,7 @@ games_ntsc_u = {
     'SLUS20168': {
         'id': 'SLUS20168',
         'title': 'Triple Play Baseball',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/e6f67ec1-4145-4554-8889-956dc6f99848.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15494,7 +15494,7 @@ games_ntsc_u = {
     'SLUS21869': {
         'id': 'SLUS21869',
         'title': 'Trivial Pursuit',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/71f2ccd4-2457-4ed3-a6d6-b24b512c4d13.png',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15503,7 +15503,7 @@ games_ntsc_u = {
     'SLUS20791': {
         'id': 'SLUS20791',
         'title': 'Trivial Pursuit - Unhinged',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/a97359c9-6c04-4268-ac44-e80c6c74c1e8.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15530,8 +15530,8 @@ games_ntsc_u = {
     'SLUS20292': {
         'id': 'SLUS20292',
         'title': 'Tsugunai - Atonement',
-    #    'icon0': 
-    #    'pic0': 
+        'icon0': 'https://images.launchbox-app.com/3b47547b-3531-4144-833e-7b006d76dd51.jpg',
+        'pic0': 'https://images.launchbox-app.com/d3b7ec32-5acd-42e4-b297-ae268fea4f05.png',
     #    'pic1': 
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/Tsugunai-%20Atonement%20(USA).pdf',
@@ -15566,7 +15566,7 @@ games_ntsc_u = {
     'SCUS97196': {
         'id': 'SCUS97196',
         'title': 'TWISTED METAL - BLACK ONLINE',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/7e24874b-c255-44cf-a5cd-700912a1d23a.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15593,7 +15593,7 @@ games_ntsc_u = {
     'SLUS21057': {
         'id': 'SLUS21057',
         'title': 'Ty - The Tasmanian Tiger 2 - Bush Rescue',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/a9cf91a9-1a6b-411f-9b77-eed167884ddb.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15611,7 +15611,7 @@ games_ntsc_u = {
     'SLUS20936': {
         'id': 'SLUS20936',
         'title': 'UEFA Euro 2004 Portugal',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/r2_2704cacd-92c1-4f6f-9e00-c20391dfba07.jpeg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15620,7 +15620,7 @@ games_ntsc_u = {
     'SLUS21699': {
         'id': 'SLUS21699',
         'title': 'UEFA Euro 2008 Austria-Switzerland',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/20b99bc1-7a4c-46c5-abdb-a9d24d3141ab.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15629,7 +15629,7 @@ games_ntsc_u = {
     'SLUS20596': {
         'id': 'SLUS20596',
         'title': 'UFC - Ultimate Fighting Championship - Sudden Impact',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/0a8a0b80-7257-4004-bfdc-7887df7c3c3c.jpg',
     #    'pic0': 
     #    'pic1': 
     #    'snd0': 
@@ -15829,8 +15829,8 @@ games_ntsc_u = {
         'title': 'Virtua Fighter 4 - Evolution',
     #    'icon0': 
         'pic0': 'https://images.launchbox-app.com/932a7dd2-fa3f-41b5-8499-b3cb3c9ec093.png',
-    #    'pic1': 
-    #    'snd0': 
+        'pic1': 'https://images.launchbox-app.com/5d616463-7991-47e8-83e3-57a98f51ff72.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_uZZfwBElUg', 
         'manual': 'https://www.videogamemanual.com/PS2/Virtua%20Fighter%204-%20Evolution%20(GH)%20(USA).pdf',
     },
     'SLUS20977': {
@@ -16465,7 +16465,7 @@ games_ntsc_u = {
     'SLUS21427': {
         'id': 'SLUS21427',
         'title': 'WWE Smackdown! vs. RAW 2007',
-    #    'icon0': 
+        'icon0': 'https://images.launchbox-app.com/ae76750c-034f-4581-ae24-1b7c111b27b8.jpg',
         'pic0': 'https://images.launchbox-app.com/ff54797b-cc13-4509-a3a8-d7f4b2ca93e3.png',
     #    'pic1': 
     #    'snd0': 
@@ -16493,7 +16493,7 @@ games_ntsc_u = {
         'title': 'WWE Smackdown! vs. RAW 2010',
         'icon0': 'https://images.launchbox-app.com/52caa539-4ad0-4b23-a360-08fbcbb4048c.jpg',
         'pic0': 'https://images.launchbox-app.com/e278576e-049f-4f2e-9f7e-c1d48356076a.png',
-    #    'pic1': 
+        'pic1': 'https://images.launchbox-app.com/9ec37ca8-6ece-4f1e-9d4d-ab7cbcc7e099.jpg',
     #    'snd0': 
         'manual': 'https://www.videogamemanual.com/PS2/WWE%20SmackDown!%20vs.%20Raw%202010%20(USA).pdf',
     },
@@ -16821,8 +16821,8 @@ games_ntsc_u = {
         'title': 'AirForce Delta Strike',
         'icon0': 'https://images.launchbox-app.com/33699683-eb00-4f52-a98c-600cf1cc114f.jpg',
         'pic0': 'https://images.launchbox-app.com/03cfdefa-bb55-4fea-a57b-9913b9618e45.png',
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/c3f0b5e5-a58c-4bcc-8e84-968337ae257f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=qMiSm-5eGnU',
     },
     'SLUS21761': {
         'id': 'SLUS21761',
@@ -16854,7 +16854,7 @@ games_ntsc_u = {
         'icon0': 'https://images.launchbox-app.com/3db66c63-edcb-484e-a2fa-52559a9bc89a.jpg',
         'pic0': 'https://images.launchbox-app.com/3c4db9f4-af11-419b-af21-291bcb2b2001.png',
         #'pic1':
-        #'snd0':
+        'snd0': 'https://www.youtube.com/watch?v=nETDw_h_xQk',
     },
     'SLUS21245': {
         'id': 'SLUS21245',

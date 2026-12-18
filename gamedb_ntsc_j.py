@@ -14,169 +14,169 @@ games_ntsc_j = {
         'id': 'SLPS25651',
         'title': '.Hack G.U. Vol.1 - Saitan',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/8a10d243-0d60-41c1-be01-bc44f1c95358.png',
+        'pic1': 'https://images.launchbox-app.com/f964a38f-7e8e-4ae1-8302-c5a74dfa6ff6.png',
+        'snd0': 'https://www.youtube.com/watch?v=2mdMu9_8i38&list=PLh9hcS0tfUw2LHokf4Dt-pBJ-kfPbfbTj&index=1',
     },
     'SLPS73259': {
         'id': 'SLPS73259',
         'title': '.Hack G.U. Vol.1 - Saitan (Playstatiion 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/8a10d243-0d60-41c1-be01-bc44f1c95358.png',
+        'pic1': 'https://images.launchbox-app.com/f964a38f-7e8e-4ae1-8302-c5a74dfa6ff6.png',
+        'snd0': 'https://www.youtube.com/watch?v=2mdMu9_8i38&list=PLh9hcS0tfUw2LHokf4Dt-pBJ-kfPbfbTj&index=1',
     },
     'SLPS25755': {
         'id': 'SLPS25755',
         'title': '.Hack G.U. Vol.1 - Saitan (Welcome Prize) + Terminal Disc - The End of THE WORLD',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/8a10d243-0d60-41c1-be01-bc44f1c95358.png',
+        'pic1': 'https://images.launchbox-app.com/f964a38f-7e8e-4ae1-8302-c5a74dfa6ff6.png',
+        'snd0': 'https://www.youtube.com/watch?v=2mdMu9_8i38&list=PLh9hcS0tfUw2LHokf4Dt-pBJ-kfPbfbTj&index=1',
     },
     'SLPSSLPS-25652': {
         'id': 'SLPSSLPS-25652',
         'title': '.Hack G.U. Vol.1 - Saitan (Welcome Prize) + Terminal Disc - The End of THE WORLD',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/8a10d243-0d60-41c1-be01-bc44f1c95358.png',
+        'pic1': 'https://images.launchbox-app.com/f964a38f-7e8e-4ae1-8302-c5a74dfa6ff6.png',
+        'snd0': 'https://www.youtube.com/watch?v=2mdMu9_8i38&list=PLh9hcS0tfUw2LHokf4Dt-pBJ-kfPbfbTj&index=1',
     },
     'SLPS25655': {
         'id': 'SLPS25655',
         'title': '.Hack G.U. Vol.2 - Kimi Omou Koe',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/8144b9a1-9ee3-413a-825e-48add3c8b42e.png',
+        'pic1': 'https://images.launchbox-app.com/96162ae9-8be9-476b-8353-a101dd4507db.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nELXuADD9rI',
     },
     'SLPS73266': {
         'id': 'SLPS73266',
         'title': '.Hack G.U. Vol.2 - Kimi Omou Koe (Playstatiion 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/8144b9a1-9ee3-413a-825e-48add3c8b42e.png',
+        'pic1': 'https://images.launchbox-app.com/96162ae9-8be9-476b-8353-a101dd4507db.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nELXuADD9rI',
     },
     'SLPS25656': {
         'id': 'SLPS25656',
         'title': '.Hack G.U. Vol.3 - Haruku Youna Harasa de',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a6c809f6-a51c-431c-86c9-ada72c85f346.png',
+        'pic1': 'https://images.launchbox-app.com/68540c9d-057e-4848-b9e5-2dfedb786018.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2mdMu9_8i38&list=PLhPt7n-ALrSABB_Eckm-jAfZx-RP_TLKE&index=1',
     },
     'SLPS73267': {
         'id': 'SLPS73267',
         'title': '.Hack G.U. Vol.3 - Haruku Youna Harasa de (Playstatiion 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a6c809f6-a51c-431c-86c9-ada72c85f346.png',
+        'pic1': 'https://images.launchbox-app.com/68540c9d-057e-4848-b9e5-2dfedb786018.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2mdMu9_8i38&list=PLhPt7n-ALrSABB_Eckm-jAfZx-RP_TLKE&index=1',
     },
     'SLPS25143': {
         'id': 'SLPS25143',
         'title': '.Hack Akunshou Heni Vol.2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f28a1fe7-b6b4-4b10-9174-585480bc47fb.png',
+        'pic1': 'https://images.launchbox-app.com/f0413b84-8b48-42a3-8835-72067d8aba6d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GIWrr3TuPXI&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=43',
     },
     'SLPS72231': {
         'id': 'SLPS72231',
         'title': '.Hack Akunshou Heni Vol.2 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f28a1fe7-b6b4-4b10-9174-585480bc47fb.png',
+        'pic1': 'https://images.launchbox-app.com/f0413b84-8b48-42a3-8835-72067d8aba6d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GIWrr3TuPXI&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=43',
     },
     'SLPS25158': {
         'id': 'SLPS25158',
         'title': '.Hack Shinsoku Osen Vol.3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7a692928-39f4-465a-af0b-45ae71daef0a.png',
+        'pic1': 'https://images.launchbox-app.com/5b58c309-6eb5-4dda-8879-ab0de3e4619a.png',
+        'snd0': 'https://www.youtube.com/watch?v=fUhIV7xpKcA&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=52',
     },
     'SCAJ20004': {
         'id': 'SCAJ20004',
         'title': '.Hack Shinsoku Osen Vol.3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7a692928-39f4-465a-af0b-45ae71daef0a.png',
+        'pic1': 'https://images.launchbox-app.com/5b58c309-6eb5-4dda-8879-ab0de3e4619a.png',
+        'snd0': 'https://www.youtube.com/watch?v=fUhIV7xpKcA&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=52',
     },
     'SLPS73232': {
         'id': 'SLPS73232',
         'title': '.Hack Shinsoku Osen Vol.3 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7a692928-39f4-465a-af0b-45ae71daef0a.png',
+        'pic1': 'https://images.launchbox-app.com/5b58c309-6eb5-4dda-8879-ab0de3e4619a.png',
+        'snd0': 'https://www.youtube.com/watch?v=fUhIV7xpKcA&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=52',
     },
     'SLKA25080': {
         'id': 'SLKA25080',
         'title': '.Hack Vol.1 - Infection',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/862bb179-88aa-4fdb-9574-fe5377f5841a.png',
+        'pic1': 'https://images.launchbox-app.com/e42cceca-dbd4-4438-9ffc-e77811cb9495.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5SVjVAk_ZZc&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=31',
     },
     'SLKA25138': {
         'id': 'SLKA25138',
         'title': '.Hack Vol.2 - Mutation',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f28a1fe7-b6b4-4b10-9174-585480bc47fb.png',
+        'pic1': 'https://images.launchbox-app.com/f0413b84-8b48-42a3-8835-72067d8aba6d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GIWrr3TuPXI&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=43',
     },
     'SLKA25145': {
         'id': 'SLKA25145',
         'title': '.Hack Vol.3 - Outbreak',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7a692928-39f4-465a-af0b-45ae71daef0a.png',
+        'pic1': 'https://images.launchbox-app.com/5b58c309-6eb5-4dda-8879-ab0de3e4619a.png',
+        'snd0': 'https://www.youtube.com/watch?v=fUhIV7xpKcA&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=52',
     },
     'SLKA25174': {
         'id': 'SLKA25174',
         'title': '.Hack Vol.4 - Quarantine',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/65d51984-244d-4aeb-8464-136e3a48afb9.png',
+        'pic1': 'https://images.launchbox-app.com/c1530bb2-459d-4c43-9cc1-93cb57fa4736.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=eCiEtv4qqsc&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=59',
     },
     'SLPS25202': {
         'id': 'SLPS25202',
         'title': '.Hack Zettai Houi Vol.4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/65d51984-244d-4aeb-8464-136e3a48afb9.png',
+        'pic1': 'https://images.launchbox-app.com/c1530bb2-459d-4c43-9cc1-93cb57fa4736.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=eCiEtv4qqsc&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=59',
     },
     'SCAJ20024': {
         'id': 'SCAJ20024',
         'title': '.Hack Zettai Houi Vol.4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/65d51984-244d-4aeb-8464-136e3a48afb9.png',
+        'pic1': 'https://images.launchbox-app.com/c1530bb2-459d-4c43-9cc1-93cb57fa4736.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=eCiEtv4qqsc&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=59',
     },
     'SLPS73233': {
         'id': 'SLPS73233',
         'title': '.Hack Zettai Houi Vol.4 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/65d51984-244d-4aeb-8464-136e3a48afb9.png',
+        'pic1': 'https://images.launchbox-app.com/c1530bb2-459d-4c43-9cc1-93cb57fa4736.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=eCiEtv4qqsc&list=PLh9hcS0tfUw0aadEWKl26XeL8IrDyTVoB&index=59',
     },
     'SLKA25322': {
         'id': 'SLKA25322',
         'title': '187 - Ride or Die',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/c40605cc-f070-4f24-910f-ec533e338b54.png',
+        'pic1': 'https://images.launchbox-app.com/6bdbee44-0e22-43bc-a530-c2c42602d450.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=o6PK38YXAOE&list=PLPkINIxiy2iS-JBeGIvGbB3Lm1QxF7cRP&index=2',
     },
     'SLPM65099': {
         'id': 'SLPM65099',
@@ -350,25 +350,25 @@ games_ntsc_j = {
         'id': 'SCAJ20173',
         'title': 'Ace Combat Zero - The Belkan War',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//2ac3836b-b9f1-4f70-99f1-927fc9b152e9.png',
+        'pic1': 'https://images.launchbox-app.com//23832261-b0d6-47e2-97ef-634ab7c3c80a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=arEyMsfhhV8&list=PLvIijwMJJUiB8_WQrVVlIWM7A-AQ4w8zV&index=1',
     },
     'SCKA20070': {
         'id': 'SCKA20070',
         'title': 'Ace Combat Zero - The Belkan War',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//2ac3836b-b9f1-4f70-99f1-927fc9b152e9.png',
+        'pic1': 'https://images.launchbox-app.com//23832261-b0d6-47e2-97ef-634ab7c3c80a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=arEyMsfhhV8&list=PLvIijwMJJUiB8_WQrVVlIWM7A-AQ4w8zV&index=1',
     },
     'SLPS25629': {
         'id': 'SLPS25629',
         'title': 'Ace Combat Zero - The Belkan War',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//2ac3836b-b9f1-4f70-99f1-927fc9b152e9.png',
+        'pic1': 'https://images.launchbox-app.com//23832261-b0d6-47e2-97ef-634ab7c3c80a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=arEyMsfhhV8&list=PLvIijwMJJUiB8_WQrVVlIWM7A-AQ4w8zV&index=1',
     },
     'SLPS73250': {
         'id': 'SLPS73250',
@@ -526,15 +526,15 @@ games_ntsc_j = {
         'id': 'SLKA15020',
         'title': 'Aliens vs. Predator - Extinction',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//2059af37-1309-4bd6-a038-4aedd6e4e07a.png',
+        'pic1': 'https://images.launchbox-app.com//1b646c0c-b222-4914-8c47-46f3e5ee0e18.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=G0KOMOpbGQw&list=PLXEKi3jJ0r_1lcdcPU2T0bmWl_m8rx53Z&index=2',
     },
     'SLPM62069': {
         'id': 'SLPM62069',
         'title': 'All-Star Baseball 2002',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/5f31d440-b834-4d62-8297-c7c76cc4dcd4.jpg',
+        'pic0': 'https://images.launchbox-app.com/cf50f9a7-bac8-4fab-8a19-78ca03ba4bf0.png',
         #'pic1':
         #'snd0':
     },
@@ -542,7 +542,7 @@ games_ntsc_j = {
         'id': 'SLPM65137',
         'title': 'All-Star Baseball 2003',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/1c9d1d9f-953b-4d69-bd5b-c93322d3ee0e.png',
         #'pic1':
         #'snd0':
     },
@@ -550,7 +550,7 @@ games_ntsc_j = {
         'id': 'SLKA25057',
         'title': 'All-Star Baseball 2004',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/cac9875b-5c69-4842-b1ca-1b43b5241091.png',
         #'pic1':
         #'snd0':
     },
@@ -582,8 +582,8 @@ games_ntsc_j = {
         'id': 'SLPM65085',
         'title': 'Alone in the Dark',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//a97662a6-1a99-4890-8bd6-29faac6b657a.png',
+        'pic1': 'https://images.launchbox-app.com//897274cc-ff95-4878-aa31-e3b87c4fe8b7.jpg',
         #'snd0':
     },
     'SLPS20011': {
@@ -686,8 +686,8 @@ games_ntsc_j = {
         'id': 'SCCS40016',
         'title': 'Ape Escape - Pumped & Primed',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//a7b0066a-93a2-4b60-8548-cbb0d26cc971.png',
+        'pic1': 'https://images.launchbox-app.com//1b2c8123-c637-427a-a4e9-9014fafc7847.jpg',
         #'snd0':
     },
     'SLPS25604': {
@@ -782,73 +782,73 @@ games_ntsc_j = {
         'id': 'SLPS25007',
         'title': 'Armored Core 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/3a8bc5ee-5535-4cb4-b1f6-0484ee2a1550.png',
+        'pic1': 'https://images.launchbox-app.com/30ea59f5-163b-47f6-8e7a-da2a4532b6ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=X_ENAJhhxJs&list=PL46819FAB420F5241&index=1',
     },
     'SLPS73403': {
         'id': 'SLPS73403',
         'title': 'Armored Core 2 (Playstation 2 	The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/3a8bc5ee-5535-4cb4-b1f6-0484ee2a1550.png',
+        'pic1': 'https://images.launchbox-app.com/30ea59f5-163b-47f6-8e7a-da2a4532b6ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=X_ENAJhhxJs&list=PL46819FAB420F5241&index=1',
     },
     'SCCS40011': {
         'id': 'SCCS40011',
         'title': 'Armored Core 2 - Another Age',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e37da306-5a3d-4659-893f-c3d688380c86.png',
+        'pic1': 'https://images.launchbox-app.com/d08c497b-c829-410e-a4b7-380c7ac21556.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=np2GFpInihQ&list=PLhPt7n-ALrSCAnhOx-k_u7-3WNsrDN7cT&index=4',
     },
     'SCPS55024': {
         'id': 'SCPS55024',
         'title': 'Armored Core 2 -Another Age',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e37da306-5a3d-4659-893f-c3d688380c86.png',
+        'pic1': 'https://images.launchbox-app.com/d08c497b-c829-410e-a4b7-380c7ac21556.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=np2GFpInihQ&list=PLhPt7n-ALrSCAnhOx-k_u7-3WNsrDN7cT&index=4',
     },
     'SLPS25040': {
         'id': 'SLPS25040',
         'title': 'Armored Core 2 - Another Age',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e37da306-5a3d-4659-893f-c3d688380c86.png',
+        'pic1': 'https://images.launchbox-app.com/d08c497b-c829-410e-a4b7-380c7ac21556.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=np2GFpInihQ&list=PLhPt7n-ALrSCAnhOx-k_u7-3WNsrDN7cT&index=4',
     },
     'SLPS73411': {
         'id': 'SLPS73411',
         'title': 'Armored Core 2 - Another Age (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e37da306-5a3d-4659-893f-c3d688380c86.png',
+        'pic1': 'https://images.launchbox-app.com/d08c497b-c829-410e-a4b7-380c7ac21556.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=np2GFpInihQ&list=PLhPt7n-ALrSCAnhOx-k_u7-3WNsrDN7cT&index=4',
     },
     'SCPS55014': {
         'id': 'SCPS55014',
         'title': 'Armored Core 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ab0603df-2239-4ef6-b117-efae877060d6.png',
+        'pic1': 'https://images.launchbox-app.com/862d3988-b7be-4e03-86d2-59635ca8fdad.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-huNmW3uY-E&list=PL69D9ECF0C849DF62&index=1',
     },
     'SLPS25112': {
         'id': 'SLPS25112',
         'title': 'Armored Core 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ab0603df-2239-4ef6-b117-efae877060d6.png',
+        'pic1': 'https://images.launchbox-app.com/862d3988-b7be-4e03-86d2-59635ca8fdad.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-huNmW3uY-E&list=PL69D9ECF0C849DF62&index=1',
     },
     'SLPM67524': {
         'id': 'SLPM67524',
         'title': 'Armored Core 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ab0603df-2239-4ef6-b117-efae877060d6.png',
+        'pic1': 'https://images.launchbox-app.com/862d3988-b7be-4e03-86d2-59635ca8fdad.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-huNmW3uY-E&list=PL69D9ECF0C849DF62&index=1',
     },
     'SLPS73417': {
         'id': 'SLPS73417',
@@ -918,25 +918,25 @@ games_ntsc_j = {
         'id': 'SCAJ20143',
         'title': 'Armored Core - Last Raven',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6c4c0bff-015c-4ef9-ab50-61111ad1fa57.png',
+        'pic1': 'https://images.launchbox-app.com/695a4414-c49a-418c-83b0-bf5025c1ca1f.png',
+        'snd0': 'https://www.youtube.com/watch?v=phwnXJNQgUg&list=PL95528CC0C1553043&index=1',
     },
     'SLPS25462': {
         'id': 'SLPS25462',
         'title': 'Armored Core - Last Raven',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6c4c0bff-015c-4ef9-ab50-61111ad1fa57.png',
+        'pic1': 'https://images.launchbox-app.com/695a4414-c49a-418c-83b0-bf5025c1ca1f.png',
+        'snd0': 'https://www.youtube.com/watch?v=phwnXJNQgUg&list=PL95528CC0C1553043&index=1',
     },
     'SLPS73247': {
         'id': 'SLPS73247',
         'title': 'Armored Core - Last Raven (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6c4c0bff-015c-4ef9-ab50-61111ad1fa57.png',
+        'pic1': 'https://images.launchbox-app.com/695a4414-c49a-418c-83b0-bf5025c1ca1f.png',
+        'snd0': 'https://www.youtube.com/watch?v=phwnXJNQgUg&list=PL95528CC0C1553043&index=1',
     },
     'SCAJ20076': {
         'id': 'SCAJ20076',
@@ -1006,32 +1006,32 @@ games_ntsc_j = {
         'id': 'SCAJ20105',
         'title': 'Armored Core - Nine Breaker',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b38e1c4e-c27b-406c-bcc6-f85327d744ae.png',
+        'pic1': 'https://images.launchbox-app.com/f59bcd4b-346a-4310-a402-d3c43116153d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=yqwhIdrWDTU&list=PL7YuVu11Ud-JCVFr-9Toq6T3PlzaBP5Qi&index=1',
     },
     'SCKA20047': {
         'id': 'SCKA20047',
         'title': 'Armored Core - Nine Breaker',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b38e1c4e-c27b-406c-bcc6-f85327d744ae.png',
+        'pic1': 'https://images.launchbox-app.com/f59bcd4b-346a-4310-a402-d3c43116153d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=yqwhIdrWDTU&list=PL7YuVu11Ud-JCVFr-9Toq6T3PlzaBP5Qi&index=1',
     },
     'SLPS25408': {
         'id': 'SLPS25408',
         'title': 'Armored Core - Nine Breaker',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b38e1c4e-c27b-406c-bcc6-f85327d744ae.png',
+        'pic1': 'https://images.launchbox-app.com/f59bcd4b-346a-4310-a402-d3c43116153d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=yqwhIdrWDTU&list=PL7YuVu11Ud-JCVFr-9Toq6T3PlzaBP5Qi&index=1',
     },
     'SLPM65229': {
         'id': 'SLPM65229',
         'title': 'Army Men - Air Attack 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//e1b29b80-0265-4c79-b2bf-fb8edc87d911.png',
+        'pic1': 'https://images.launchbox-app.com/67dada94-f66e-40b0-a646-8eb6e6c513e2.jpg',
         #'snd0':
     },
     'SLPM66457': {
@@ -1118,9 +1118,9 @@ games_ntsc_j = {
         'id': 'SLPM67540',
         'title': 'Auto Modellista',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/5f8a56cb-e2d4-4b78-8675-287101b58e3d.png',
+        'pic1': 'https://images.launchbox-app.com/a9c7138e-2f3c-4575-97f3-760a1349dd3a.png',
+        'snd0': 'https://www.youtube.com/watch?v=6q5ZOfcCM9k&list=PL577EB417A7C2CCF8&index=1',
     },
     'SLPM65086': {
         'id': 'SLPM65086',
@@ -1166,8 +1166,8 @@ games_ntsc_j = {
         'id': 'SLPS25341',
         'title': 'Backyard Wrestling - Don\'t Try This at Home',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//1c9824b1-d859-414b-9041-2c949d841a8d.png',
+        'pic1': 'https://images.launchbox-app.com//55e55bea-d8af-47f5-b5c5-58709799039b.jpg',
         #'snd0':
     },
     'SLPS25493': {
@@ -1175,7 +1175,7 @@ games_ntsc_j = {
         'title': 'Backyard Wrestling  2 - There Goes The Neightborhood',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com//822d7ea4-203a-40b6-8bbf-6c08d5c25a80.jpg',
         #'snd0':
     },
     'SLPM65635': {
@@ -1286,9 +1286,9 @@ games_ntsc_j = {
         'id': 'SLPS25140',
         'title': 'Baldur\'s Gate - Dark Alliance',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//25387ddf-0c11-47fa-8d4b-cdfe464a656d.png',
+        'pic1': 'https://images.launchbox-app.com//cdbf3c3e-f83c-4513-a400-b2db7d27d1fb.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=9PU6I9Xq8EI&list=PLEAB09BECE883B4BF&index=1',
     },
     'SLPS25139': {
         'id': 'SLPS25139',
@@ -1310,24 +1310,24 @@ games_ntsc_j = {
         'id': 'SLPM65845',
         'title': 'Baldur\'s Gate - Dark Alliance II',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//6ff7f7b6-f8d4-4eea-aac0-a6894d856d39.png',
+        'pic1': 'https://images.launchbox-app.com//afe5cecd-1c3d-44e5-96af-3b060d6b5fde.png',
+        'snd0': 'https://www.youtube.com/watch?v=S9icd9u6D9c&list=PLGXxZD-tp6r6MalNK-NJJfLPH-7x2PnnA&index=2',
     },
     'SLPM66747': {
         'id': 'SLPM66747',
         'title': 'Baroque',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//ec4629cb-2a2a-4251-a0bf-6868fde72e12.png',
+        'pic1': 'https://images.launchbox-app.com//71c51e3c-e537-4409-a5b4-3c50fd7f9e28.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jR4cksPWdBU&list=PLMJZ_JgbivJahj0k7R_SzZtDTwBuj9ICJ&index=1',
     },
     'SCKA20096': {
         'id': 'SCKA20096',
         'title': 'Barnyard',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//e233ba64-38ed-497b-b38c-f0f6794de521.png',
+        'pic1': 'https://images.launchbox-app.com//29340e5f-fa0d-4e95-82e2-601f0fff96de.jpg',
         #'snd0':
     },
     'SLPS25469': {
@@ -1389,8 +1389,8 @@ games_ntsc_j = {
     'SLPM62147': {
         'id': 'SLPM62147',
         'title': 'Bass Strike',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/7527723f-c1fa-4e91-a422-b1162edb24ef.jpg',
+        'pic0': 'https://images.launchbox-app.com/2737051e-952e-412d-b6ae-d61a647befa4.png',
         #'pic1':
         #'snd0':
     },
@@ -1398,17 +1398,17 @@ games_ntsc_j = {
         'id': 'SLKA25102',
         'title': 'Batman - Rise of Sin Tzu',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//f3c7782c-7396-421d-99ae-27b74cbb227c.png',
+        'pic1': 'https://images.launchbox-app.com//6bb0f4d0-8910-4176-8aab-aba0289d74db.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jqANCMcCPXI&list=PL59E287422412D697&index=6',
     },
     'SLKA25292': {
         'id': 'SLKA25292',
         'title': 'Batman Begins',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//f7c40c31-5848-4338-a903-b813f3526afb.png',
+        'pic1': 'https://images.launchbox-app.com//24ef07b8-dbb4-4a20-9c12-97c87ec4339c.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=CdN7Bq-kCqg',
     },
     'SLPM62048': {
         'id': 'SLPM62048',
@@ -1566,8 +1566,8 @@ games_ntsc_j = {
         'id': 'SLPM55117',
         'title': 'Beatmania IIDX - 15 DJ Troopers',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/6db37f1c-a8ae-40ff-8634-df4ae099a9b9.png',
+        'pic1': 'https://images.launchbox-app.com/ecdc9026-6949-4e74-9c8f-0f3a9f88c2e5.jpg',
         #'snd0':
     },
     'SLKA25466': {
@@ -1646,24 +1646,24 @@ games_ntsc_j = {
         'id': 'SCKA20089',
         'title': 'Biohazard 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM65692': {
         'id': 'SLPM65692',
         'title': 'BioHazard Outbreak - File 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/11de07c7-27ec-449f-9eb1-0bf0c1f67e0a.png',
+        'pic1': 'https://images.launchbox-app.com/b0ea18a0-a401-4d50-838c-007cb5415ead.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=YBzoEOieJFk&list=PL-EPbsmkjR1u1faBnT9hUaKeddXy8UEyQ&index=1',
     },
     'SLPM66645': {
         'id': 'SLPM66645',
         'title': 'Bionicle Heroes',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//835b7df9-47aa-4171-bf16-2bee12877f32.png',
+        'pic1': 'https://images.launchbox-app.com//88816432-4122-4971-a60b-6a60c819e6b3.jpg',
         #'snd0':
     },
     'SLPM66289': {
@@ -1798,24 +1798,24 @@ games_ntsc_j = {
         'id': 'SLPM65665',
         'title': 'BloodRayne',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//07ecb0c7-4cd4-46cb-9374-df92b5eced11.png',
+        'pic1': 'https://images.launchbox-app.com//98b0daba-562c-4581-9e84-2692e85b2a6d.png',
         #'snd0':
     },
     'SLKA25130': {
         'id': 'SLKA25130',
         'title': 'Bloody Roar 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://gamesdb-images.launchbox.gg/r2_212117da-d0f5-40b0-b355-c818bf6ff69b.png',
+        'pic1': 'https://images.launchbox-app.com//242792ba-baa6-4941-99c4-22898589e59c.jpg',
         #'snd0':
     },
     'SLPM65499': {
         'id': 'SLPM65499',
         'title': 'Bloody Roar 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://gamesdb-images.launchbox.gg/r2_212117da-d0f5-40b0-b355-c818bf6ff69b.png',
+        'pic1': 'https://images.launchbox-app.com//242792ba-baa6-4941-99c4-22898589e59c.jpg',
         #'snd0':
     },
     'SLPM62565': {
@@ -1958,9 +1958,9 @@ games_ntsc_j = {
         'id': 'SLKA25010',
         'title': 'Breath of Fire - Dragon Quarter',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0e832082-6769-437f-b30b-c8f8fbde90e6.png',
+        'pic1': 'https://images.launchbox-app.com/6d095f39-3a52-44a3-8e4f-28f751059780.png',
+        'snd0': 'https://www.youtube.com/watch?v=7v4Oo3MjBFc&list=PLc4-Ng-MoubRssN0olrjEyW0BLtKRqEST&index=1',
     },
     'SLKA25100': {
         'id': 'SLKA25100',
@@ -1974,24 +1974,24 @@ games_ntsc_j = {
         'id': 'SLPM65174',
         'title': 'Britney\'s Dance Beat',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//ac7418bc-e580-44c9-b1e9-7471e0668dc4.png',
+        'pic1': 'https://images.launchbox-app.com//fae3802d-175c-492a-8e92-db19dc7fd8e6.jpg',
         #'snd0':
     },
     'SLKA25277': {
         'id': 'SLKA25277',
         'title': 'Brother in Arms - Road to Hill 30',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//48fac3ab-2fbe-45dc-84ca-d20d1c9d87ec.png',
+        'pic1': 'https://images.launchbox-app.com//9c90af67-a905-4734-ab56-997f40e0809d.jpg',
         #'snd0':
     },
     'SLPM66042': {
         'id': 'SLPM66042',
         'title': 'Brother in Arms - Road to Hill 30',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//48fac3ab-2fbe-45dc-84ca-d20d1c9d87ec.png',
+        'pic1': 'https://images.launchbox-app.com//9c90af67-a905-4734-ab56-997f40e0809d.jpg',
         #'snd0':
     },
     'SLPM66568': {
@@ -2022,41 +2022,41 @@ games_ntsc_j = {
         'id': 'SLKA25039',
         'title': 'Burnout 2 - Point of Impact',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/389d16d3-2088-48e5-b239-cfeb3c1c690c.png',
+        'pic1': 'https://www.kotaku.com.au/wp-content/uploads/2023/05/18/be329bdd7d7534b4b47866c6f4bd9ac3.jpg?quality=75&w=640&h=360&crop=1',
+        'snd0': 'https://www.youtube.com/watch?v=2BVw71eqYg4&list=PLTX0IGQXrBQIf3A576dRy5kTn6xTaNogF&index=1',
     },
     'SLPS25351': {
         'id': 'SLPS25351',
         'title': 'Burnout 2 - Point of Impact',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/389d16d3-2088-48e5-b239-cfeb3c1c690c.png',
+        'pic1': 'https://www.kotaku.com.au/wp-content/uploads/2023/05/18/be329bdd7d7534b4b47866c6f4bd9ac3.jpg?quality=75&w=640&h=360&crop=1',
+        'snd0': 'https://www.youtube.com/watch?v=2BVw71eqYg4&list=PLTX0IGQXrBQIf3A576dRy5kTn6xTaNogF&index=1',
     },
     'SLAJ25053': {
         'id': 'SLAJ25053',
         'title': 'Burnout 3 - Takedown',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7f37fec4-9480-46ac-9314-95e85a5f8fb4.png',
+        'pic1': 'https://images.launchbox-app.com/dc5ff6c9-fec5-4e7b-8491-77623c46f13d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=7M4-Snfd65I&list=PLeTrn4AsfVQwFcfxIGP1XkTTsShi2CiUp&index=1',
     },
     'SLKA25206': {
         'id': 'SLKA25206',
         'title': 'Burnout 3 - Takedown',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7f37fec4-9480-46ac-9314-95e85a5f8fb4.png',
+        'pic1': 'https://images.launchbox-app.com/dc5ff6c9-fec5-4e7b-8491-77623c46f13d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=7M4-Snfd65I&list=PLeTrn4AsfVQwFcfxIGP1XkTTsShi2CiUp&index=1',
     },
     'SLPM65719': {
         'id': 'SLPM65719',
         'title': 'Burnout 3 - Takedown',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/7f37fec4-9480-46ac-9314-95e85a5f8fb4.png',
+        'pic1': 'https://images.launchbox-app.com/dc5ff6c9-fec5-4e7b-8491-77623c46f13d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=7M4-Snfd65I&list=PLeTrn4AsfVQwFcfxIGP1XkTTsShi2CiUp&index=1',
     },
     'SLPM65958': {
         'id': 'SLPM65958',
@@ -2078,41 +2078,41 @@ games_ntsc_j = {
         'id': 'SLAJ25094',
         'title': 'Burnout - Dominator',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/1bdc13f6-7612-4512-a276-a952951201d3.png',
+        'pic1': 'https://images.launchbox-app.com/92a6df04-aa5c-4895-8f49-51237a8c7c16.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Bxvw_VgJfOs&list=PLg_46xJq8ckvdJcJF5Wox4k2ASun8DhxT&index=1',
     },
     'SLPM66739': {
         'id': 'SLPM66739',
         'title': 'Burnout - Dominator',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/1bdc13f6-7612-4512-a276-a952951201d3.png',
+        'pic1': 'https://images.launchbox-app.com/92a6df04-aa5c-4895-8f49-51237a8c7c16.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Bxvw_VgJfOs&list=PLg_46xJq8ckvdJcJF5Wox4k2ASun8DhxT&index=1',
     },
     'SLAJ25066': {
         'id': 'SLAJ25066',
         'title': 'Burnout Revenge',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/3297e37c-ec37-447f-964c-83c33683dee9.png',
+        'pic1': 'https://images.launchbox-app.com/7ff75700-94c3-422d-8745-aa78b214fded.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Gx_hiRqOzpI&list=PLwT_cPIGQU_VvkfcM7FZsLY-nwyhMEVAD&index=1',
     },
     'SLKA25304': {
         'id': 'SLKA25304',
         'title': 'Burnout Revenge',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/3297e37c-ec37-447f-964c-83c33683dee9.png',
+        'pic1': 'https://images.launchbox-app.com/7ff75700-94c3-422d-8745-aa78b214fded.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Gx_hiRqOzpI&list=PLwT_cPIGQU_VvkfcM7FZsLY-nwyhMEVAD&index=1',
     },
     'SLPM66108': {
         'id': 'SLPM66108',
         'title': 'Burnout Revenge',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/3297e37c-ec37-447f-964c-83c33683dee9.png',
+        'pic1': 'https://images.launchbox-app.com/7ff75700-94c3-422d-8745-aa78b214fded.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Gx_hiRqOzpI&list=PLwT_cPIGQU_VvkfcM7FZsLY-nwyhMEVAD&index=1',
     },
     'SLPM66652': {
         'id': 'SLPM66652',
@@ -2206,9 +2206,9 @@ games_ntsc_j = {
         'id': 'SLKA25449',
         'title': 'Call of Duty - World at War - Final Fronts',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/14bc6d53-faa5-40cd-9ba2-0f93b436b32f.png',
+        'pic1': 'https://images.launchbox-app.com/a4f01d63-077f-407b-9996-55c742feb1cf.png',
+        'snd0': 'https://www.youtube.com/watch?v=7chJ6HQQmYM&list=PLl-vhnGPY7coXIPKefPan4jRofZlt-jIB&index=1',
     },
     'SLPM66265': {
         'id': 'SLPM66265',
@@ -2246,9 +2246,9 @@ games_ntsc_j = {
         'id': 'SLPM67517',
         'title': 'Capcom vs SNK 2 - Mark of the Millennium 2001',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_31efa817-cc9e-4a86-a52d-5ff680782940.png',
+        'pic1': 'https://images.launchbox-app.com/87f4ea9c-c4a4-4b95-8d98-7ddb9da5565d.png',
+        'snd0': 'https://www.youtube.com/watch?v=86xzTNPZumQ',
     },
     'SLPM65047': {
         'id': 'SLPM65047',
@@ -2614,9 +2614,9 @@ games_ntsc_j = {
         'id': 'SLPM65972',
         'title': 'Constantine',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/21a67782-aad8-4de2-a61f-4f7b6d88dccb.png',
+        'pic1': 'https://images.launchbox-app.com/85f0407e-f8e9-42a3-8bd8-a46687cd4536.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y2KAED64-l4&list=PL1h9Fz6SxOkxF7Q5PbXgwGriJptKR02ou&index=1',
     },
     'SLPS25022': {
         'id': 'SLPS25022',
@@ -2726,7 +2726,7 @@ games_ntsc_j = {
         'id': 'SCAJ20176',
         'title': 'Curious George',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/52118c91-1169-4675-a1b5-b945b6e3b950.png',
         #'pic1':
         #'snd0':
     },
@@ -2990,8 +2990,8 @@ games_ntsc_j = {
         'id': 'SLPM66930',
         'title': 'Dance Dance Revolution - SuperNOVA 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/ab3e479c-d17d-4b43-8cfe-8e622d407b47.png',
+        'pic1': 'https://images.launchbox-app.com/f8401649-2316-41eb-974d-0173f88bb026.jpg',
         #'snd0':
     },
     'SLPM62029': {
@@ -3046,8 +3046,8 @@ games_ntsc_j = {
         'id': 'SLKA25053',
         'title': 'Def Jam - Vendetta',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_cebff015-c5ee-4d99-9623-33a9989967b1.png',
+        'pic1': 'https://images.launchbox-app.com/2ec7932a-8d61-43db-9415-bcf5cca6e53d.jpg',
         #'snd0':
     },
     'SCPS15043': {
@@ -3102,41 +3102,41 @@ games_ntsc_j = {
         'id': 'SLKA25265',
         'title': 'Devil May Cry 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_776a6f43-9b8f-419a-9d93-dedbaa003a1b.png',
+        'pic1': 'https://images.launchbox-app.com/c0c4afc8-1392-48a9-817b-fdfadb471000.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tZZ1aBNDuzs',
     },
     'SLPM65880': {
         'id': 'SLPM65880',
         'title': 'Devil May Cry 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_776a6f43-9b8f-419a-9d93-dedbaa003a1b.png',
+        'pic1': 'https://images.launchbox-app.com/c0c4afc8-1392-48a9-817b-fdfadb471000.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tZZ1aBNDuzs',
     },
     'SLPM66160': {
         'id': 'SLPM66160',
         'title': 'Devil May Cry 3 (Special Edition)',
         #'icon0':
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/8afdb6f2-a821-4d5b-962e-be0ebf799de9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=not8Q1h39qE',
     },
     'SLPM74242': {
         'id': 'SLPM74242',
         'title': 'Devil May Cry 3 (Special Edition)(Playstation 2 The Best)',
         #'icon0':
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/8afdb6f2-a821-4d5b-962e-be0ebf799de9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=not8Q1h39qE',
     },
     'SLPM74268': {
         'id': 'SLPM74268',
         'title': 'Devil May Cry 3 (Special Edition)(Playstation 2 The Best Reprint)',
         #'icon0':
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/8afdb6f2-a821-4d5b-962e-be0ebf799de9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=not8Q1h39qE',
     },
     'SLPM66246': {
         'id': 'SLPM66246',
@@ -3262,17 +3262,17 @@ games_ntsc_j = {
         'id': 'SLKA25048',
         'title': 'Disgaea',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SCKA20118': {
         'id': 'SCKA20118',
         'title': 'Disgaea (Big Hit Series)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SLPS20070': {
         'id': 'SLPS20070',
@@ -3318,7 +3318,7 @@ games_ntsc_j = {
         'id': 'SLPM67520',
         'title': 'Disney\'s Tarzan Untamed',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/70ad651b-24bc-455d-9fd7-b877aafb3db7.png',
         #'pic1':
         #'snd0':
     },
@@ -3334,17 +3334,17 @@ games_ntsc_j = {
         'id': 'SLKA25056',
         'title': 'Disney-Pixar\'s Finding Nemo',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f93d16f2-85f8-4c9b-b3c0-1bcb990f2c69.png',
+        'pic1': 'https://images.launchbox-app.com/ac867c19-2399-48ef-a785-f4969ab922d0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nE8JcW-exq4',
     },
     'SLPS25310': {
         'id': 'SLPS25310',
         'title': 'Disney-Pixar\'s Finding Nemo',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f93d16f2-85f8-4c9b-b3c0-1bcb990f2c69.png',
+        'pic1': 'https://images.launchbox-app.com/ac867c19-2399-48ef-a785-f4969ab922d0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nE8JcW-exq4',
     },
     'SLPM65655': {
         'id': 'SLPM65655',
@@ -3430,17 +3430,17 @@ games_ntsc_j = {
         'id': 'SLPM65995',
         'title': 'Dog\'s Life',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/87dd3aeb-c804-4279-98a8-cc8a11b8eed4.png',
+        'pic1': 'https://images.launchbox-app.com/6fdd38fb-475e-4657-9d29-db4d85f96732.png',
+        'snd0': 'https://www.youtube.com/watch?v=V0InrV_pbRY',
     },
     'SLPM66878': {
         'id': 'SLPM66878',
         'title': 'Dokapon Kingdom',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6a366749-4ef8-438f-89c9-63b2dfbff618.png',
+        'pic1': 'https://images.launchbox-app.com/60a7a2f9-cc8f-4b0b-bb92-d31a9ce33a39.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sFLgzsC2478',
     },
     'SLPM55115': {
         'id': 'SLPM55115',
@@ -3534,33 +3534,33 @@ games_ntsc_j = {
         'id': 'SLKA25205',
         'title': 'Dragon Ball Z - Budokai 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/cd4259f9-2d35-42ad-9db1-ba5e7cc6138e.png',
+        'pic1': 'https://images.launchbox-app.com/949ebe58-237d-4203-9b6b-8f725bc877b6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wYEDyxAueQ4',
     },
     'SLPS25460': {
         'id': 'SLPS25460',
         'title': 'Dragon Ball Z - Budokai 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/cd4259f9-2d35-42ad-9db1-ba5e7cc6138e.png',
+        'pic1': 'https://images.launchbox-app.com/949ebe58-237d-4203-9b6b-8f725bc877b6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wYEDyxAueQ4',
     },
     'SLPS73235': {
         'id': 'SLPS73235',
         'title': 'Dragon Ball Z - Budokai 3 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/cd4259f9-2d35-42ad-9db1-ba5e7cc6138e.png',
+        'pic1': 'https://images.launchbox-app.com/949ebe58-237d-4203-9b6b-8f725bc877b6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wYEDyxAueQ4',
     },
     'SLPS25905': {
         'id': 'SLPS25905',
         'title': 'Dragon Ball Z - Infinite World',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f07e9f7d-f893-4fbb-9c15-295917587507.png',
+        'pic1': 'https://images.launchbox-app.com/2a36eaed-488c-4db3-8138-767c4df30c92.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uUU2r0g43eA',
     },
     'SLKA25307': {
         'id': 'SLKA25307',
@@ -3734,49 +3734,49 @@ games_ntsc_j = {
         'id': 'SLKA25436',
         'title': 'Dreamworks\' Kung Fu Panda',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6b952de1-38ef-429c-9c0a-cb04895370d3.png',
+        'pic1': 'https://images.launchbox-app.com/f0e976e7-f746-4fbf-a8bc-a38c771fe50e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=c2GRlHpy75I',
     },
     'SLPM65901': {
         'id': 'SLPM65901',
         'title': 'Dreamworks\' Shark Tale',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/60a5c1b2-c27d-43de-9a4e-107945fd8446.png',
+        'pic1': 'https://images.launchbox-app.com/r2_975a1cc7-0e35-4cfa-b4e3-0c6f7f0b31c8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=KEWhyGV5M8Q',
     },
     'SLKA25341': {
         'id': 'SLKA25341',
         'title': 'Driver - Parallel Lines',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/47decda5-0100-4770-8d4b-b4e47d929560.png',
+        'pic1': 'https://images.launchbox-app.com/ebf8d877-57c1-4f50-8f4b-1ac44f32a161.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=CVZKzpxHrSg&list=PL2B8880CC2EFA5D58&index=1',
     },
     'SLPM66567': {
         'id': 'SLPM66567',
         'title': 'Driver - Parallel Lines',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/47decda5-0100-4770-8d4b-b4e47d929560.png',
+        'pic1': 'https://images.launchbox-app.com/ebf8d877-57c1-4f50-8f4b-1ac44f32a161.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=CVZKzpxHrSg&list=PL2B8880CC2EFA5D58&index=1',
     },
     'SLKA25196': {
         'id': 'SLKA25196',
         'title': 'Driver 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_39ec725c-56c2-4ea4-8932-11a13bdc7410.png',
+        'pic1': 'https://images.launchbox-app.com/2c9244df-7d6a-41cc-9423-d6fdf46f1831.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=cf_2p4DJDgY',
     },
     'SLPM65741': {
         'id': 'SLPM65741',
         'title': 'Driver 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_39ec725c-56c2-4ea4-8932-11a13bdc7410.png',
+        'pic1': 'https://images.launchbox-app.com/2c9244df-7d6a-41cc-9423-d6fdf46f1831.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=cf_2p4DJDgY',
     },
     'SLPM65882': {
         'id': 'SLPM65882',
@@ -3790,9 +3790,9 @@ games_ntsc_j = {
         'id': 'SLKA25050',
         'title': 'Dynasty Warriors 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/78fa4868-8fb2-4f8a-a2d7-1a66f82f7a28.png',
+        'pic1': 'https://images.launchbox-app.com/fc55901b-38e9-4fd9-9571-690d741d8b96.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=3TSXzsIKo-U',
     },
     'SLKA25085': {
         'id': 'SLKA25085',
@@ -3829,8 +3829,8 @@ games_ntsc_j = {
     'SLKA25390': {
         'id': 'SLKA25390',
         'title': 'Dynasty Warriors 4 - Empires',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/4e47d620-e556-4465-91f3-4ec150569c0b.jpg',
+        'pic0': 'https://images.launchbox-app.com/71f43766-c558-42fb-8ba4-c54a17747a46.png',
         #'pic1':
         #'snd0':
     },
@@ -3846,16 +3846,16 @@ games_ntsc_j = {
         'id': 'SCPS55025',
         'title': 'E.O.E - Eve of Extinction',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/d7000716-7700-473c-b58a-f3c0d52d1ebe.png',
+        'pic1': 'https://images.launchbox-app.com/r2_a400c24f-f381-4685-ab6f-ebf0c2bec4a9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=R7EC4QUHwY4',
     },
     'SLPM66509': {
         'id': 'SLPM66509',
         'title': 'EA Sports Rugby \'06',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/8f579a5d-46c8-4146-8c86-24098cb74fc6.png',
+        'pic1': 'https://images.launchbox-app.com/r2_046cf1e1-eceb-4855-943b-fb6c1c824f1e.jpg',
         #'snd0':
     },
     'SLPM66836': {
@@ -4006,25 +4006,25 @@ games_ntsc_j = {
         'id': 'SLAJ25015',
         'title': 'Enter The Matrix',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a83a5230-7939-4355-9e12-c18acaee074e.png',
+        'pic1': 'https://images.launchbox-app.com/985c0aa7-2579-4789-a803-95fa820cb698.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uYM03qI0xWI',
     },
     'SLKA25032': {
         'id': 'SLKA25032',
         'title': 'Enter The Matrix',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a83a5230-7939-4355-9e12-c18acaee074e.png',
+        'pic1': 'https://images.launchbox-app.com/985c0aa7-2579-4789-a803-95fa820cb698.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uYM03qI0xWI',
     },
     'SLPS25254': {
         'id': 'SLPS25254',
         'title': 'Enter The Matrix',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a83a5230-7939-4355-9e12-c18acaee074e.png',
+        'pic1': 'https://images.launchbox-app.com/985c0aa7-2579-4789-a803-95fa820cb698.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uYM03qI0xWI',
     },
     'SLPS25352': {
         'id': 'SLPS25352',
@@ -4037,7 +4037,7 @@ games_ntsc_j = {
     'SLPM62041': {
         'id': 'SLPM62041',
         'title': 'ESPN National Hockey Night',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/27198ca7-4394-4842-9fc4-50edc12355d6.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -4061,9 +4061,9 @@ games_ntsc_j = {
     'SLPM65009': {
         'id': 'SLPM65009',
         'title': 'ESPN Winter X-Games Snowboarding',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/r2_2e5db380-2643-44b1-8092-92f8159dd1c7.jpg',
+        'pic0': 'https://images.launchbox-app.com/47455006-388e-465b-aaa4-c3fd6f43358a.png',
+        'pic1': 'https://images.launchbox-app.com/r2_50d7770e-42ab-45ad-b287-b7b7a6f64836.jpg',
         #'snd0':
     },
     'SLPM65072': {
@@ -4077,16 +4077,16 @@ games_ntsc_j = {
     'SLPM62084': {
         'id': 'SLPM62084',
         'title': 'ESPN X-Games Skateboarding',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/f751c6fe-a78e-41e7-8697-653e61de6403.jpg',
+        'pic0': 'https://images.launchbox-app.com/fc2b5d54-57ea-459d-98c1-f3d55c8d7d9b.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25001': {
         'id': 'SLPS25001',
         'title': 'Eternal Ring',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/b8c0aa99-0cc1-4431-a0cc-9c79c91a0d18.jpg',
+        'pic0': 'https://images.launchbox-app.com/a127cdc1-a0df-4fd3-b88d-09a068dcc5dd.png',
         #'pic1':
         #'snd0':
     },
@@ -4142,7 +4142,7 @@ games_ntsc_j = {
         'id': 'SLPM62214',
         'title': 'Everblue 2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/e966f4dd-438a-4d05-9e68-8c573ce559fc.png',
         #'pic1':
         #'snd0':
     },
@@ -4158,15 +4158,15 @@ games_ntsc_j = {
         'id': 'SLKA25015',
         'title': 'Evolution Skateboarding',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/ab0cae52-6552-4cc9-8b65-752c3ac941a7.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65213': {
         'id': 'SLPM65213',
         'title': 'Evolution Skateboarding',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_91d7daf6-87b0-42ba-bf30-7b84d2c9e11e.jpg',
+        'pic0': 'https://images.launchbox-app.com/ab0cae52-6552-4cc9-8b65-752c3ac941a7.png',
         #'pic1':
         #'snd0':
     },
@@ -4181,7 +4181,7 @@ games_ntsc_j = {
     'SLPM65231': {
         'id': 'SLPM65231',
         'title': 'Evolution Snowboarding',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/r2_0744e901-35a4-445e-92b3-c4d94587fea2.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -4293,8 +4293,8 @@ games_ntsc_j = {
     'SCPS15011': {
         'id': 'SCPS15011',
         'title': 'Extermination',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/74c07a67-f055-4c3b-8652-a48732b749f9.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_90ab7219-84eb-4430-a40d-beda2ea5ab1e.png',
         #'pic1':
         #'snd0':
     },
@@ -4358,7 +4358,7 @@ games_ntsc_j = {
         'id': 'SCKA20024',
         'title': 'EyeToy - Groove',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/43f4e21f-4c9c-4844-8773-a231f717f79d.png',
         #'pic1':
         #'snd0':
     },
@@ -4382,7 +4382,7 @@ games_ntsc_j = {
         'id': 'SCCS40017',
         'title': 'EyeToy - Play',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/d9476149-f854-45e0-8256-62beee5c7ada.png',
         #'pic1':
         #'snd0':
     },
@@ -4390,7 +4390,7 @@ games_ntsc_j = {
         'id': 'SCKA20017',
         'title': 'EyeToy - Play',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/d9476149-f854-45e0-8256-62beee5c7ada.png',
         #'pic1':
         #'snd0':
     },
@@ -4398,7 +4398,7 @@ games_ntsc_j = {
         'id': 'SCPS15070',
         'title': 'EyeToy - Play',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/d9476149-f854-45e0-8256-62beee5c7ada.png',
         #'pic1':
         #'snd0':
     },
@@ -4430,7 +4430,7 @@ games_ntsc_j = {
         'id': 'SCAJ20128',
         'title': 'EyeToy - Play 2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/7feb502b-70c2-4d3a-acad-ee87d9a9e76d.png',
         #'pic1':
         #'snd0':
     },
@@ -4438,7 +4438,7 @@ games_ntsc_j = {
         'id': 'SCKA20041',
         'title': 'EyeToy - Play 2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/7feb502b-70c2-4d3a-acad-ee87d9a9e76d.png',
         #'pic1':
         #'snd0':
     },
@@ -4446,7 +4446,7 @@ games_ntsc_j = {
         'id': 'SCPS15094',
         'title': 'EyeToy - Play 2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/7feb502b-70c2-4d3a-acad-ee87d9a9e76d.png',
         #'pic1':
         #'snd0':
     },
@@ -4509,8 +4509,8 @@ games_ntsc_j = {
     'SLPS20120': {
         'id': 'SLPS20120',
         'title': 'F1 2001',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/aa7174cd-8445-45d5-a5a9-a21f99151e02.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_10758a70-8d3e-4a77-88ab-a4a555b126d6.png',
         #'pic1':
         #'snd0':
     },
@@ -4518,40 +4518,40 @@ games_ntsc_j = {
         'id': 'SLPM64533',
         'title': 'F1 2002',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/05deadcc-9e01-4122-9576-acc4f48a9a20.png',
+        'pic1': 'https://images.launchbox-app.com/r2_c4a86c2a-de03-4756-80b9-518505f24aa8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PH_kIBV5lZQ',
     },
     'SLPS20199': {
         'id': 'SLPS20199',
         'title': 'F1 2002',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/05deadcc-9e01-4122-9576-acc4f48a9a20.png',
+        'pic1': 'https://images.launchbox-app.com/r2_c4a86c2a-de03-4756-80b9-518505f24aa8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PH_kIBV5lZQ',
     },
     'SLKA15019': {
         'id': 'SLKA15019',
         'title': 'F1 Career Challenge',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_b296076e-113a-4ef6-8f5b-7850a737dc7d.png',
+        'pic1': 'https://images.launchbox-app.com/r2_28d5e41f-5a79-4e0b-98b3-10bd5e7374d9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=EWufvy9Tfzk',
     },
     'SLPS20295': {
         'id': 'SLPS20295',
         'title': 'F1 Career Challenge',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_b296076e-113a-4ef6-8f5b-7850a737dc7d.png',
+        'pic1': 'https://images.launchbox-app.com/r2_28d5e41f-5a79-4e0b-98b3-10bd5e7374d9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=EWufvy9Tfzk',
     },
     'SLPS20044': {
         'id': 'SLPS20044',
         'title': 'F1 Championship Season 2000',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_9047c443-00a3-459f-bf8f-a13f816e374f.png',
+        'pic1': 'https://images.launchbox-app.com/r2_992a1979-05a7-4776-8f96-750ae0ef6905.jpg',
         #'snd0':
     },
     'SLPS20042': {
@@ -4566,9 +4566,9 @@ games_ntsc_j = {
         'id': 'SCPS55043',
         'title': 'Fatal Frame',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f975b7ef-7438-4955-b356-67fe009fc96a.png',
+        'pic1': 'https://images.launchbox-app.com/r2_fe1f77b5-847b-4b1e-8b34-236ed6b3f86d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2FgUx2P7I_A',
     },
     'SLPS25117': {
         'id': 'SLPS25117',
@@ -4717,8 +4717,8 @@ games_ntsc_j = {
     'SLPM67537': {
         'id': 'SLPM67537',
         'title': 'Fifa Soccer 2003',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_ec7af30b-620b-45ce-8bcd-5c919f169899.jpg',
+        'pic0': 'https://images.launchbox-app.com/a08ed741-dfbd-452e-b388-fb382626dd21.png',
         #'pic1':
         #'snd0':
     },
@@ -4733,7 +4733,7 @@ games_ntsc_j = {
     'SLKA25235': {
         'id': 'SLKA25235',
         'title': 'Fifa Street',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/r2_2a9995d1-12b8-4f8e-9d55-a16a62826f05.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -4758,16 +4758,16 @@ games_ntsc_j = {
         'id': 'SLKA25374',
         'title': 'Fifa Street 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/60731078-358a-4d3f-991b-443fd19028f9.png',
+        'pic1': 'https://images.launchbox-app.com/9475cc74-e13b-43d2-86ec-f3b4e82153cd.jpg',
         #'snd0':
     },
     'SLPM66443': {
         'id': 'SLPM66443',
         'title': 'Fifa Street 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/60731078-358a-4d3f-991b-443fd19028f9.png',
+        'pic1': 'https://images.launchbox-app.com/9475cc74-e13b-43d2-86ec-f3b4e82153cd.jpg',
         #'snd0':
     },
     'SLPM65527': {
@@ -4789,32 +4789,32 @@ games_ntsc_j = {
     'SLAJ25081': {
         'id': 'SLAJ25081',
         'title': 'Fifa World Cup Germany 2006',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_ec7af30b-620b-45ce-8bcd-5c919f169899.jpg',
+        'pic0': 'https://images.launchbox-app.com/a08ed741-dfbd-452e-b388-fb382626dd21.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66386': {
         'id': 'SLPM66386',
         'title': 'Fifa World Cup Germany 2006',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_ec7af30b-620b-45ce-8bcd-5c919f169899.jpg',
+        'pic0': 'https://images.launchbox-app.com/a08ed741-dfbd-452e-b388-fb382626dd21.png',
         #'pic1':
         #'snd0':
     },
     'SLPM67537': {
         'id': 'SLPM67537',
         'title': 'Fifa World Cup Germany 2006',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_ec7af30b-620b-45ce-8bcd-5c919f169899.jpg',
+        'pic0': 'https://images.launchbox-app.com/a08ed741-dfbd-452e-b388-fb382626dd21.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65587': {
         'id': 'SLPM65587',
         'title': 'Fight Night 2004',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_3200c1a3-4d89-44df-b52a-5a96696c5a28.jpg',
+        'pic0': 'https://images.launchbox-app.com/d17bc8af-a8d2-4627-a3a9-243d5ae37d06.png',
         #'pic1':
         #'snd0':
     },
@@ -4822,24 +4822,24 @@ games_ntsc_j = {
         'id': 'SLPM66072',
         'title': 'Fight Night Round',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/03316915-75a0-4732-9b00-3021b7bcd05c.png',
+        'pic1': 'https://images.launchbox-app.com/80e9fb52-69dd-40ab-b66c-e61a57ed457d.jpg',
         #'snd0':
     },
     'SLKA25242': {
         'id': 'SLKA25242',
         'title': 'Fight Night Round 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/03316915-75a0-4732-9b00-3021b7bcd05c.png',
+        'pic1': 'https://images.launchbox-app.com/80e9fb52-69dd-40ab-b66c-e61a57ed457d.jpg',
         #'snd0':
     },
     'SLPM66072': {
         'id': 'SLPM66072',
         'title': 'Fight Night Round 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/03316915-75a0-4732-9b00-3021b7bcd05c.png',
+        'pic1': 'https://images.launchbox-app.com/80e9fb52-69dd-40ab-b66c-e61a57ed457d.jpg',
         #'snd0':
     },
     'SLPM55035': {
@@ -4854,9 +4854,9 @@ games_ntsc_j = {
         'id': 'SLPS25200',
         'title': 'Final Fantasy XI',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f4cb4ba2-e6b6-4458-ab81-59854875b2f6.png',
+        'pic1': 'https://images.launchbox-app.com/5ab15c41-262b-4ed3-962a-658d56f00674.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=DllaeCST4Mg&list=PLG2sTRwTx8ZnnhTKBSAzVoqEZ-LgXdRNa&index=1',
     },
     'SLPS25160': {
         'id': 'SLPS25160',
@@ -4966,17 +4966,17 @@ games_ntsc_j = {
         'id': 'SLPM66082',
         'title': 'Fire Pro Wrestling Returns',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/824a7a6c-ee32-4a12-b7e0-ec3366e1b0a0.png',
+        'pic1': 'https://images.launchbox-app.com/r2_8c3d57c7-ba77-4fe9-ae59-ed05f43dbcbf.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GhzSEYLMWI0',
     },
     'SLPM66388': {
         'id': 'SLPM66388',
         'title': 'Fire Pro Wrestling Returns (Spike The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/824a7a6c-ee32-4a12-b7e0-ec3366e1b0a0.png',
+        'pic1': 'https://images.launchbox-app.com/r2_8c3d57c7-ba77-4fe9-ae59-ed05f43dbcbf.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GhzSEYLMWI0',
     },
     'SLPM62342': {
         'id': 'SLPM62342',
@@ -5078,9 +5078,9 @@ games_ntsc_j = {
         'id': 'SCPS15019',
         'title': 'Formula One 2001',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/4f534cb7-cca3-42b2-a0db-25a8f1cdca08.png',
+        'pic1': 'https://images.launchbox-app.com/r2_fcf8a9c7-8b14-42cf-8e94-1ba9f1380f3a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=M0gG2a-alpw',
     },
     'SCPS15032': {
         'id': 'SCPS15032',
@@ -5181,7 +5181,7 @@ games_ntsc_j = {
     'SLPM62505': {
         'id': 'SLPM62505',
         'title': 'Fukuhara Ai no Takkyu Icchokusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62505.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -5190,17 +5190,17 @@ games_ntsc_j = {
         'id': 'SLKA25368',
         'title': 'Full Spectrum Warrior - Ten Hammers',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9448108e-b344-494b-b485-1600080361b1.png',
+        'pic1': 'https://images.launchbox-app.com/r2_ee729afe-04d8-4e57-b603-811415c7079e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mZ81pCnPUFU',
     },
     'SLPM66427': {
         'id': 'SLPM66427',
         'title': 'Full Spectrum Warrior - Ten Hammers',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9448108e-b344-494b-b485-1600080361b1.png',
+        'pic1': 'https://images.launchbox-app.com/r2_ee729afe-04d8-4e57-b603-811415c7079e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mZ81pCnPUFU',
     },
     'SLPM66073': {
         'id': 'SLPM66073',
@@ -5397,7 +5397,7 @@ games_ntsc_j = {
     'SLPM55072': {
         'id': 'SLPM55072',
         'title': 'G1 Jockey 4 - 2008 + Winning Post 7 Max 08((Twin Pack) [2 DISCS]',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55072/SLPM-55072-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -6286,57 +6286,57 @@ games_ntsc_j = {
         'id': 'SCAJ30006',
         'title': 'Gran Turismo 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCCS60002': {
         'id': 'SCCS60002',
         'title': 'Gran Turismo 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCAJ30007': {
         'id': 'SCAJ30007',
         'title': 'Gran Turismo 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCKA30001': {
         'id': 'SCKA30001',
         'title': 'Gran Turismo 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCPS17001': {
         'id': 'SCPS17001',
         'title': 'Gran Turismo 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCAJ30008': {
         'id': 'SCAJ30008',
         'title': 'Gran Turismo 4 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCPS19252': {
         'id': 'SCPS19252',
         'title': 'Gran Turismo 4 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e9a064f7-4e28-49b1-b842-fbad640f384b.png',
+        'pic1': 'https://images.launchbox-app.com/9d54df1b-7e6b-4c59-9235-db5ee6786197.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6aK_H-64IfA&list=PL_9Tt48wI1KbjnaZS_0H3x9Msk-8TNK66&index=1',
     },
     'SCAJ20066': {
         'id': 'SCAJ20066',
@@ -6406,9 +6406,9 @@ games_ntsc_j = {
         'id': 'SLPM66851',
         'title': 'Grand Theft Auto - Liberty City Stories',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/84e8f0a8-4350-474e-91d9-8c477d4ff630.png',
+        'pic1': 'https://images.launchbox-app.com/8437583e-0fb0-46ca-b9b3-d073f4e4c02a.png',
+        'snd0': 'https://www.youtube.com/watch?v=aChfrnm9I5o&list=PLffQpMcmLcI9ZQycQbQsA-YI4w38tZwTd&index=1',
     },
     'SLPM55038': {
         'id': 'SLPM55038',
@@ -6422,9 +6422,9 @@ games_ntsc_j = {
         'id': 'SLPM65984',
         'title': 'Grand Theft Auto - San Andreas',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/c826b558-d917-44ee-bfdf-6fed1bc475d5.png',
+        'pic1': 'https://images.launchbox-app.com/ba975eec-3610-4b15-8096-25ac99fe544d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=W4VTq0sa9yg',
     },
     'SLPM66788': {
         'id': 'SLPM66788',
@@ -6590,17 +6590,17 @@ games_ntsc_j = {
         'id': 'SCAJ20096',
         'title': 'Guilty Gear Isuka',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/32cd76a3-de90-4a7c-891b-134b6a962e6d.png',
+        'pic1': 'https://images.launchbox-app.com/fa76d952-c7d6-45ed-93fa-4cce22d0cae8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ihy7kGcuX1M&list=PL1DC714F92AA78EDA&index=1',
     },
     'SLPM65644': {
         'id': 'SLPM65644',
         'title': 'Guilty Gear Isuka',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/32cd76a3-de90-4a7c-891b-134b6a962e6d.png',
+        'pic1': 'https://images.launchbox-app.com/fa76d952-c7d6-45ed-93fa-4cce22d0cae8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ihy7kGcuX1M&list=PL1DC714F92AA78EDA&index=1',
     },
     'SLPM64525': {
         'id': 'SLPM64525',
@@ -6614,17 +6614,17 @@ games_ntsc_j = {
         'id': 'SLPM66746',
         'title': 'Guilty Gear XX - Accent Core',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/90c905bb-9488-4285-8e01-e55b2ea98a11.png',
+        'pic1': 'https://images.timeextension.com/b0e7ecc369428/guilty-gear.large.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=48Z598z9eIU&list=PLELWXkflIIXEK9UXF-zibP8oTMTfoH7Y4&index=1',
     },
     'SLPM66965': {
         'id': 'SLPM66965',
         'title': 'Guilty Gear XX - Accent Core Plus',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0235514e-c0c1-4aca-b30a-f9afe3f16610.png',
+        'pic1': 'https://images.launchbox-app.com/b2196715-1a81-49a8-bfc2-1cc27c649c7a.png',
+        'snd0': 'https://www.youtube.com/watch?v=48Z598z9eIU&list=PLELWXkflIIXEK9UXF-zibP8oTMTfoH7Y4&index=1',
     },
     'SLPM66964': {
         'id': 'SLPM66964',
@@ -6758,8 +6758,8 @@ games_ntsc_j = {
         'id': 'SLKA25434',
         'title': 'Guitar Hero - Aerosmith',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_d4fc8ddc-f233-4c2a-9ffb-8a04313083ae.png',
+        'pic1': 'https://images.launchbox-app.com/r2_d8767581-4ac9-4372-8e1c-d7089afedbae.jpg',
         #'snd0':
     },
     'SLPS25840': {
@@ -6782,8 +6782,8 @@ games_ntsc_j = {
         'id': 'SLKA25363',
         'title': 'Guitar Hero III - Legend of Rock',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/c9b49005-a6ab-4e3a-b7ed-608fa4b42160.png',
+        'pic1': 'https://images.launchbox-app.com/b3abd2b2-66f2-4905-9419-18e68bdeb744.jpg',
         #'snd0':
     },
     'SLKA25414': {
@@ -6870,17 +6870,17 @@ games_ntsc_j = {
         'id': 'SLPS20033',
         'title': 'Gungriffon Blaze',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/2eb3dfc5-5023-40a3-bae2-3ad54a62fcaf.png',
+        'pic1': 'https://assetsio.gnwcdn.com/01b_oUwdlTm.jpg?width=1920&height=1920&fit=bounds&quality=80&format=jpg&auto=webp',
+        'snd0': 'https://www.youtube.com/watch?v=8qg0pnIq2Xc&list=PL75080C9FE9C4869B&index=1',
     },
     'SLPM74001': {
         'id': 'SLPM74001',
         'title': 'Gungriffon Blaze (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/2eb3dfc5-5023-40a3-bae2-3ad54a62fcaf.png',
+        'pic1': 'https://assetsio.gnwcdn.com/01b_oUwdlTm.jpg?width=1920&height=1920&fit=bounds&quality=80&format=jpg&auto=webp',
+        'snd0': 'https://www.youtube.com/watch?v=8qg0pnIq2Xc&list=PL75080C9FE9C4869B&index=1',
     },
     'SLPS25388': {
         'id': 'SLPS25388',
@@ -7046,33 +7046,33 @@ games_ntsc_j = {
         'id': 'SLKA15016',
         'title': 'Harry Potter - Quidditch World Cup',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b6e658c4-50ce-4a90-818e-4e2cc3cc7baa.png',
+        'pic1': 'https://images.launchbox-app.com/1a567ad7-1692-42c4-b5dd-c3ffcd4789ac.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xYHCDgm7yio',
     },
     'SLPM62408': {
         'id': 'SLPM62408',
         'title': 'Harry Potter - Quidditch World Cup',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b6e658c4-50ce-4a90-818e-4e2cc3cc7baa.png',
+        'pic1': 'https://images.launchbox-app.com/1a567ad7-1692-42c4-b5dd-c3ffcd4789ac.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xYHCDgm7yio',
     },
     'SLPM62241': {
         'id': 'SLPM62241',
         'title': 'Harry Potter and the Chamber of Secrets',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9576bd6d-05d0-4050-95df-916ef7534a28.png',
+        'pic1': 'https://images.launchbox-app.com/8f4e5017-21c1-41a3-9b13-53456b60fda9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sIbLgc1kwrk',
     },
     'SLPM64528': {
         'id': 'SLPM64528',
         'title': 'Harry Potter and the Chamber of Secrets',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9576bd6d-05d0-4050-95df-916ef7534a28.png',
+        'pic1': 'https://images.launchbox-app.com/8f4e5017-21c1-41a3-9b13-53456b60fda9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sIbLgc1kwrk',
     },
     'SLAJ25017': {
         'id': 'SLAJ25017',
@@ -7086,9 +7086,9 @@ games_ntsc_j = {
         'id': 'SLKA25172',
         'title': 'Harry Potter and the Prisoner of Azkaban',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/fe29de82-6b1e-4ede-9162-33382d650025.png',
+        'pic1': 'https://images.launchbox-app.com/801eb342-1f00-471a-8356-1238c90a9124.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xYNducoZxBw',
     },
     'SLPM65612': {
         'id': 'SLPM65612',
@@ -7118,9 +7118,9 @@ games_ntsc_j = {
         'id': 'SLKA25003',
         'title': 'Herdy Gerdy',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/fcd40679-60b1-46db-aa50-d8a2085673e8.png',
+        'pic1': 'https://images.launchbox-app.com/b9ec5799-a430-4aa5-8eed-b13239e632e3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=3rKaES38c8w',
     },
     'SLPM62122': {
         'id': 'SLPM62122',
@@ -7134,7 +7134,7 @@ games_ntsc_j = {
         'id': 'SLPM62190',
         'title': 'High Heat - Major League Baseball 2003',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/872b0930-e8ba-4e59-9ebf-2963b038c6fc.png',
         #'pic1':
         #'snd0':
     },
@@ -7142,7 +7142,7 @@ games_ntsc_j = {
         'id': 'SLPM64535',
         'title': 'High Heat - Major League Baseball 2003',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/872b0930-e8ba-4e59-9ebf-2963b038c6fc.png',
         #'pic1':
         #'snd0':
     },
@@ -7406,17 +7406,17 @@ games_ntsc_j = {
         'id': 'SLKA25218',
         'title': 'Hitman - Contracts',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/255c207c-22e3-45d5-be91-e1509c8d286d.png',
+        'pic1': 'https://images.launchbox-app.com/r2_658c3a64-cea2-4d92-b129-ef491af0b6ba.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ca2193gXl7k',
     },
     'SLPS25406': {
         'id': 'SLPS25406',
         'title': 'Hitman - Contracts',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/255c207c-22e3-45d5-be91-e1509c8d286d.png',
+        'pic1': 'https://images.launchbox-app.com/r2_658c3a64-cea2-4d92-b129-ef491af0b6ba.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ca2193gXl7k',
     },
     'SLKA25055': {
         'id': 'SLKA25055',
@@ -7518,9 +7518,9 @@ games_ntsc_j = {
         'id': 'SLPS25272',
         'title': 'Hulk',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/4cf53330-6d9f-4997-8a35-235540d061de.png',
+        'pic1': 'https://images.launchbox-app.com/9c478d2a-1078-468e-92eb-3db7b0da800a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=9ddUish_ffg',
     },
     'SLPM65496': {
         'id': 'SLPM65496',
@@ -7582,17 +7582,17 @@ games_ntsc_j = {
         'id': 'SCCS40005',
         'title': 'Ico',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SCPS56001': {
         'id': 'SCPS56001',
         'title': 'Ico',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SCPS25183': {
         'id': 'SCPS25183',
@@ -7629,7 +7629,7 @@ games_ntsc_j = {
     'SLPS25628': {
         'id': 'SLPS25628',
         'title': 'IGPX - Immortal Grand Prix',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/1be986bb-fde3-4787-8ac0-affeaee54fd5.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -7941,7 +7941,7 @@ games_ntsc_j = {
     'SLKA25349': {
         'id': 'SLKA25349',
         'title': 'Jacked',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25349.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -8310,8 +8310,8 @@ games_ntsc_j = {
         'id': 'SLPM66931',
         'title': 'Juiced 2 - Hot Import Nights',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/db07c429-f34e-4d6e-883c-fa2a87611605.png',
+        'pic1': 'https://images.launchbox-app.com/8ba667ee-09c8-405b-882a-a67cc90e8ec3.png',
         #'snd0':
     },
     'SLPM65859': {
@@ -8798,33 +8798,33 @@ games_ntsc_j = {
         'id': 'SLAJ25057',
         'title': 'Kessen III',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/60bd043e-c397-4964-9008-8ab597967880.png',
+        'pic1': 'https://images.launchbox-app.com/71a054e2-1692-46e0-b346-ed93c3945781.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GJbbCn-N1Ho',
     },
     'SLPM65781': {
         'id': 'SLPM65781',
         'title': 'Kessen III',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/60bd043e-c397-4964-9008-8ab597967880.png',
+        'pic1': 'https://images.launchbox-app.com/71a054e2-1692-46e0-b346-ed93c3945781.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GJbbCn-N1Ho',
     },
     'SLPM74223': {
         'id': 'SLPM74223',
         'title': 'Kessen III (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/60bd043e-c397-4964-9008-8ab597967880.png',
+        'pic1': 'https://images.launchbox-app.com/71a054e2-1692-46e0-b346-ed93c3945781.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GJbbCn-N1Ho',
     },
     'SLPM74231': {
         'id': 'SLPM74231',
         'title': 'Kessen III (Playstation 2 The Best Reprint)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/60bd043e-c397-4964-9008-8ab597967880.png',
+        'pic1': 'https://images.launchbox-app.com/71a054e2-1692-46e0-b346-ed93c3945781.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GJbbCn-N1Ho',
     },
     'SLPM65780': {
         'id': 'SLPM65780',
@@ -9310,17 +9310,17 @@ games_ntsc_j = {
         'id': 'SCAJ20164',
         'title': 'Kingdom Hearts II',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/c2ce3796-2195-4efb-91ba-203ca6c05bc7.png',
+        'pic1': 'https://images.launchbox-app.com/4b606605-018e-4b81-b408-c7162f0ee49e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gUQuBBBzx-I',
     },
     'SLPM55019': {
         'id': 'SLPM55019',
         'title': 'Kingdom Hearts II',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/c2ce3796-2195-4efb-91ba-203ca6c05bc7.png',
+        'pic1': 'https://images.launchbox-app.com/4b606605-018e-4b81-b408-c7162f0ee49e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gUQuBBBzx-I',
     },
     'SLPM66233': {
         'id': 'SLPM66233',
@@ -9414,16 +9414,16 @@ games_ntsc_j = {
         'id': 'SLPS20095',
         'title': 'Knockout Kings 2001',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/5c48f0ff-1808-4044-b831-291ed3a43faf.png',
+        'pic1': 'https://images.launchbox-app.com/e037e269-7203-4a83-8a95-10cfca0e2120.jpg',
         #'snd0':
     },
     'SLPS20191': {
         'id': 'SLPS20191',
         'title': 'Knockout Kings 2002',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/25a2bde2-5252-46a5-9103-78f0fb262ef9.png',
+        'pic1': 'https://images.launchbox-app.com/93fe071c-18f1-4d81-b4e9-73b724a1e8ad.jpg',
         #'snd0':
     },
     'SLPM66583': {
@@ -9726,9 +9726,9 @@ games_ntsc_j = {
         'id': 'SLKA25073',
         'title': 'Lara Croft - Tomb Raider - The Angel of Darkness',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/fda39652-29a5-422c-b01e-57ed519c3369.png',
+        'pic1': 'https://images.launchbox-app.com/ed366ab3-dbec-4cca-9fe7-36cc82d8e588.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5HN4HgcrqBw&list=PL56EB04D46F50F36E&index=1',
     },
     'SCPM64514': {
         'id': 'SCPM64514',
@@ -9854,8 +9854,8 @@ games_ntsc_j = {
         'id': 'SLPM66204',
         'title': 'Madden NFL\'06',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/f649d099-7dd3-4b3c-bed7-7fa540d02288.png',
+        'pic1': 'https://images.launchbox-app.com/e3392f04-6f7b-4ac2-85ea-76fe9b3f6865.jpg',
         #'snd0':
     },
     'SLPM66600': {
@@ -9863,7 +9863,7 @@ games_ntsc_j = {
         'title': 'Madden NFL\'07',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/617862d6-ed30-4890-8bc7-5a4ed44cc06f.png',
         #'snd0':
     },
     'SLPS20065': {
@@ -10118,7 +10118,7 @@ games_ntsc_j = {
         'id': 'SLPM66451',
         'title': 'Major League Baseball 2K6',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/767c0c76-387e-4da9-897c-bfa647b9a54b.png',
         #'pic1':
         #'snd0':
     },
@@ -10134,7 +10134,7 @@ games_ntsc_j = {
         'id': 'SLPM55109',
         'title': 'Major League Baseball 2K8',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/4e112a79-94c6-4f9d-afe2-85459acedf9e.png',
         #'pic1':
         #'snd0':
     },
@@ -10142,7 +10142,7 @@ games_ntsc_j = {
         'id': 'SLPS25930',
         'title': 'Major League Baseball 2K9',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/b66e6129-8216-4111-ad81-4be474d5cf52.png',
         #'pic1':
         #'snd0':
     },
@@ -10150,65 +10150,65 @@ games_ntsc_j = {
         'id': 'SCAJ10001',
         'title': 'Makai Senki Disgaea',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SLKA25048': {
         'id': 'SLKA25048',
         'title': 'Makai Senki Disgaea',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SLPS20251': {
         'id': 'SLPS20251',
         'title': 'Makai Senki Disgaea',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SLPS20250': {
         'id': 'SLPS20250',
         'title': 'Makai Senki Disgaea (Limited Edition)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SLPS73103': {
         'id': 'SLPS73103',
         'title': 'Makai Senki Disgaea (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/6abfbded-b7e7-455d-a079-8fc69981032c.png',
+        'pic1': 'https://images.launchbox-app.com/0bbc4a6e-0880-4372-934a-66749f6d65b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GGI227erV_s&list=PL9F401D088DD1B19C&index=1',
     },
     'SLPS25608': {
         'id': 'SLPS25608',
         'title': 'Makai Senki Disgaea 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/551d740f-46bb-4442-a336-06bc13d9b283.png',
+        'pic1': 'https://images.launchbox-app.com/348a0295-4fd5-4734-9024-c44b3c593e38.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nW9US4zCBeg&list=PLF4_jdwmJSA06zc5v50LK_yIt24S5QqW7&index=1',
     },
     'SLPS25607': {
         'id': 'SLPS25607',
         'title': 'Makai Senki Disgaea 2 (Limited Edition)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/551d740f-46bb-4442-a336-06bc13d9b283.png',
+        'pic1': 'https://images.launchbox-app.com/348a0295-4fd5-4734-9024-c44b3c593e38.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nW9US4zCBeg&list=PLF4_jdwmJSA06zc5v50LK_yIt24S5QqW7&index=1',
     },
     'SLPS73254': {
         'id': 'SLPS73254',
         'title': 'Makai Senki Disgaea 2 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/551d740f-46bb-4442-a336-06bc13d9b283.png',
+        'pic1': 'https://images.launchbox-app.com/348a0295-4fd5-4734-9024-c44b3c593e38.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nW9US4zCBeg&list=PLF4_jdwmJSA06zc5v50LK_yIt24S5QqW7&index=1',
     },
     'SLPS20061': {
         'id': 'SLPS20061',
@@ -10270,9 +10270,9 @@ games_ntsc_j = {
         'id': 'SLKA25311',
         'title': 'Marvel Nemesis - Rise of the Imperfects',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/cf645318-777c-4d20-87e9-72ff2803ce6f.png',
+        'pic1': 'https://images.launchbox-app.com/1e47d892-f49c-4ad7-bab6-bbd8545fef7c.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=CmLAvVgRpt0',
     },
     'SLPM64504': {
         'id': 'SLPM64504',
@@ -10286,33 +10286,33 @@ games_ntsc_j = {
         'id': 'SLPM65168',
         'title': 'Medal of Honor - Frontline',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a35fcb68-eb30-4bca-8929-c2465871703c.png',
+        'pic1': 'https://images.launchbox-app.com/be881212-a635-45eb-8d34-73e20a6ea2a3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=YDb618RaBmo',
     },
     'SLPM67525': {
         'id': 'SLPM67525',
         'title': 'Medal of Honor - Frontline',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a35fcb68-eb30-4bca-8929-c2465871703c.png',
+        'pic1': 'https://images.launchbox-app.com/be881212-a635-45eb-8d34-73e20a6ea2a3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=YDb618RaBmo',
     },
     'SLAJ25095': {
         'id': 'SLAJ25095',
         'title': 'Medal of Honor - Vanguard',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f5d521db-9cfe-4709-ac7b-1cd5c79ca2c4.png',
+        'pic1': 'https://images.launchbox-app.com/e1532809-63a4-4c7b-833d-d8276a1b7337.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5BIsMH0Xmec',
     },
     'SLPM66752': {
         'id': 'SLPM66752',
         'title': 'Medal of Honor - Vanguard',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f5d521db-9cfe-4709-ac7b-1cd5c79ca2c4.png',
+        'pic1': 'https://images.launchbox-app.com/e1532809-63a4-4c7b-833d-d8276a1b7337.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5BIsMH0Xmec',
     },
     'SLPM55076': {
         'id': 'SLPM55076',
@@ -10358,7 +10358,7 @@ games_ntsc_j = {
         'id': 'SLPM67533',
         'title': 'Men in Black II - Alien Escape',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/ef644ab2-bf3f-40f3-a5d8-6ca3e91dab2b.png',
         #'pic1':
         #'snd0':
     },
@@ -10366,9 +10366,9 @@ games_ntsc_j = {
         'id': 'SLPM55110',
         'title': 'Mercenaries 2 - World in Flames',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/e0d757e6-273c-4d0f-b6ba-1390d01531b7.png',
+        'pic1': 'https://images.launchbox-app.com/88516dbf-5900-46a8-898a-f02608400ad1.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=C3h2CO9-KLs&list=PLLRK3yfA89D7K_gLYjYMotwC4OlimwNJg&index=1',
     },
     'SLPM55230': {
         'id': 'SLPM55230',
@@ -10390,33 +10390,33 @@ games_ntsc_j = {
         'id': 'SLPM67515',
         'title': 'Metal Gear Solid 2 - Sons of Liberty',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/df7897e2-acff-4d9f-a526-3157531d1150.png',
+        'pic1': 'https://images.launchbox-app.com/ef03cb91-9df2-48fe-9e0e-bf9e68bd74ba.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jmZsY344Sr8&list=PL3-Zr0Ym0Fgz1DnslyLMORmuulDTJavDV&index=2',
     },
     'SLKA25471': {
         'id': 'SLKA25471',
         'title': 'Metal Gear Solid 2 - Sons of Liberty (Big Hit Series)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/df7897e2-acff-4d9f-a526-3157531d1150.png',
+        'pic1': 'https://images.launchbox-app.com/ef03cb91-9df2-48fe-9e0e-bf9e68bd74ba.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jmZsY344Sr8&list=PL3-Zr0Ym0Fgz1DnslyLMORmuulDTJavDV&index=2',
     },
     'SLKA35001': {
         'id': 'SLKA35001',
         'title': 'Metal Gear Solid 2 - Substance',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ff45c599-2ef1-4c92-b73a-cc3dca7e0409.png',
+        'pic1': 'https://images.launchbox-app.com/4c4d519e-a169-4c85-9826-64617b016d50.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jmZsY344Sr8&list=PL3-Zr0Ym0Fgz1DnslyLMORmuulDTJavDV&index=2',
     },
     'SLPM67002': {
         'id': 'SLPM67002',
         'title': 'Metal Gear Solid 2 - Substance',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ff45c599-2ef1-4c92-b73a-cc3dca7e0409.png',
+        'pic1': 'https://images.launchbox-app.com/4c4d519e-a169-4c85-9826-64617b016d50.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jmZsY344Sr8&list=PL3-Zr0Ym0Fgz1DnslyLMORmuulDTJavDV&index=2',
     },
     'SLPM67008': {
         'id': 'SLPM67008',
@@ -10430,9 +10430,9 @@ games_ntsc_j = {
         'id': 'SLPM74901',
         'title': 'Metal Gear Solid 2 - Substance (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ff45c599-2ef1-4c92-b73a-cc3dca7e0409.png',
+        'pic1': 'https://images.launchbox-app.com/4c4d519e-a169-4c85-9826-64617b016d50.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jmZsY344Sr8&list=PL3-Zr0Ym0Fgz1DnslyLMORmuulDTJavDV&index=2',
     },
     'SLPS25253': {
         'id': 'SLPS25253',
@@ -10541,24 +10541,24 @@ games_ntsc_j = {
     'SCKA20071': {
         'id': 'SCKA20071',
         'title': 'MLB \'06 The Show',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_6e913b71-63a4-4608-ad16-d872b72b0f05.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_5f63c75f-4050-40b8-9934-1c216b04b538.png',
         #'pic1':
         #'snd0':
     },
     'SCKA20091': {
         'id': 'SCKA20091',
         'title': 'MLB \'07 The Show',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_9d8c3a0b-a2d1-4fb0-bd77-cdae029f4d2e.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_fdcea30c-49e5-4e94-9f69-964704e23853.png',
         #'pic1':
         #'snd0':
     },
     'SCKA20140': {
         'id': 'SCKA20140',
         'title': 'MLB \'10 The Show',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_85e63a84-d6ff-4f60-9ff9-e68a1dadbbdc.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_532c0457-b7fa-4759-911f-1983ff5b7cf2.png',
         #'pic1':
         #'snd0':
     },
@@ -10567,7 +10567,7 @@ games_ntsc_j = {
         'title': 'MLB \'11 The Show',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_a71260a2-2a81-4361-9592-3dcdf3805fd5.jpg',
         #'snd0':
     },
     'SCPS15051': {
@@ -10582,15 +10582,15 @@ games_ntsc_j = {
         'id': 'SCPS15068',
         'title': 'MLB 2004',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/86e6c73f-6723-4ad3-96ce-1296c02ca9d7.png',
+        'pic1': 'https://images.launchbox-app.com/ffcbfb93-aa4d-423d-a5b4-9fc1b2c104c7.jpg',
         #'snd0':
     },
     'SLKA25132': {
         'id': 'SLKA25132',
         'title': 'Mobile Suit Gundam - Encounters in Space',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/bd7f2c59-8617-4e03-b896-9df52a0797cd.png',
         #'pic1':
         #'snd0':
     },
@@ -10757,8 +10757,8 @@ games_ntsc_j = {
     'SCAJ20151': {
         'id': 'SCAJ20151',
         'title': 'MotoGP 4',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/60e4e6db-0197-4ed4-8c2e-bae736ddbd61.jpg',
+        'pic0': 'https://images.launchbox-app.com/0ebe171a-702c-43f4-8111-712dc966f605.png',
         #'pic1':
         #'snd0':
     },
@@ -10966,9 +10966,9 @@ games_ntsc_j = {
         'id': 'SLKA25282',
         'title': 'MX vs. ATV Unleashed',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/4197b25e-33b6-47ae-9f67-15eb09072030.png',
+        'pic1': 'https://images.launchbox-app.com/560e56d7-699c-4183-beee-b5ab5c4abb9d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=s2fxx01gPtA',
     },
     'SLPS25615': {
         'id': 'SLPS25615',
@@ -10990,9 +10990,9 @@ games_ntsc_j = {
         'id': 'SLPS25231',
         'title': 'Myst III - Exile',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/1390992a-0670-4a94-ab04-227907e89f08.png',
+        'pic1': 'https://images.launchbox-app.com/a298a5ca-5ed3-4c0c-b084-ef67b1d145d9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gQa1UuEgL6c',
     },
     'SCKA20055': {
         'id': 'SCKA20055',
@@ -11118,15 +11118,15 @@ games_ntsc_j = {
         'id': 'SLPM65135',
         'title': 'NBA 2K2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/63963974-159c-420d-9edb-97f6d5296d3d.png',
+        'pic1': 'https://images.launchbox-app.com/8b4f0e66-3fa7-4284-9c1a-cdca33152e26.jpg',
         #'snd0':
     },
     'SLAJ25007': {
         'id': 'SLAJ25007',
         'title': 'NBA 2K3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/d2220c55-ba73-42af-b44c-80645621f9d7.png',
         #'pic1':
         #'snd0':
     },
@@ -11134,7 +11134,7 @@ games_ntsc_j = {
         'id': 'SLPM65269',
         'title': 'NBA 2K3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/d2220c55-ba73-42af-b44c-80645621f9d7.png',
         #'pic1':
         #'snd0':
     },
@@ -11142,7 +11142,7 @@ games_ntsc_j = {
         'id': 'SLKA25315',
         'title': 'NBA Live \'06',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/9f606536-66fb-4447-8b7a-c2eaf1175136.png',
         #'pic1':
         #'snd0':
     },
@@ -11150,7 +11150,7 @@ games_ntsc_j = {
         'id': 'SLPM66171',
         'title': 'NBA Live \'06',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/9f606536-66fb-4447-8b7a-c2eaf1175136.png',
         #'pic1':
         #'snd0':
     },
@@ -11166,7 +11166,7 @@ games_ntsc_j = {
         'id': 'SLAJ25087',
         'title': 'NBA Live \'07',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/1bb79652-7da2-4fd3-98e4-4404e29138e1.png',
         #'pic1':
         #'snd0':
     },
@@ -11182,7 +11182,7 @@ games_ntsc_j = {
         'id': 'SLPM66589',
         'title': 'NBA Live \'07',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/1bb79652-7da2-4fd3-98e4-4404e29138e1.png',
         #'pic1':
         #'snd0':
     },
@@ -11198,7 +11198,7 @@ games_ntsc_j = {
         'id': 'SLAJ25099',
         'title': 'NBA Live \'08',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/6d4a245a-0582-4085-b9cf-ed2056100a89.png',
         #'pic1':
         #'snd0':
     },
@@ -11206,7 +11206,7 @@ games_ntsc_j = {
         'id': 'SLPM66884',
         'title': 'NBA Live \'08',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/6d4a245a-0582-4085-b9cf-ed2056100a89.png',
         #'pic1':
         #'snd0':
     },
@@ -11222,15 +11222,15 @@ games_ntsc_j = {
         'id': 'SLPM55097',
         'title': 'NBA Live \'09',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/22c76ac8-4721-4060-a1ae-2d8b17b5d549.png',
         #'pic1':
         #'snd0':
     },
     'SLPS20073': {
         'id': 'SLPS20073',
         'title': 'NBA Live 2001',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/1a9a8d78-2cbf-4d9c-8307-230821a224c5.jpg',
+        'pic0': 'https://images.launchbox-app.com/7dea47f7-d0ab-42fb-af34-7eaa70797f3f.png',
         #'pic1':
         #'snd0':
     },
@@ -11238,7 +11238,7 @@ games_ntsc_j = {
         'id': 'SLPS20159',
         'title': 'NBA Live 2002',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/2584dcc1-6401-438e-9725-11715ccef8f1.png',
         #'pic1':
         #'snd0':
     },
@@ -11246,7 +11246,7 @@ games_ntsc_j = {
         'id': 'SLPM67541',
         'title': 'NBA Live 2003',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/eca6f635-3b2f-4089-b581-a00af4870161.png',
         #'pic1':
         #'snd0':
     },
@@ -11254,7 +11254,7 @@ games_ntsc_j = {
         'id': 'SLPS25168',
         'title': 'NBA Live 2003',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/eca6f635-3b2f-4089-b581-a00af4870161.png',
         #'pic1':
         #'snd0':
     },
@@ -11270,7 +11270,7 @@ games_ntsc_j = {
         'id': 'SLKA25086',
         'title': 'NBA Live 2004',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/34c2632c-34a2-4a86-acee-00c8f62600c3.png',
         #'pic1':
         #'snd0':
     },
@@ -11278,7 +11278,7 @@ games_ntsc_j = {
         'id': 'SLPS25297',
         'title': 'NBA Live 2004',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/34c2632c-34a2-4a86-acee-00c8f62600c3.png',
         #'pic1':
         #'snd0':
     },
@@ -11294,16 +11294,16 @@ games_ntsc_j = {
         'id': 'SLKA25110',
         'title': 'NBA Live 2005',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/94c878a7-9017-4a71-8cc2-b6ef3b632de9.png',
+        'pic1': 'https://images.launchbox-app.com/37b51db3-7d99-42a2-8a45-87f6e5796eca.jpg',
         #'snd0':
     },
     'SLPM65787': {
         'id': 'SLPM65787',
         'title': 'NBA Live 2005',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/94c878a7-9017-4a71-8cc2-b6ef3b632de9.png',
+        'pic1': 'https://images.launchbox-app.com/37b51db3-7d99-42a2-8a45-87f6e5796eca.jpg',
         #'snd0':
     },
     'SLKA25395': {
@@ -11327,7 +11327,7 @@ games_ntsc_j = {
         'title': 'NBA Starting Five',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_ae91b254-a281-486f-b6a0-f49cc203e08f.jpg',
         #'snd0':
     },
     'SLPM65767': {
@@ -11343,7 +11343,7 @@ games_ntsc_j = {
         'title': 'NBA Street Vol.2',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/ec467463-bff9-4e95-a29e-75baa0c5ae6f.jpg',
         #'snd0':
     },
     'SLPS25239': {
@@ -11351,7 +11351,7 @@ games_ntsc_j = {
         'title': 'NBA Street Vol.2',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/ec467463-bff9-4e95-a29e-75baa0c5ae6f.jpg',
         #'snd0':
     },
     'SLPM65649': {
@@ -11365,9 +11365,9 @@ games_ntsc_j = {
     'SLAJ25059': {
         'id': 'SLAJ25059',
         'title': 'NBA Street V3',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/44a7b47d-9401-4c63-874b-55de0d0b18f1.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/120c8a18-c3d6-4122-884e-fce4935a8eb5.jpg',
         #'snd0':
     },
     'SLKA25134': {
@@ -11375,55 +11375,55 @@ games_ntsc_j = {
         'title': 'NBA Street V3',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/120c8a18-c3d6-4122-884e-fce4935a8eb5.jpg',
         #'snd0':
     },
     'SLPM66021': {
         'id': 'SLPM66021',
         'title': 'NBA Street V3',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/44a7b47d-9401-4c63-874b-55de0d0b18f1.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/120c8a18-c3d6-4122-884e-fce4935a8eb5.jpg',
         #'snd0':
     },
     'SLPM65181': {
         'id': 'SLPM65181',
         'title': 'Need for Speed - Hot Pursuit 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/76f60b20-5215-4ad9-a4ad-05c2a629ffa1.png',
+        'pic1': 'https://images.launchbox-app.com/17ed686d-fc1e-41c7-8017-c74414be623d.jpg',
         #'snd0':
     },
     'SLPM67527': {
         'id': 'SLPM67527',
         'title': 'Need for Speed - Hot Pursuit 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/76f60b20-5215-4ad9-a4ad-05c2a629ffa1.png',
+        'pic1': 'https://images.launchbox-app.com/17ed686d-fc1e-41c7-8017-c74414be623d.jpg',
         #'snd0':
     },
     'SLKA25334': {
         'id': 'SLKA25334',
         'title': 'Need for Speed - Most Wanted',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/d23068cb-b361-4fac-9efa-c05b1fafb64c.png',
+        'pic0': 'https://images.launchbox-app.com/06e64532-a58c-4dc3-9b17-829248ed30ff.png',
+        'pic1': 'https://images.launchbox-app.com/68a49ded-c919-487d-ba1d-4cab37ffcb4c.jpg',
         #'snd0':
     },
     'SLPM66232': {
         'id': 'SLPM66232',
         'title': 'Need for Speed - Most Wanted',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/06e64532-a58c-4dc3-9b17-829248ed30ff.png',
+        'pic1': 'https://images.launchbox-app.com/68a49ded-c919-487d-ba1d-4cab37ffcb4c.jpg',
         #'snd0':
     },
     'SLAJ25075': {
         'id': 'SLAJ25075',
         'title': 'Need for Speed - Most Wanted (Black Edition)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_5d51a4cb-6cc0-47fa-b58c-118e66235b56.png',
+        'pic1': 'https://images.launchbox-app.com/e9859ef2-ad8d-42cb-b9e9-74908dcc6259.jpg',
         #'snd0':
     },
     'SLPM55003': {
@@ -11462,8 +11462,8 @@ games_ntsc_j = {
         'id': 'SLPM55117',
         'title': 'Need for Speed - Undercover',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/6db37f1c-a8ae-40ff-8634-df4ae099a9b9.png',
+        'pic1': 'https://images.launchbox-app.com/ecdc9026-6949-4e74-9c8f-0f3a9f88c2e5.jpg',
         #'snd0':
     },
     'SLPM55244': {
@@ -11478,24 +11478,24 @@ games_ntsc_j = {
         'id': 'SLKA25192',
         'title': 'Need for Speed - Underground (Big Hit Series)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/574a23d2-d382-459b-9ba5-9b653a2a9ee0.png',
+        'pic1': 'https://images.launchbox-app.com/5e52e176-ce9d-43f9-9417-be6a76caecfd.jpg',
         #'snd0':
     },
     'SLKA25241': {
         'id': 'SLKA25241',
         'title': 'Need for Speed - Underground 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/b60dfa15-7b90-4eb4-9067-fb8608a2b023.png',
+        'pic1': 'https://images.launchbox-app.com/r2_540549c7-2760-413b-94c0-31a2fe7e730a.jpg',
         #'snd0':
     },
     'SLPM65766': {
         'id': 'SLPM65766',
         'title': 'Need for Speed - Underground 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/b60dfa15-7b90-4eb4-9067-fb8608a2b023.png',
+        'pic1': 'https://images.launchbox-app.com/r2_540549c7-2760-413b-94c0-31a2fe7e730a.jpg',
         #'snd0':
     },
     'SLPM66051': {
@@ -11598,7 +11598,7 @@ games_ntsc_j = {
         'id': 'SLPM65111',
         'title': 'NFL 2K2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/0b014b4c-07ba-48e6-9fa4-77caaa43ffa0.png',
         #'pic1':
         #'snd0':
     },
@@ -11606,7 +11606,7 @@ games_ntsc_j = {
         'id': 'SLPM65224',
         'title': 'NFL 2K3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/5d3015c2-2ae3-435f-bdee-4ecb8c623211.png',
         #'pic1':
         #'snd0':
     },
@@ -11623,14 +11623,14 @@ games_ntsc_j = {
         'title': 'NHL 2002',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/22309a3e-1025-46ac-b7b7-21f339ba7399.jpg',
         #'snd0':
     },
     'SLPM67530': {
         'id': 'SLPM67530',
         'title': 'NHL 2003',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/30d1c125-a12e-4076-9ab4-f1a01219bfa9.png',
         #'pic1':
         #'snd0':
     },
@@ -11934,9 +11934,9 @@ games_ntsc_j = {
         'id': 'SLPM67507',
         'title': 'Onimusha Wsrlords',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_0a10732f-cc64-4539-be6b-b95ebf11a78f.png',
+        'pic1': 'https://images.launchbox-app.com/432ead06-bd5b-4e78-89f3-55e325b089e6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uWdZ6rC0avU',
     },
     'SLPM65586': {
         'id': 'SLPM65586',
@@ -12134,9 +12134,9 @@ games_ntsc_j = {
         'id': 'SLKA25377',
         'title': 'OutRun 2006 - Coast 2 Coast',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//a166dd56-301f-4f01-b666-a41a0e5735f3.png',
+        'pic1': 'https://images.launchbox-app.com//d20eaa7d-4a6e-4424-a534-4979cb5dd88e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=kTObxt5iFYA&list=PL_BhbJAAueZRGIUQiJttJc7Sl7OjThLIP&index=1',
     },
     'SLPM65271': {
         'id': 'SLPM65271',
@@ -12166,9 +12166,9 @@ games_ntsc_j = {
         'id': 'SCPS55038',
         'title': 'Pac-Man World 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a84408b1-c4ad-4c3f-869e-3fa19cecfa57.png',
+        'pic1': 'https://images.launchbox-app.com/7b678214-dc5f-4b6e-8a46-c816442a8b06.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=kfNI59iG_6E',
     },
     'SLPS25574': {
         'id': 'SLPS25574',
@@ -12205,7 +12205,7 @@ games_ntsc_j = {
     'SLPS20487': {
         'id': 'SLPS20487',
         'title': 'Pachi Slot King! - Kagaku Ninja Tai Gatchaman',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20487/SLPS-20487-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -12493,8 +12493,8 @@ games_ntsc_j = {
     'SLPM66663': {
         'id': 'SLPM66663',
         'title': 'Phantasy Star Universe - Ambition of the Illuminus',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/ea0dfbb0-f82a-4dc0-a912-60361ce8b346.jpg',
+        'pic0': 'https://images.launchbox-app.com/794df931-f927-46f2-a74c-fa85cd054622.png',
         #'pic1':
         #'snd0':
     },
@@ -12502,8 +12502,8 @@ games_ntsc_j = {
         'id': 'SLPS20345',
         'title': 'Phantom Brave',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/4c17237d-8f86-44c7-aae1-d2892e890bcd.png',
+        'pic1': 'https://images.launchbox-app.com/45a84f61-88d3-4c4c-a710-3d06ae1f7410.jpg',
         #'snd0':
     },
     'SLPS20344': {
@@ -12846,9 +12846,9 @@ games_ntsc_j = {
         'id': 'SLKA25120',
         'title': 'Prince of Persia - The Sands of Time',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/239e5191-6e3a-447e-b6a7-962b59ce729c.png',
+        'pic1': 'https://images.launchbox-app.com/d5836c2a-4845-4766-9b33-b9d16105b281.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jYPh-T8S35g&list=PL6649E8FCE8340113&index=1',
     },
     'SLPM62025': {
         'id': 'SLPM62025',
@@ -13142,9 +13142,9 @@ games_ntsc_j = {
         'id': 'SLPS20108',
         'title': 'Quake III - Revolution',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//79c7b852-dbb7-47db-b964-2698be61572a.png',
+        'pic1': 'https://images.launchbox-app.com//54ec9160-082c-4206-a400-3fcfc02285ff.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=ZH51hb7hIN0&list=PL20723923F60F926A&index=1',
     },
     'SLPM62424': {
         'id': 'SLPM62424',
@@ -13230,17 +13230,17 @@ games_ntsc_j = {
         'id': 'SLKA15055',
         'title': 'Raiden III',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//4689930b-f195-46c2-af39-69fdb507e769.png',
+        'pic1': 'https://images.launchbox-app.com//d7277129-69f1-43df-9526-503d6d6ca1cc.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=eZ3GNGBZ3Z4&list=PLLPoOFpf98RBPwp5LkPMVmYhltfYwmqAq&index=2',
     },
     'SLPM62690': {
         'id': 'SLPM62690',
         'title': 'Raiden III',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//4689930b-f195-46c2-af39-69fdb507e769.png',
+        'pic1': 'https://images.launchbox-app.com//d7277129-69f1-43df-9526-503d6d6ca1cc.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=eZ3GNGBZ3Z4&list=PLLPoOFpf98RBPwp5LkPMVmYhltfYwmqAq&index=2',
     },
     'SLPS20307': {
         'id': 'SLPS20307',
@@ -13558,25 +13558,25 @@ games_ntsc_j = {
         'id': 'SCKA20089',
         'title': 'Resident Evil 4',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM62101': {
         'id': 'SLPM62101',
         'title': 'Rez',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/d45f1cac-0293-4da1-b66c-6644e5a9aaee.png',
+        'pic1': 'https://images.launchbox-app.com/5b5ca376-4f87-4cde-b5a4-e7dd6dfb9b97.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=dzyASKQzrV0',
     },
     'SLPM74006': {
         'id': 'SLPM74006',
         'title': 'Rez (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/d45f1cac-0293-4da1-b66c-6644e5a9aaee.png',
+        'pic1': 'https://images.launchbox-app.com/5b5ca376-4f87-4cde-b5a4-e7dd6dfb9b97.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=dzyASKQzrV0',
     },
     'SLPM62100': {
         'id': 'SLPM62100',
@@ -13614,17 +13614,17 @@ games_ntsc_j = {
         'id': 'SLPS20001',
         'title': 'Ridge Racer V',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//589e7408-4b27-4b32-9df5-3f6f42d55de6.png',
+        'pic1': 'https://images.launchbox-app.com//8784999b-d8c8-4a8a-8a88-42be8dfa7649.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=dgW3TvN-wDY&list=PLADyQGMt3MyCPzMH8eJEcd4iaGA6STaMq&index=2',
     },
     'SLPS71502': {
         'id': 'SLPS71502',
         'title': 'Ridge Racer V (Mega Hits!)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//589e7408-4b27-4b32-9df5-3f6f42d55de6.png',
+        'pic1': 'https://images.launchbox-app.com//8784999b-d8c8-4a8a-8a88-42be8dfa7649.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=dgW3TvN-wDY&list=PLADyQGMt3MyCPzMH8eJEcd4iaGA6STaMq&index=2',
     },
     'SCPS11012': {
         'id': 'SCPS11012',
@@ -13638,16 +13638,16 @@ games_ntsc_j = {
         'id': 'SLPM62013',
         'title': 'Ring of Red',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/2c5c5b39-5921-4328-926e-9509ed477b54.png',
+        'pic1': 'https://images.launchbox-app.com/r2_91fdb827-80fd-4276-b698-0b9c2129496f.jpg',
         #'snd0':
     },
     'SLPS62091': {
         'id': 'SLPS62091',
         'title': 'Ring of Red (Konami The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/2c5c5b39-5921-4328-926e-9509ed477b54.png',
+        'pic1': 'https://images.launchbox-app.com/r2_91fdb827-80fd-4276-b698-0b9c2129496f.jpg',
         #'snd0':
     },
     'SLPM62758': {
@@ -13662,9 +13662,9 @@ games_ntsc_j = {
         'id': 'SLKA25044',
         'title': 'Robotech - Battlecry',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ef691446-af69-4cc8-b70f-582711dfa3d1.png',
+        'pic1': 'https://images.launchbox-app.com/r2_66226864-be0d-4cf7-af62-1bc5fef14736.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=H37aEEzPfuo',
     },
     'SLPS25005': {
         'id': 'SLPS25005',
@@ -13678,9 +13678,9 @@ games_ntsc_j = {
         'id': 'SCKA30005',
         'title': 'Rogue Galaxy',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//cf7f8d25-cd4e-46cf-83bf-103ad3b8f530.png',
+        'pic1': 'https://images.launchbox-app.com//065d3a5c-d304-442c-a3ca-6cdf96abe937.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2u__o9-znQU&list=PLFBFF38BB8995B23A&index=1',
     },
     'SLPM66736': {
         'id': 'SLPM66736',
@@ -13742,49 +13742,49 @@ games_ntsc_j = {
         'id': 'SLKA25280',
         'title': 'Ryuu ga Gotoku 2 [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0a8afa8c-0eab-4e31-a01c-78043baaa79f.png',
+        'pic1': 'https://images.launchbox-app.com/07eebe80-7344-4973-a436-8327dc7ceb71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gcoG_zL1r4U&list=PLg10XkQAvVGAhX_qktf20gLzS_WNpDvWn&index=1',
     },
     'SLKA25281': {
         'id': 'SLKA25281',
         'title': 'Ryuu ga Gotoku 2 [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0a8afa8c-0eab-4e31-a01c-78043baaa79f.png',
+        'pic1': 'https://images.launchbox-app.com/07eebe80-7344-4973-a436-8327dc7ceb71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gcoG_zL1r4U&list=PLg10XkQAvVGAhX_qktf20gLzS_WNpDvWn&index=1',
     },
     'SLPM66602': {
         'id': 'SLPM66602',
         'title': 'Ryuu ga Gotoku 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0a8afa8c-0eab-4e31-a01c-78043baaa79f.png',
+        'pic1': 'https://images.launchbox-app.com/07eebe80-7344-4973-a436-8327dc7ceb71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gcoG_zL1r4U&list=PLg10XkQAvVGAhX_qktf20gLzS_WNpDvWn&index=1',
     },
     'SLPM66603': {
         'id': 'SLPM66603',
         'title': 'Ryuu ga Gotoku 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0a8afa8c-0eab-4e31-a01c-78043baaa79f.png',
+        'pic1': 'https://images.launchbox-app.com/07eebe80-7344-4973-a436-8327dc7ceb71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gcoG_zL1r4U&list=PLg10XkQAvVGAhX_qktf20gLzS_WNpDvWn&index=1',
     },
     'SLPM74301': {
         'id': 'SLPM74301',
         'title': 'Ryuu ga Gotoku 2 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0a8afa8c-0eab-4e31-a01c-78043baaa79f.png',
+        'pic1': 'https://images.launchbox-app.com/07eebe80-7344-4973-a436-8327dc7ceb71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gcoG_zL1r4U&list=PLg10XkQAvVGAhX_qktf20gLzS_WNpDvWn&index=1',
     },
     'SLPM74302': {
         'id': 'SLPM74302',
         'title': 'Ryuu ga Gotoku 2 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/0a8afa8c-0eab-4e31-a01c-78043baaa79f.png',
+        'pic1': 'https://images.launchbox-app.com/07eebe80-7344-4973-a436-8327dc7ceb71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gcoG_zL1r4U&list=PLg10XkQAvVGAhX_qktf20gLzS_WNpDvWn&index=1',
     },
     'SLPM65791': {
         'id': 'SLPM65791',
@@ -14605,8 +14605,8 @@ games_ntsc_j = {
     'SLPM65226': {
         'id': 'SLPM65226',
         'title': 'Savage Skies',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/274caeaf-2962-41ef-9f87-f4dc96ffff63.jpg',
+        'pic0': 'https://images.launchbox-app.com/c07524a1-f8dd-43e7-ad67-5f9e8929b58c.png',
         #'pic1':
         #'snd0':
     },
@@ -14949,8 +14949,8 @@ games_ntsc_j = {
     'SLPM62559': {
         'id': 'SLPM62559',
         'title': 'Sega Superstars',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/4f61b057-d15d-4910-84f0-1fe765de9baa.jpg',
+        'pic0': 'https://images.launchbox-app.com/d6f339c4-7a67-49d4-9b2e-18ff93d04faa.png',
         #'pic1':
         #'snd0':
     },
@@ -15358,8 +15358,8 @@ games_ntsc_j = {
         'id': 'SLPM66071',
         'title': 'Shadow Hearts - From The New World',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/1c19a3eb-34cf-473e-85f5-ba4b3a253674.png',
+        'pic1': 'https://images.launchbox-app.com/a36e10c2-ae93-4024-ae0f-75f583de2354.jpg',
         #'snd0':
     },
     'SLPM66070': {
@@ -15430,9 +15430,9 @@ games_ntsc_j = {
         'id': 'SLPM65198',
         'title': 'Shaun Palmer\'s Pro Snowboarder',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/85d7ddb1-eda0-4dfe-9261-855054cd2470.png',
+        'pic1': 'https://images.launchbox-app.com/r2_be6ca2cb-3766-41ef-986e-ac10ee60c640.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=KZDoWa38WOg',
     },
     'SCPS11030': {
         'id': 'SCPS11030',
@@ -15590,9 +15590,9 @@ games_ntsc_j = {
         'id': 'SLKA25076',
         'title': 'Shin Megami Tensei - Nocturne',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/57132b27-ee2c-4d9b-9411-ce6a882913f6.png',
+        'pic1': 'https://images.launchbox-app.com/4abbb3fb-9090-449a-9028-45652424da8b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=B0kzF7FN4Bo&list=PLm7EAh2SbstY3OVf1Cp_WRyCLa1X5W7mg&index=1',
     },
     '	SLP-66681': {
         'id': '	SLP-66681',
@@ -15606,70 +15606,70 @@ games_ntsc_j = {
         'id': 'SCKA20086',
         'title': 'Shin Onimusha - Dawn of Dreams [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SCKA20087': {
         'id': 'SCKA20087',
         'title': 'Shin Onimusha - Dawn of Dreams [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SLPM66275': {
         'id': 'SLPM66275',
         'title': 'Shin Onimusha - Dawn of Dreams [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SLPM66276': {
         'id': 'SLPM66276',
         'title': 'Shin Onimusha - Dawn of Dreams [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SLPM74232': {
         'id': 'SLPM74232',
         'title': 'Shin Onimusha - Dawn of Dreams (Playstation 2 The Best) [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SLPM74233': {
         'id': 'SLPM74233',
         'title': 'Shin Onimusha - Dawn of Dreams (Playstation 2 The Best) [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SLPM74251': {
         'id': 'SLPM74251',
         'title': 'Shin Onimusha - Dawn of Dreams (Playstation 2 The Best Reprint) [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SLPM74252': {
         'id': 'SLPM74252',
         'title': 'Shin Onimusha - Dawn of Dreams (Playstation 2 The Best Reprint) [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_ad31e99e-bf9d-407a-b9f4-e7ca47f417fc.png',
+        'pic1': 'https://images.launchbox-app.com/63ffa493-c7f1-4022-b101-804fafcad669.jpg',
         #'snd0':
     },
     'SCCS40006': {
         'id': 'SCCS40006',
         'title': 'Shin Sangoku Musou 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCCS-40006.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -16670,7 +16670,7 @@ games_ntsc_j = {
         'id': 'SLKA25204',
         'title': 'Showdown - Legends of Wrestling',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/9f1ac4eb-d9e9-4d8e-9989-61e1b0c0d762.png',
         #'pic1':
         #'snd0':
     },
@@ -16678,9 +16678,9 @@ games_ntsc_j = {
         'id': 'SLPM64524',
         'title': 'Shox',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//aaa4e3f8-a301-451c-a30d-93b97cc62ef9.png',
+        'pic1': 'https://cdn.mobygames.com/promos/4893863-shox-screenshot.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uFwFjeN-bes&list=PLMIy-Q9Na5pPK1uJIdnNzuWZZgseMSoGv&index=1',
     },
     'SLPM65697': {
         'id': 'SLPM65697',
@@ -16814,7 +16814,7 @@ games_ntsc_j = {
         'id': 'SLPM64552',
         'title': 'Silent Scope 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/4bf28f8f-7f01-47b5-814c-6c70915c5a07.png',
         #'pic1':
         #'snd0':
     },
@@ -16822,7 +16822,7 @@ games_ntsc_j = {
         'id': 'SLPM62230',
         'title': 'Silent Scope 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/4bf28f8f-7f01-47b5-814c-6c70915c5a07.png',
         #'pic1':
         #'snd0':
     },
@@ -18037,24 +18037,24 @@ games_ntsc_j = {
     'SCKA20007': {
         'id': 'SCKA20007',
         'title': 'SOCOM - U.S. Navy SEALs',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_9c5731f0-8885-46f4-b093-5c3130a0c54f.png',
+        'pic0': 'https://images.launchbox-app.com/aae3e156-9b56-4df5-838a-818e603bbf12.png',
         #'pic1':
         #'snd0':
     },
     'SCKA24008': {
         'id': 'SCKA24008',
         'title': 'SOCOM - U.S. Navy SEALs',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_9c5731f0-8885-46f4-b093-5c3130a0c54f.png',
+        'pic0': 'https://images.launchbox-app.com/aae3e156-9b56-4df5-838a-818e603bbf12.png',
         #'pic1':
         #'snd0':
     },
     'SCKA20020': {
         'id': 'SCKA20020',
         'title': 'SOCOM II - U.S. Navy SEALs',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_69a57d42-5f2c-4b3e-ad2e-bbf846858ba5.png',
+        'pic0': 'https://images.launchbox-app.com/4308805c-1b9a-40b3-85fa-ae94ea0a3318.png',
         #'pic1':
         #'snd0':
     },
@@ -18070,15 +18070,15 @@ games_ntsc_j = {
         'id': 'SCPS15065',
         'title': 'SOCOM  II- U.S. Navy SEALs',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/4308805c-1b9a-40b3-85fa-ae94ea0a3318.png',
         #'pic1':
         #'snd0':
     },
     'SCKA20064': {
         'id': 'SCKA20064',
         'title': 'SOCOM 3 - U.S. Navy SEALs',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_0329be08-8746-4dd5-8943-cef5f82d4d69.png',
+        'pic0': 'https://images.launchbox-app.com/06e4e921-ea68-4d2b-bcdd-0bc8e55d6d04.png',
         #'pic1':
         #'snd0':
     },
@@ -18103,7 +18103,7 @@ games_ntsc_j = {
         'title': 'Sonic Mega Collection Plus',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2679101b-dd8c-4384-b034-6dcbae37ed02.jpg',
         #'snd0':
     },
     'SLPM65758': {
@@ -18111,7 +18111,7 @@ games_ntsc_j = {
         'title': 'Sonic Mega Collection Plus',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2679101b-dd8c-4384-b034-6dcbae37ed02.jpg',
         #'snd0':
     },
     'SLKA25428': {
@@ -18278,15 +18278,15 @@ games_ntsc_j = {
         'id': 'SLKA15022',
         'title': 'Speed Kings',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9433cb65-4890-440a-919f-092985916c83.png',
+        'pic1': 'https://images.launchbox-app.com/f31a1db0-fde0-4506-a521-4e2ddc834483.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=d7jkwtddZdo',
     },
     'SLKA25385': {
         'id': 'SLKA25385',
         'title': 'Spider-Man 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/25c65195-0f1d-40ed-9c61-24ff02c854ec.png',
         #'pic1':
         #'snd0':
     },
@@ -18294,7 +18294,7 @@ games_ntsc_j = {
         'id': 'SLPS25823',
         'title': 'Spider-Man 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/25c65195-0f1d-40ed-9c61-24ff02c854ec.png',
         #'pic1':
         #'snd0':
     },
@@ -18303,8 +18303,8 @@ games_ntsc_j = {
         'title': 'Spongebob SquarePants - Lights, Camera, Pants!',
         #'icon0':
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/r2_c45b3107-cba1-410a-83fd-ceb2f1b6f666.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=N6Ga9VRtu6k',
     },
     'SLKA25245': {
         'id': 'SLKA25245',
@@ -18317,7 +18317,7 @@ games_ntsc_j = {
     'SLKA25118': {
         'id': 'SLKA25118',
         'title': 'SSX 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25118.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -18326,7 +18326,7 @@ games_ntsc_j = {
         'id': 'SLKA25325',
         'title': 'SSX On Tour',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/991b403b-8870-4ce2-9bbc-25fd105704c6.png',
         #'pic1':
         #'snd0':
     },
@@ -18334,7 +18334,7 @@ games_ntsc_j = {
         'id': 'SLPM66189',
         'title': 'SSX On Tour',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/991b403b-8870-4ce2-9bbc-25fd105704c6.png',
         #'pic1':
         #'snd0':
     },
@@ -18406,33 +18406,33 @@ games_ntsc_j = {
         'id': 'SLPM66190',
         'title': 'Star Wars - Battlefront II',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//ad0e79a9-1cfc-4058-bda5-2e791426175e.png',
+        'pic1': 'https://images.launchbox-app.com//839342cd-4112-42c9-a3f9-1693add74a14.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wD8ePd6kAjc&list=PLon7WNA0Cke7O1FnbEFUNJ5LjEC-tBZ2B&index=122',
     },
     'SLPM65201': {
         'id': 'SLPM65201',
         'title': 'Star Wars - Jedi Starfighter',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//48241806-fc54-4189-a744-3b72b36d7bdc.png',
+        'pic1': 'https://images.launchbox-app.com//e9df000a-bace-426f-9171-b96f5458cd46.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wD8ePd6kAjc&list=PLon7WNA0Cke7O1FnbEFUNJ5LjEC-tBZ2B&index=122',
     },
     'SLPM67543': {
         'id': 'SLPM67543',
         'title': 'Star Wars - Jedi Starfighter',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//48241806-fc54-4189-a744-3b72b36d7bdc.png',
+        'pic1': 'https://images.launchbox-app.com//e9df000a-bace-426f-9171-b96f5458cd46.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wD8ePd6kAjc&list=PLon7WNA0Cke7O1FnbEFUNJ5LjEC-tBZ2B&index=122',
     },
     'SLPS20109': {
         'id': 'SLPS20109',
         'title': 'Star Wars - Starfighter',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/b4db97b0-af38-491f-9362-79da9c9c55cc.png',
+        'pic1': 'https://images.launchbox-app.com/r2_9130dec2-beae-498d-b06c-2adf193545b2.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=nG-KmbQ-e_8',
     },
     'SLPM62537': {
         'id': 'SLPM62537',
@@ -18446,9 +18446,9 @@ games_ntsc_j = {
         'id': 'SLPS25888',
         'title': 'Star Wars - The Force Unleashed',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/4856724e-e559-4cee-b1e1-f18994be31df.png',
+        'pic1': 'https://images.launchbox-app.com/r2_2151bd94-a7a2-48aa-b47f-595a669a7678.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y2p91Rz-ppY',
     },
     'SLPM65685': {
         'id': 'SLPM65685',
@@ -18486,17 +18486,17 @@ games_ntsc_j = {
         'id': 'SLKA25183',
         'title': 'Street Fighter - Anniversary Collection',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f53eecf6-dfea-4f5a-a3d7-7bab401790d5.png',
+        'pic1': 'https://images.launchbox-app.com/54b81ba4-1d91-41a0-a5a7-a34cded70c2a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GuYJ-5CFK3M',
     },
     'SLKA25437': {
         'id': 'SLKA25437',
         'title': 'Street Fighter - Anniversary Collection (Big Hit Series)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f53eecf6-dfea-4f5a-a3d7-7bab401790d5.png',
+        'pic1': 'https://images.launchbox-app.com/54b81ba4-1d91-41a0-a5a7-a34cded70c2a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GuYJ-5CFK3M',
     },
     'SLPM66409': {
         'id': 'SLPM66409',
@@ -18565,7 +18565,7 @@ games_ntsc_j = {
     'SLKA15004': {
         'id': 'SLKA15004',
         'title': 'Strikers 1945 I & II + Gunbird (Premium Package Shooting Collection) [2 DISCS]',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15004.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -18582,32 +18582,32 @@ games_ntsc_j = {
         'id': 'SCKA20067',
         'title': 'Stuart Little 3 - Big Photo Adventure',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/5330874c-74fc-4287-a88e-1f1aa27c931b.png',
+        'pic1': 'https://images.launchbox-app.com/r2_8b7cbde3-0058-417b-943d-bdef8be72804.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=SO_dSl6MSeQ',
     },
     'SLPM66019': {
         'id': 'SLPM66019',
         'title': 'Stuntman',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9442ed49-840c-475d-a8d3-3416b02ed2c2.png',
+        'pic1': 'https://images.launchbox-app.com/7d11373d-3adb-4bfc-8990-b71b84191023.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PYw6WB6SBrw',
     },
     'SLPM66910': {
         'id': 'SLPM66910',
         'title': 'Stuntman - Ignition',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/9ebc8bf5-080e-462c-976a-ff4e0159bcee.png',
+        'pic1': 'https://images.launchbox-app.com/r2_8ad25782-ec1e-4d71-9f6f-965f050d3759.jpg',
         #'snd0':
     },
     'SLKA25210': {
         'id': 'SLKA25210',
         'title': 'Summer Heat - Beach Volleyball',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/f111919b-a5bb-4247-81f3-e208e8da7cd5.png',
+        'pic1': 'https://images.launchbox-app.com/0d3f477c-6eb2-41af-8b13-c46a7672a649.jpg',
         #'snd0':
     },
     'SLPS25704': {
@@ -18686,8 +18686,8 @@ games_ntsc_j = {
         'id': 'SLPS25642',
         'title': 'Super Dragon Ball Z',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/8937d8af-42fb-4fb0-bdeb-1d1802136817.png',
+        'pic1': 'https://images.launchbox-app.com/0db49d8e-b471-4c12-b3a6-c4fe4273c54b.jpg',
         #'snd0':
     },
     'SLPS20093': {
@@ -19093,7 +19093,7 @@ games_ntsc_j = {
     'SLPM65628': {
         'id': 'SLPM65628',
         'title': 'Supeerlite 2000 Vol. 21 - Konohana Pack: 3-tsu no Jikenbo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65628/SLPM-65628-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -19181,7 +19181,7 @@ games_ntsc_j = {
     'SCAJ10012': {
         'id': 'SCAJ10012',
         'title': 'Taiko Drum Master',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/r2_4ffc2840-1c48-44b5-8a40-6b9d29015c84.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -19710,8 +19710,8 @@ games_ntsc_j = {
         'id': 'SLPS25159',
         'title': 'Technic Beat',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/0596f97c-ebde-463a-a449-f2b9ebaaab84.png',
+        'pic1': 'https://images.launchbox-app.com/r2_38774548-7b80-4c7f-bfd6-88bcf817b5d0.jpg',
         #'snd0':
     },
     'SLPM62145': {
@@ -19741,26 +19741,26 @@ games_ntsc_j = {
     'SLPS25100': {
         'id': 'SLPS25100',
         'title': 'Tekken 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/2a75a884-2a42-4a79-8c75-98f276a6f4d6.png',
+        'pic0': 'https://images.launchbox-app.com/90e43599-3508-48a0-bc54-3a09404b08dc.png',
+        'pic1': 'https://images.launchbox-app.com/f5677c69-9b3a-451a-add5-2d91b51d72e4.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Lf7DKbfy06o',
     },
     'SCPS55017': {
         'id': 'SCPS55017',
         'title': 'Tekken 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/2a75a884-2a42-4a79-8c75-98f276a6f4d6.png',
+        'pic0': 'https://images.launchbox-app.com/90e43599-3508-48a0-bc54-3a09404b08dc.png',
+        'pic1': 'https://images.launchbox-app.com/f5677c69-9b3a-451a-add5-2d91b51d72e4.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Lf7DKbfy06o',
     },
     'SCPS56006': {
         'id': 'SCPS56006',
         'title': 'Tekken 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/2a75a884-2a42-4a79-8c75-98f276a6f4d6.png',
+        'pic0': 'https://images.launchbox-app.com/90e43599-3508-48a0-bc54-3a09404b08dc.png',
+        'pic1': 'https://images.launchbox-app.com/f5677c69-9b3a-451a-add5-2d91b51d72e4.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Lf7DKbfy06o',
     },
     'SCKA20045': {
         'id': 'SCKA20045',
@@ -19774,33 +19774,33 @@ games_ntsc_j = {
         'id': 'SLPS73209',
         'title': 'Tekken 4 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/90e43599-3508-48a0-bc54-3a09404b08dc.png',
+        'pic1': 'https://images.launchbox-app.com/f5677c69-9b3a-451a-add5-2d91b51d72e4.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Lf7DKbfy06o',
     },
     'SCAJ20126': {
         'id': 'SCAJ20126',
         'title': 'Tekken 5',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/34c5a7cf-2c8e-4f76-b240-583bde3739dc.png',
+        'pic1': 'https://images.launchbox-app.com/c8e949a6-1f81-4bb9-96ac-4a4988b83f66.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Yh-iRcYYIG4',
     },
     'SCKA20049': {
         'id': 'SCKA20049',
         'title': 'Tekken 5',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/34c5a7cf-2c8e-4f76-b240-583bde3739dc.png',
+        'pic1': 'https://images.launchbox-app.com/c8e949a6-1f81-4bb9-96ac-4a4988b83f66.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Yh-iRcYYIG4',
     },
     'SLPS25510': {
         'id': 'SLPS25510',
         'title': 'Tekken 5',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/34c5a7cf-2c8e-4f76-b240-583bde3739dc.png',
+        'pic1': 'https://images.launchbox-app.com/c8e949a6-1f81-4bb9-96ac-4a4988b83f66.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Yh-iRcYYIG4',
     },
     'SCAJ20125': {
         'id': 'SCAJ20125',
@@ -19822,17 +19822,17 @@ games_ntsc_j = {
         'id': 'SCAJ20199',
         'title': 'Tekken 5 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/34c5a7cf-2c8e-4f76-b240-583bde3739dc.png',
+        'pic1': 'https://images.launchbox-app.com/c8e949a6-1f81-4bb9-96ac-4a4988b83f66.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Yh-iRcYYIG4',
     },
     'SLPS73223': {
         'id': 'SLPS73223',
         'title': 'Tekken 5 (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/34c5a7cf-2c8e-4f76-b240-583bde3739dc.png',
+        'pic1': 'https://images.launchbox-app.com/c8e949a6-1f81-4bb9-96ac-4a4988b83f66.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Yh-iRcYYIG4',
     },
     'SCAJ20116': {
         'id': 'SCAJ20116',
@@ -19861,7 +19861,7 @@ games_ntsc_j = {
     'SLKA25064': {
         'id': 'SLKA25064',
         'title': 'Tenchu 3 - Wrath of Heaven',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25064.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -20293,7 +20293,7 @@ games_ntsc_j = {
     'SLPM65184': {
         'id': 'SLPM65184',
         'title': 'The Document of Metal Gear Solid 2',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/0ee8babe-344a-47ce-8e05-af422c699b71.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -20350,17 +20350,17 @@ games_ntsc_j = {
         'id': 'SCKA20018',
         'title': 'The Getaway',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//2c0c18f9-19aa-480e-8f1e-9f2dfe35d760.png',
+        'pic1': 'https://images.launchbox-app.com//1e0a1d28-a0c9-48ae-95e9-35f20c852251.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=EKB074Vh75g&list=PLF47BA451766CEA5E&index=1',
     },
     'SLPM65410': {
         'id': 'SLPM65410',
         'title': 'The Getaway',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//2c0c18f9-19aa-480e-8f1e-9f2dfe35d760.png',
+        'pic1': 'https://images.launchbox-app.com//1e0a1d28-a0c9-48ae-95e9-35f20c852251.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=EKB074Vh75g&list=PLF47BA451766CEA5E&index=1',
     },
     'SLPS25449': {
         'id': 'SLPS25449',
@@ -20534,16 +20534,16 @@ games_ntsc_j = {
         'id': 'SLKA25211',
         'title': 'The King of Fighters - Maximum Impact',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/67737b6a-6b95-4800-85fb-d4b00b89c48d.png',
+        'pic1': 'https://images.launchbox-app.com/5a5238da-6266-4560-8436-c99d7b47436a.jpg',
         #'snd0':
     },
     'SLPS25386': {
         'id': 'SLPS25386',
         'title': 'The King of Fighters - Maximum Impact',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/a208e90b-ca42-4756-8c2b-23302041bdd6.jpg',
+        'pic0': 'https://images.launchbox-app.com/67737b6a-6b95-4800-85fb-d4b00b89c48d.png',
+        'pic1': 'https://images.launchbox-app.com/5a5238da-6266-4560-8436-c99d7b47436a.jpg',
         #'snd0':
     },
     'SLKA25186': {
@@ -20678,15 +20678,15 @@ games_ntsc_j = {
         'id': 'SLKA25167',
         'title': 'The King of Fighters XI',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/be543b6e-9121-4bf0-9d66-814b5b33899b.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25660': {
         'id': 'SLPS25660',
         'title': 'The King of Fighters XI',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/5c6b71cc-29df-4844-a100-acce6d5d8e9e.jpg',
+        'pic0': 'https://images.launchbox-app.com/be543b6e-9121-4bf0-9d66-814b5b33899b.png',
         #'pic1':
         #'snd0':
     },
@@ -20702,41 +20702,41 @@ games_ntsc_j = {
         'id': 'SLAJ25019',
         'title': 'The Lord of the Rings - The Return of the King',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a2c782a2-0d9b-44fa-8e9c-feb94bec7bfd.png',
+        'pic1': 'https://images.launchbox-app.com/2f97b723-2fed-4835-afec-3b516da00e9b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OgwgsXS526Y',
     },
     'SLAJ25051': {
         'id': 'SLAJ25051',
         'title': 'The Lord of the Rings - The Third Age',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_a3e7f840-6104-4520-ad0c-2b98e2e84049.png',
+        'pic1': 'https://images.launchbox-app.com/2a57d078-26eb-4454-b73d-710593f19421.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=3Y3Vg6gulCE',
     },
     'SLKA25237': {
         'id': 'SLKA25237',
         'title': 'The Lord of the Rings - The Third Age',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_a3e7f840-6104-4520-ad0c-2b98e2e84049.png',
+        'pic1': 'https://images.launchbox-app.com/2a57d078-26eb-4454-b73d-710593f19421.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=3Y3Vg6gulCE',
     },
     'SLPM67212': {
         'id': 'SLPM67212',
         'title': 'The Lord of the Rings - The Two Towers',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_b434946d-15db-43be-bd3b-0a7c9e900040.png',
+        'pic1': 'https://images.launchbox-app.com/62b64bf8-dd01-4bc4-b5bc-c1c3680af3e3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-HimYqDSdY0',
     },
     'SLPM67546': {
         'id': 'SLPM67546',
         'title': 'The Lord of the Rings - The Two Towers',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_b434946d-15db-43be-bd3b-0a7c9e900040.png',
+        'pic1': 'https://images.launchbox-app.com/62b64bf8-dd01-4bc4-b5bc-c1c3680af3e3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-HimYqDSdY0',
     },
     'SLPS25775': {
         'id': 'SLPS25775',
@@ -20758,15 +20758,15 @@ games_ntsc_j = {
         'id': 'SLPM65310',
         'title': 'The Mark of Kri',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/45c2970d-822d-44f2-b2a9-2eb825c7dd3a.png',
+        'pic1': 'https://images.launchbox-app.com/34b8415f-f04f-4c5d-85ee-115ce7f266c9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=8XCW-tr4_BI',
     },
     'SLAJ25072': {
         'id': 'SLAJ25072',
         'title': 'The Matrix - Path of Neo',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/f0430d86-7013-4d98-b67a-b24f76826190.png',
         #'pic1':
         #'snd0':
     },
@@ -20774,7 +20774,7 @@ games_ntsc_j = {
         'id': 'SLPM66177',
         'title': 'The Matrix - Path of Neo',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/f0430d86-7013-4d98-b67a-b24f76826190.png',
         #'pic1':
         #'snd0':
     },
@@ -20789,16 +20789,16 @@ games_ntsc_j = {
     'SLPM62240': {
         'id': 'SLPM62240',
         'title': 'The Sims',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/fa70caba-ecc0-4c03-a4be-45fb04407a7e.jpg',
+        'pic0': 'https://images.launchbox-app.com/a043735b-fdda-4713-a81d-236306037912.png',
         #'pic1':
         #'snd0':
     },
     'SLPM64540': {
         'id': 'SLPM64540',
         'title': 'The Sims',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/fa70caba-ecc0-4c03-a4be-45fb04407a7e.jpg',
+        'pic0': 'https://images.launchbox-app.com/a043735b-fdda-4713-a81d-236306037912.png',
         #'pic1':
         #'snd0':
     },
@@ -20806,7 +20806,7 @@ games_ntsc_j = {
         'id': 'SLAJ25028',
         'title': 'The Sims - Bustin\' Out',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/52f0e59c-3a3b-4625-8266-d604cc7f105e.png',
         #'pic1':
         #'snd0':
     },
@@ -20814,7 +20814,7 @@ games_ntsc_j = {
         'id': 'SLKA25137',
         'title': 'The Sims - Bustin\' Out',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/52f0e59c-3a3b-4625-8266-d604cc7f105e.png',
         #'pic1':
         #'snd0':
     },
@@ -20822,7 +20822,7 @@ games_ntsc_j = {
         'id': 'SLPM65479',
         'title': 'The Sims - Bustin\' Out',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/52f0e59c-3a3b-4625-8266-d604cc7f105e.png',
         #'pic1':
         #'snd0':
     },
@@ -20983,7 +20983,7 @@ games_ntsc_j = {
         'title': 'Tiger Woods PGA Tour \'06',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_451cc6ef-4dd1-4672-a3b8-7b986127520d.jpg',
         #'snd0':
     },
     'SLPM66674': {
@@ -20991,13 +20991,13 @@ games_ntsc_j = {
         'title': 'Tiger Woods PGA Tour \'07',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_4d556a04-42af-43a2-b9e0-654907ff6f41.jpg',
         #'snd0':
     },
     'SLPS20092': {
         'id': 'SLPS20092',
         'title': 'Tiger Woods PGA Tour 2001',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/fa2f5299-6ac9-45fc-9ace-ce9c68065ed3.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -21014,7 +21014,7 @@ games_ntsc_j = {
         'id': 'SLKA25097',
         'title': 'Tiger Woods PGA Tour 2004',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/f2b6109d-a262-4251-966d-cf3c9495b230.png',
         #'pic1':
         #'snd0':
     },
@@ -21022,16 +21022,16 @@ games_ntsc_j = {
         'id': 'SCKA20002',
         'title': 'Time Crisis II',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_20d4e6ae-af69-453f-8c32-72bc51f6596a.png',
+        'pic1': 'https://images.launchbox-app.com/8fdde0a1-5b4c-41fb-9162-781e9f29ed50.png',
         #'snd0':
     },
     'SLPS20122': {
         'id': 'SLPS20122',
         'title': 'Time Crisis II',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_20d4e6ae-af69-453f-8c32-72bc51f6596a.png',
+        'pic1': 'https://images.launchbox-app.com/8fdde0a1-5b4c-41fb-9162-781e9f29ed50.png',
         #'snd0':
     },
     'SLPS73006': {
@@ -21046,48 +21046,48 @@ games_ntsc_j = {
         'id': 'SCAJ10004',
         'title': 'Time Crisis II (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_20d4e6ae-af69-453f-8c32-72bc51f6596a.png',
+        'pic1': 'https://images.launchbox-app.com/8fdde0a1-5b4c-41fb-9162-781e9f29ed50.png',
         #'snd0':
     },
     'SLPS20113': {
         'id': 'SLPS20113',
         'title': 'Time Crisis II (With Guncon 2)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_20d4e6ae-af69-453f-8c32-72bc51f6596a.png',
+        'pic1': 'https://images.launchbox-app.com/8fdde0a1-5b4c-41fb-9162-781e9f29ed50.png',
         #'snd0':
     },
     'SCAJ20047': {
         'id': 'SCAJ20047',
         'title': 'Time Crisis 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/1d28ee28-5674-4d25-9ff4-ef5870fb6735.png',
+        'pic1': 'https://images.launchbox-app.com/r2_632f7bc7-111c-44fc-bf27-62d041180131.jpg',
         #'snd0':
     },
     'SCAJ20060': {
         'id': 'SCAJ20060',
         'title': 'Time Crisis 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/1d28ee28-5674-4d25-9ff4-ef5870fb6735.png',
+        'pic1': 'https://images.launchbox-app.com/r2_632f7bc7-111c-44fc-bf27-62d041180131.jpg',
         #'snd0':
     },
     'SCKA20015': {
         'id': 'SCKA20015',
         'title': 'Time Crisis 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/1d28ee28-5674-4d25-9ff4-ef5870fb6735.png',
+        'pic1': 'https://images.launchbox-app.com/r2_632f7bc7-111c-44fc-bf27-62d041180131.jpg',
         #'snd0':
     },
     'SLPS25290': {
         'id': 'SLPS25290',
         'title': 'Time Crisis 3',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/1d28ee28-5674-4d25-9ff4-ef5870fb6735.png',
+        'pic1': 'https://images.launchbox-app.com/r2_632f7bc7-111c-44fc-bf27-62d041180131.jpg',
         #'snd0':
     },
     'SCKA20034': {
@@ -21102,17 +21102,17 @@ games_ntsc_j = {
         'id': 'SLPS25289',
         'title': 'Time Crisis 3 (With Guncon 2)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/1d28ee28-5674-4d25-9ff4-ef5870fb6735.png',
+        'pic1': 'https://images.launchbox-app.com/r2_632f7bc7-111c-44fc-bf27-62d041180131.jpg',
         #'snd0':
     },
     'SCAJ20014': {
         'id': 'SCAJ20014',
         'title': 'TimeSplitters',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/f13465dc-1bc1-4096-a795-8e4ebda8af59.png',
+        'pic1': 'https://images.launchbox-app.com/6f24f207-61e6-41c7-bc28-e4c5ba9045f1.png',
+        'snd0': 'https://www.youtube.com/watch?v=MoQ1qC4qafg&list=PL8B1A1FD08297B642&index=1',
     },
     'SLPS25843': {
         'id': 'SLPS25843',
@@ -21191,7 +21191,7 @@ games_ntsc_j = {
         'title': 'Tom Clancy\'s Ghost Recon - Advanced Warfighter',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/aa50e7eb-a334-4e47-926b-c2a8d11f3093.jpg',
         #'snd0':
     },
     'SLPM66808': {
@@ -21207,14 +21207,14 @@ games_ntsc_j = {
         'title': 'Tom Clancy\'s Ghost Recon - Advanced Warfighter',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/aa50e7eb-a334-4e47-926b-c2a8d11f3093.jpg',
         #'snd0':
     },
     'SLPM65619': {
         'id': 'SLPM65619',
         'title': 'Tom Clancy\'s Ghost Recon - Jungle Storm',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_8fa2349d-c154-4e6e-bc59-fcf7fadb7534.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_1267ba57-9ef5-4254-b20a-0be4896a3b66.png',
         #'pic1':
         #'snd0':
     },
@@ -21222,7 +21222,7 @@ games_ntsc_j = {
         'id': 'SLKA25031',
         'title': 'Tom Clancy\'s Ghost Recon 2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/e613c05b-1480-441d-b8ce-ad73a6b74b5f.png',
         #'pic1':
         #'snd0':
     },
@@ -21230,7 +21230,7 @@ games_ntsc_j = {
         'id': 'SLPM65951',
         'title': 'Tom Clancy\'s Ghost Recon 2',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/e613c05b-1480-441d-b8ce-ad73a6b74b5f.png',
         #'pic1':
         #'snd0':
     },
@@ -21245,17 +21245,17 @@ games_ntsc_j = {
     'SLKA25061': {
         'id': 'SLKA25061',
         'title': 'Tom Clancy\'s Splinter Cell',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/r2_32f2e7c2-f9d4-48f3-84a7-20c7e657fbf7.jpg',
+        'pic0': 'https://images.launchbox-app.com/6e8b6eff-911d-4dd9-b708-e6492950b153.png',
+        'pic1': 'https://images.launchbox-app.com/fceb611e-3cf8-42c6-bd6b-9d86a1998b84.jpg',
         #'snd0':
     },
     'SLPM66130': {
         'id': 'SLPM66130',
         'title': 'Tom Clancy\'s Splinter Cell - Chaos Theory',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/e96310f9-f4d2-4b23-b0cd-ae6c24b448f6.png',
+        'pic1': 'https://images.launchbox-app.com/2a707484-ea02-4816-bef9-00ce1b369aef.jpg',
         #'snd0':
     },
     'SLPM66496': {
@@ -21286,16 +21286,16 @@ games_ntsc_j = {
         'id': 'SLKA25180',
         'title': 'Tom Clancy\'s Splinter Cell - Pandora Tomorrow',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/72b60a46-a012-41ac-896c-c13cf96f18b6.png',
+        'pic1': 'https://images.launchbox-app.com/e8428c61-caf9-4ded-8f36-278f31b9d197.jpg',
         #'snd0':
     },
     'SLPM65815': {
         'id': 'SLPM65815',
         'title': 'Tom Clancy\'s Splinter Cell - Pandora Tomorrow',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/72b60a46-a012-41ac-896c-c13cf96f18b6.png',
+        'pic1': 'https://images.launchbox-app.com/e8428c61-caf9-4ded-8f36-278f31b9d197.jpg',
         #'snd0':
     },
     'SLPM65190': {
@@ -21303,7 +21303,7 @@ games_ntsc_j = {
         'title': 'Tony Hawk\'s Pro Skater 3',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/1cd66e9e-c832-444d-8470-dd3ba90ce7a9.jpg',
         #'snd0':
     },
     'SLPM65419': {
@@ -21471,7 +21471,7 @@ games_ntsc_j = {
         'title': 'Transformers - Revenge of the Fallen',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/d5a4781f-261e-4095-a233-3728880b9c66.jpg',
         #'snd0':
     },
     'SLKA25375': {
@@ -21479,7 +21479,7 @@ games_ntsc_j = {
         'title': 'Transformers - The Game',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/42e2bcb3-4a69-45f6-934a-d5c042b4df66.jpg',
         #'snd0':
     },
     'SLPS25834': {
@@ -21487,7 +21487,7 @@ games_ntsc_j = {
         'title': 'Transformers - The Game',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/42e2bcb3-4a69-45f6-934a-d5c042b4df66.jpg',
         #'snd0':
     },
     'SLPS25167': {
@@ -21502,9 +21502,9 @@ games_ntsc_j = {
         'id': 'SLPM66473',
         'title': 'True Crime - New York City',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/1fb96055-d7f2-4c23-8bc2-4edf30df959a.png',
+        'pic1': 'https://images.launchbox-app.com/ec8e0bf6-9a10-4186-ab42-0efd0601eccf.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=BCKR5LiUgS0&list=PLl-vhnGPY7coIxIwuQGZe-0RU-3M0j1eM&index=1',
     },
     'SLPM74243': {
         'id': 'SLPM74243',
@@ -21518,9 +21518,9 @@ games_ntsc_j = {
         'id': 'SLPM65729',
         'title': 'True Crime - Streets of L.A.',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/19e34ebb-3882-4ff3-9f73-594e24d8d851.png',
+        'pic1': 'https://images.launchbox-app.com/4d9baa3a-9a90-42a5-9245-fdfdeeb7d3d6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=FlXSY6XJZws&list=PLWgVF6GcXGMC2w-O68A9rDB1ydebKbiOU&index=1',
     },
     'SLPM66098': {
         'id': 'SLPM66098',
@@ -21710,7 +21710,7 @@ games_ntsc_j = {
         'id': 'SLKA25169',
         'title': 'UEFA Euro 2004 Portugal',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/acd944de-2e6d-4058-98fc-43d2291e347e.png',
         #'pic1':
         #'snd0':
     },
@@ -21838,25 +21838,25 @@ games_ntsc_j = {
         'id': 'SLAJ25003',
         'title': 'Unlimited Saga',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//4d5b78f6-ec85-40fc-8d25-37fb5382deca.png',
+        'pic1': 'https://images.launchbox-app.com//dce8e693-3018-4b40-b330-d8301081b0d9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=47R9VFirriM',
     },
     'SLKA25067': {
         'id': 'SLKA25067',
         'title': 'Unlimited Saga',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//4d5b78f6-ec85-40fc-8d25-37fb5382deca.png',
+        'pic1': 'https://images.launchbox-app.com//dce8e693-3018-4b40-b330-d8301081b0d9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=47R9VFirriM',
     },
     'SLPS25199': {
         'id': 'SLPS25199',
         'title': 'Unlimited Saga',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//4d5b78f6-ec85-40fc-8d25-37fb5382deca.png',
+        'pic1': 'https://images.launchbox-app.com//dce8e693-3018-4b40-b330-d8301081b0d9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=47R9VFirriM',
     },
     'SLPS25185': {
         'id': 'SLPS25185',
@@ -21877,8 +21877,8 @@ games_ntsc_j = {
     'SLPM66767': {
         'id': 'SLPM66767',
         'title': 'Urban Chaos - Riot Response',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/51d45ece-e82f-4172-854e-a58c51d61ef6.jpg',
+        'pic0': 'https://images.launchbox-app.com/99f43fd0-5d50-4d63-842a-058900876bf7.png',
         #'pic1':
         #'snd0':
     },
@@ -21902,7 +21902,7 @@ games_ntsc_j = {
         'id': 'SCAJ20008',
         'title': 'V-Rally 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/54a280a5-97a9-450e-bce7-fd1e9638de5b.png',
         #'pic1':
         #'snd0':
     },
@@ -21910,7 +21910,7 @@ games_ntsc_j = {
         'id': 'SLPM65191',
         'title': 'V-Rally 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/54a280a5-97a9-450e-bce7-fd1e9638de5b.png',
         #'pic1':
         #'snd0':
     },
@@ -21926,41 +21926,41 @@ games_ntsc_j = {
         'id': 'SCAJ20177',
         'title': 'Valkyrie Profile 2 - Silmeria',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/550cf26d-7a49-40ae-8d84-c102bec903a2.png',
+        'pic1': 'https://images.launchbox-app.com/ccef3541-8085-4f98-b387-5b62a6a78b71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xGmMAVneqfk&list=PL0889103227470300&index=1',
     },
     'SCKA20079': {
         'id': 'SCKA20079',
         'title': 'Valkyrie Profile 2 - Silmeria',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/550cf26d-7a49-40ae-8d84-c102bec903a2.png',
+        'pic1': 'https://images.launchbox-app.com/ccef3541-8085-4f98-b387-5b62a6a78b71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xGmMAVneqfk&list=PL0889103227470300&index=1',
     },
     'SLPM66419': {
         'id': 'SLPM66419',
         'title': 'Valkyrie Profile 2 - Silmeria',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/550cf26d-7a49-40ae-8d84-c102bec903a2.png',
+        'pic1': 'https://images.launchbox-app.com/ccef3541-8085-4f98-b387-5b62a6a78b71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xGmMAVneqfk&list=PL0889103227470300&index=1',
     },
     'SCAJ20197': {
         'id': 'SCAJ20197',
         'title': 'Valkyrie Profile 2 - Silmeria (Ultimate Hits)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/550cf26d-7a49-40ae-8d84-c102bec903a2.png',
+        'pic1': 'https://images.launchbox-app.com/ccef3541-8085-4f98-b387-5b62a6a78b71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xGmMAVneqfk&list=PL0889103227470300&index=1',
     },
     'SLPM66782': {
         'id': 'SLPM66782',
         'title': 'Valkyrie Profile 2 - Silmeria (Ultimate Hits)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/550cf26d-7a49-40ae-8d84-c102bec903a2.png',
+        'pic1': 'https://images.launchbox-app.com/ccef3541-8085-4f98-b387-5b62a6a78b71.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xGmMAVneqfk&list=PL0889103227470300&index=1',
     },
     'SLPM65998': {
         'id': 'SLPM65998',
@@ -21982,24 +21982,24 @@ games_ntsc_j = {
         'id': 'SCPS55003',
         'title': 'Vampire Night',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/d3727512-04e8-4307-be40-fe1fb6a47ec5.png',
+        'pic1': 'https://images.launchbox-app.com/ce345f6a-fd27-488c-a3df-97137a20037f.jpg',
         #'snd0':
     },
     'SLPS25077': {
         'id': 'SLPS25077',
         'title': 'Vampire Night',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/d3727512-04e8-4307-be40-fe1fb6a47ec5.png',
+        'pic1': 'https://images.launchbox-app.com/ce345f6a-fd27-488c-a3df-97137a20037f.jpg',
         #'snd0':
     },
     'SLPS73412': {
         'id': 'SLPS73412',
         'title': 'Vampire Night (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/d3727512-04e8-4307-be40-fe1fb6a47ec5.png',
+        'pic1': 'https://images.launchbox-app.com/ce345f6a-fd27-488c-a3df-97137a20037f.jpg',
         #'snd0':
     },
     'SLPM62507': {
@@ -22086,7 +22086,7 @@ games_ntsc_j = {
         'id': 'SLKA25121',
         'title': 'Vexx',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/9536cd24-412c-4c2a-a05c-73d465578513.png',
         #'pic1':
         #'snd0':
     },
@@ -22134,8 +22134,8 @@ games_ntsc_j = {
         'id': 'SLPM65824',
         'title': 'Viewtiful Joe 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_27f832bf-636d-4990-9c00-bed3933aaa59.png',
+        'pic1': 'https://images.launchbox-app.com/r2_ab4f9401-3178-4f9b-9e77-cfc8262cafd1.jpg',
         #'snd0':
     },
     'SCCS40015': {
@@ -22173,50 +22173,50 @@ games_ntsc_j = {
     'SLPM62130': {
         'id': 'SLPM62130',
         'title': 'Virtua Fighter 4',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/74b4658c-c229-4645-8e00-3eea3ea84e09.jpg',
+        'pic0': 'https://images.launchbox-app.com/1c2c2f58-32eb-4830-b9e6-d10cb4f6a77a.png',
         #'pic1':
         #'snd0':
     },
     'SLPM62158': {
         'id': 'SLPM62158',
         'title': 'Virtua Fighter 4',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/74b4658c-c229-4645-8e00-3eea3ea84e09.jpg',
+        'pic0': 'https://images.launchbox-app.com/1c2c2f58-32eb-4830-b9e6-d10cb4f6a77a.png',
         #'pic1':
         #'snd0':
     },
     'SLAJ25006': {
         'id': 'SLAJ25006',
         'title': 'Virtua Fighter 4 - Evolution',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/9d97d533-d4aa-4c43-86d2-35d5d99c0bd7.jpg',
+        'pic0': 'https://images.launchbox-app.com/932a7dd2-fa3f-41b5-8499-b3cb3c9ec093.png',
+        'pic1': 'https://images.launchbox-app.com/5d616463-7991-47e8-83e3-57a98f51ff72.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_uZZfwBElUg',
     },
     'SLKA25043': {
         'id': 'SLKA25043',
         'title': 'Virtua Fighter 4 - Evolution',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/932a7dd2-fa3f-41b5-8499-b3cb3c9ec093.png',
+        'pic1': 'https://images.launchbox-app.com/5d616463-7991-47e8-83e3-57a98f51ff72.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_uZZfwBElUg',
     },
     'SLPM65270': {
         'id': 'SLPM65270',
         'title': 'Virtua Fighter 4 - Evolution',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/9d97d533-d4aa-4c43-86d2-35d5d99c0bd7.jpg',
+        'pic0': 'https://images.launchbox-app.com/932a7dd2-fa3f-41b5-8499-b3cb3c9ec093.png',
+        'pic1': 'https://images.launchbox-app.com/5d616463-7991-47e8-83e3-57a98f51ff72.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_uZZfwBElUg',
     },
     'SLKA25188': {
         'id': 'SLKA25188',
         'title': 'Virtua Fighter 4 - Evolution (Big Hit Series)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/932a7dd2-fa3f-41b5-8499-b3cb3c9ec093.png',
+        'pic1': 'https://images.launchbox-app.com/5d616463-7991-47e8-83e3-57a98f51ff72.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_uZZfwBElUg',
     },
     'SLPM65632': {
         'id': 'SLPM65632',
@@ -22310,9 +22310,9 @@ games_ntsc_j = {
         'id': 'SCKA20106',
         'title': 'Wanda to Kyozou (Big Hit version)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//02479353-a3b0-468e-a2c9-1d0f24127208.png',
+        'pic1': 'https://images.launchbox-app.com//5016338d-426f-414a-85d0-4efa64931832.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Pdi1DSqBZ6Q&list=PLP305x78doI0efPOH7_cIlMXMR5WwMUOZ&index=1',
     },
     'SLPS20185': {
         'id': 'SLPS20185',
@@ -22342,7 +22342,7 @@ games_ntsc_j = {
         'id': 'SLPM65132',
         'title': 'Warriors of Might and Magic',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/e75e1b5f-04a6-4dd3-a30f-04d24f2641ca.png',
         #'pic1':
         #'snd0':
     },
@@ -22373,9 +22373,9 @@ games_ntsc_j = {
     'SLPM64527': {
         'id': 'SLPM64527',
         'title': 'Way of the Samurai',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/27c9f466-172b-4cfa-abd6-c4cf7d6e71b3.jpg',
+        'pic0': 'https://images.launchbox-app.com/18fd2890-9a2b-48c5-90f9-b3a0da43d5de.png',
+        'pic1': 'https://images.launchbox-app.com/cf699f52-6bbd-435a-8046-57714b6b31bc.png',
         #'snd0':
     },
     'SCAJ20123': {
@@ -22518,24 +22518,24 @@ games_ntsc_j = {
         'id': 'SLKA25380',
         'title': 'Winback 2 - Project Poseidon',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/72fb6847-2c33-4053-a6c0-a94cb5d490f4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_695a9a3f-8863-4308-974b-6a0a7c92cec8.jpg',
         #'snd0':
     },
     'SLPM66431': {
         'id': 'SLPM66431',
         'title': 'Winback 2 - Project Poseidon',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/72fb6847-2c33-4053-a6c0-a94cb5d490f4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_695a9a3f-8863-4308-974b-6a0a7c92cec8.jpg',
         #'snd0':
     },
     'SLPM55113': {
         'id': 'SLPM55113',
         'title': 'Winback 2 - Project Poseidon (Koei Teiban Series)',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/72fb6847-2c33-4053-a6c0-a94cb5d490f4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_695a9a3f-8863-4308-974b-6a0a7c92cec8.jpg',
         #'snd0':
     },
     'SLKA25025': {
@@ -23094,7 +23094,7 @@ games_ntsc_j = {
         'id': 'SLPS25099',
         'title': 'WRC - World Rally Championship',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/55888b82-eaae-49e0-9314-973fcc554b51.png',
         #'pic1':
         #'snd0':
     },
@@ -23157,40 +23157,40 @@ games_ntsc_j = {
     'SLKA25244': {
         'id': 'SLKA25244',
         'title': 'WWE SmackDown vs. RAW',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/b4950bb6-879c-4c0b-8091-69f4e0eeab2e.png',
+        'pic0': 'https://images.launchbox-app.com/b580b18f-8e66-4fea-bad9-867ab8640099.png',
         #'pic1':
         #'snd0':
     },
     'SLKA25318': {
         'id': 'SLKA25318',
         'title': 'WWE SmackDown vs. RAW 2006',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25318.jpg',
+        'pic0': 'https://images.launchbox-app.com/73ceb6ea-55a8-47bf-9cf4-17df6bf5e9b0.png',
+        'pic1': 'https://images.launchbox-app.com/18bb9094-19e9-4571-90a9-241c361cdaa7.jpg',
         #'snd0':
     },
     'SLKA25168': {
         'id': 'SLKA25168',
         'title': 'WWE SmackDown vs. RAW 2007',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/ff54797b-cc13-4509-a3a8-d7f4b2ca93e3.png',
+        'pic1': 'https://images.launchbox-app.com/c7784ff5-c5ff-49ab-9d59-b88e9bf4f5fb.jpg',
         #'snd0':
     },
     'SLPM66627': {
         'id': 'SLPM66627',
         'title': 'WWE SmackDown vs. RAW 2007',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/ff54797b-cc13-4509-a3a8-d7f4b2ca93e3.png',
+        'pic1': 'https://images.launchbox-app.com/c7784ff5-c5ff-49ab-9d59-b88e9bf4f5fb.jpg',
         #'snd0':
     },
     'SLKA25365': {
         'id': 'SLKA25365',
         'title': 'WWE SmackDown vs. Raw 2008',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/3a17cfa9-d4c4-488c-b09d-36062f956288.png',
         #'pic1':
         #'snd0':
     },
@@ -23198,7 +23198,7 @@ games_ntsc_j = {
         'id': 'SLPM66863',
         'title': 'WWE SmackDown vs. RAW 2008',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/3a17cfa9-d4c4-488c-b09d-36062f956288.png',
         #'pic1':
         #'snd0':
     },
@@ -23214,23 +23214,23 @@ games_ntsc_j = {
         'id': 'SLKA25448',
         'title': 'WWE SmackDown vs. RAW 2009',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/bfd2b115-4baa-4864-8171-4eab92f8c80f.png',
+        'pic1': 'https://images.launchbox-app.com/49869e4a-bb0e-4d68-b1a5-9644c3dd1d91.jpg',
         #'snd0':
     },
     'SLKA25463': {
         'id': 'SLKA25463',
         'title': 'WWE SmackDown vs. RAW 2010',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/e278576e-049f-4f2e-9f7e-c1d48356076a.png',
+        'pic1': 'https://images.launchbox-app.com/9ec37ca8-6ece-4f1e-9d4d-ab7cbcc7e099.jpg',
         #'snd0':
     },
     'SLKA25030': {
         'id': 'SLKA25030',
         'title': 'WWE SmackDown! - Shut your mouth',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/68b203d3-3d75-41e6-a88a-45be1068b957.png',
         #'pic1':
         #'snd0':
     },
@@ -23239,7 +23239,7 @@ games_ntsc_j = {
         'title': 'WWE Smackdown! Here Comes the Pain ',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2635687d-02f3-42f3-96a3-aaa323874626.jpg',
         #'snd0':
     },
     'SLPS20023': {
@@ -23254,33 +23254,33 @@ games_ntsc_j = {
         'id': 'SCPS55901',
         'title': 'Xenosaga Episode I - Der Wille zur Macht',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/55eead4c-998b-4826-b81b-0ee299ee4946.png',
+        'pic1': 'https://images.launchbox-app.com/36d804aa-2660-4114-a20b-4ccb27cb7c98.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mawsXOEbne4&list=PL75103D71E579CE86&index=1',
     },
     'SLPS29002': {
         'id': 'SLPS29002',
         'title': 'Xenosaga Episode I - Der Wille zur Macht',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/55eead4c-998b-4826-b81b-0ee299ee4946.png',
+        'pic1': 'https://images.launchbox-app.com/36d804aa-2660-4114-a20b-4ccb27cb7c98.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mawsXOEbne4&list=PL75103D71E579CE86&index=1',
     },
     'SCAJ30001': {
         'id': 'SCAJ30001',
         'title': 'Xenosaga Episode I - Der Wille zur Macht (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/55eead4c-998b-4826-b81b-0ee299ee4946.png',
+        'pic1': 'https://images.launchbox-app.com/36d804aa-2660-4114-a20b-4ccb27cb7c98.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mawsXOEbne4&list=PL75103D71E579CE86&index=1',
     },
     'SLPS73901': {
         'id': 'SLPS73901',
         'title': 'Xenosaga Episode I - Der Wille zur Macht (Playstation 2 The Best)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/55eead4c-998b-4826-b81b-0ee299ee4946.png',
+        'pic1': 'https://images.launchbox-app.com/36d804aa-2660-4114-a20b-4ccb27cb7c98.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mawsXOEbne4&list=PL75103D71E579CE86&index=1',
     },
     'SLPS29001': {
         'id': 'SLPS29001',
@@ -23302,49 +23302,49 @@ games_ntsc_j = {
         'id': 'SCAJ20086',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/452d5648-2f78-4861-a584-4881dc18a74f.png',
+        'pic1': 'https://images.launchbox-app.com/aaa2c1c4-351f-4f20-b954-7dcda0639f0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iAsPGwT6tXg&list=PLBEE5E94FBCDE98B3&index=1',
     },
     'SCAJ20087': {
         'id': 'SCAJ20087',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/452d5648-2f78-4861-a584-4881dc18a74f.png',
+        'pic1': 'https://images.launchbox-app.com/aaa2c1c4-351f-4f20-b954-7dcda0639f0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iAsPGwT6tXg&list=PLBEE5E94FBCDE98B3&index=1',
     },
     'SLPS25368': {
         'id': 'SLPS25368',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/452d5648-2f78-4861-a584-4881dc18a74f.png',
+        'pic1': 'https://images.launchbox-app.com/aaa2c1c4-351f-4f20-b954-7dcda0639f0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iAsPGwT6tXg&list=PLBEE5E94FBCDE98B3&index=1',
     },
     'SLPS25369': {
         'id': 'SLPS25369',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/452d5648-2f78-4861-a584-4881dc18a74f.png',
+        'pic1': 'https://images.launchbox-app.com/aaa2c1c4-351f-4f20-b954-7dcda0639f0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iAsPGwT6tXg&list=PLBEE5E94FBCDE98B3&index=1',
     },
     'SLPS73224': {
         'id': 'SLPS73224',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse (Playstation 2 The Best) [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/452d5648-2f78-4861-a584-4881dc18a74f.png',
+        'pic1': 'https://images.launchbox-app.com/aaa2c1c4-351f-4f20-b954-7dcda0639f0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iAsPGwT6tXg&list=PLBEE5E94FBCDE98B3&index=1',
     },
     'SLPS73225': {
         'id': 'SLPS73225',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse (Playstation 2 The Best) [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/452d5648-2f78-4861-a584-4881dc18a74f.png',
+        'pic1': 'https://images.launchbox-app.com/aaa2c1c4-351f-4f20-b954-7dcda0639f0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iAsPGwT6tXg&list=PLBEE5E94FBCDE98B3&index=1',
     },
     'SLPS25366': {
         'id': 'SLPS25366',
@@ -23357,7 +23357,7 @@ games_ntsc_j = {
     'SLPS25365': {
         'id': 'SLPS25365',
         'title': 'Xenosaga Episode II- Jenseits von Gut und Böse (Premium Box) [2 DISCS]',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25365/SLPS-25365-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -23366,33 +23366,33 @@ games_ntsc_j = {
         'id': 'SCAJ20179',
         'title': 'Xenosaga Episode III - Also Sprach Zarathustra [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/68ddfc06-cce8-45cb-8160-33401f1545ff.png',
+        'pic1': 'https://images.launchbox-app.com/a6f58bb1-8dfd-483f-8838-11889f1c90b8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VlBFeuoEEkI&list=PL0OqPrU0Et4V_8DZD5WyS8Tq4YOmXWM4Z&index=1',
     },
     'SCAJ20180': {
         'id': 'SCAJ20180',
         'title': 'Xenosaga Episode III - Also Sprach Zarathustra [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/68ddfc06-cce8-45cb-8160-33401f1545ff.png',
+        'pic1': 'https://images.launchbox-app.com/a6f58bb1-8dfd-483f-8838-11889f1c90b8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VlBFeuoEEkI&list=PL0OqPrU0Et4V_8DZD5WyS8Tq4YOmXWM4Z&index=1',
     },
     'SLPS25640': {
         'id': 'SLPS25640',
         'title': 'Xenosaga Episode III - Also Sprach Zarathustra [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/68ddfc06-cce8-45cb-8160-33401f1545ff.png',
+        'pic1': 'https://images.launchbox-app.com/a6f58bb1-8dfd-483f-8838-11889f1c90b8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VlBFeuoEEkI&list=PL0OqPrU0Et4V_8DZD5WyS8Tq4YOmXWM4Z&index=1',
     },
     'SLPS25641': {
         'id': 'SLPS25641',
         'title': 'Xenosaga Episode III - Also Sprach Zarathustra [2 DISCS]',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/68ddfc06-cce8-45cb-8160-33401f1545ff.png',
+        'pic1': 'https://images.launchbox-app.com/a6f58bb1-8dfd-483f-8838-11889f1c90b8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VlBFeuoEEkI&list=PL0OqPrU0Et4V_8DZD5WyS8Tq4YOmXWM4Z&index=1',
     },
     'SCAJ20081': {
         'id': 'SCAJ20081',
@@ -23462,8 +23462,8 @@ games_ntsc_j = {
         'id': 'SLKA25105',
         'title': 'XIII',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com//cc1f7925-9bcb-43c3-a245-9d66bf102fac.png',
+        'pic1': 'https://images.launchbox-app.com//58c780b9-6df6-48ba-bd25-f1c33978af7e.png',
         #'snd0':
     },
     'SLPS25816': {
@@ -24222,9 +24222,9 @@ games_ntsc_j = {
         'id': 'SLKA25066',
         'title': 'Zone of the Enders - The 2nd Runner',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//118d1b6b-8710-46df-8cdc-2df82e7e943f.png',
+        'pic1': 'https://images.launchbox-app.com//34b83db8-4c01-499a-9b70-ea04b8f56e01.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=vKMBeYKhcFg&list=PL74AE21771638356A&index=1',
     },
     'ULKS25470': {
         'id': 'ULKS25470',
@@ -24258,7 +24258,7 @@ games_ntsc_j = {
     'SLPM65002': {
         'id': 'SLPM65002',
         'title': '0 Story',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65002/SLPM-65002-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24266,7 +24266,7 @@ games_ntsc_j = {
     'SLPM65003': {
         'id': 'SLPM65003',
         'title': '0 Story',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65002/SLPM-65002-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24274,47 +24274,47 @@ games_ntsc_j = {
     'SLPM67505': {
         'id': 'SLPM67505',
         'title': '007 - Agent Under Fire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67505.jpg',
+        'pic0': 'https://images.launchbox-app.com/931320a6-26e2-4787-a65c-becce3aecc43.png',
+        'pic1': 'https://images.launchbox-app.com/49fa229f-064c-4403-ad2d-f5fd5f62e712.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Tv0HcoVZlz4&list=PLA_6nw_SiTT0eFOx2r6T7UbdsptGH8weS&index=84',
     },
     'SLKA25129': {
         'id': 'SLKA25129',
         'title': '007 - Everything or Nothing',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25129/SLKA-25129-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ccceb2d4-3794-487e-9aec-51c037b0d251.png',
+        'pic1': 'https://images.launchbox-app.com/3ccfbf77-f021-4219-ae70-2c7b8e59479a.png',
+        'snd0': 'https://www.youtube.com/watch?v=BvlMcrRniCg&list=PLAP1EKQHVw8EL5N8UXqh7h95bQVYMh1OT&index=1',
     },
     'SLPM65446': {
         'id': 'SLPM65446',
         'title': '007 - Everything or Nothing',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65446/SLPM-65446-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ccceb2d4-3794-487e-9aec-51c037b0d251.png',
+        'pic1': 'https://images.launchbox-app.com/3ccfbf77-f021-4219-ae70-2c7b8e59479a.png',
+        'snd0': 'https://www.youtube.com/watch?v=BvlMcrRniCg&list=PLAP1EKQHVw8EL5N8UXqh7h95bQVYMh1OT&index=1',
     },
     'SLPM65725': {
         'id': 'SLPM65725',
         'title': '007 - Everything or Nothing',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65725/SLPM-65725-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ccceb2d4-3794-487e-9aec-51c037b0d251.png',
+        'pic1': 'https://images.launchbox-app.com/3ccfbf77-f021-4219-ae70-2c7b8e59479a.png',
+        'snd0': 'https://www.youtube.com/watch?v=BvlMcrRniCg&list=PLAP1EKQHVw8EL5N8UXqh7h95bQVYMh1OT&index=1',
     },
     'SLPM66616': {
         'id': 'SLPM66616',
         'title': '007 - Everything or Nothing',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66615/SLPM-66615-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ccceb2d4-3794-487e-9aec-51c037b0d251.png',
+        'pic1': 'https://images.launchbox-app.com/3ccfbf77-f021-4219-ae70-2c7b8e59479a.png',
+        'snd0': 'https://www.youtube.com/watch?v=BvlMcrRniCg&list=PLAP1EKQHVw8EL5N8UXqh7h95bQVYMh1OT&index=1',
     },
     'SLPM55148': {
         'id': 'SLPM55148',
         'title': '007 - Nagusame no Houshuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55148/SLPM-55148-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24322,47 +24322,47 @@ games_ntsc_j = {
     'SLKA25004': {
         'id': 'SLKA25004',
         'title': '007 - Nightfire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25004.jpg',
+        'pic0': 'https://images.launchbox-app.com/93ffe098-aada-44af-9759-1cddc797357e.png',
+        'pic1': 'https://images.launchbox-app.com/fa16a7bd-b9b4-4937-90c5-f56bbf5b68af.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y_3CIzvqEFc&list=PLAP1EKQHVw8HNjPYvF19_RHJgrysn7SKw&index=3',
     },
     'SLPM65538': {
         'id': 'SLPM65538',
         'title': '007 - Nightfire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65538.jpg',
+        'pic0': 'https://images.launchbox-app.com/93ffe098-aada-44af-9759-1cddc797357e.png',
+        'pic1': 'https://images.launchbox-app.com/fa16a7bd-b9b4-4937-90c5-f56bbf5b68af.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y_3CIzvqEFc&list=PLAP1EKQHVw8HNjPYvF19_RHJgrysn7SKw&index=3',
     },
     'SLPM66615': {
         'id': 'SLPM66615',
         'title': '007 - Nightfire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66615/SLPM-66615-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/93ffe098-aada-44af-9759-1cddc797357e.png',
+        'pic1': 'https://images.launchbox-app.com/fa16a7bd-b9b4-4937-90c5-f56bbf5b68af.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y_3CIzvqEFc&list=PLAP1EKQHVw8HNjPYvF19_RHJgrysn7SKw&index=3',
     },
     'SLPS25203': {
         'id': 'SLPS25203',
         'title': '007 - Nightfire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25203/SLPS-25203-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/93ffe098-aada-44af-9759-1cddc797357e.png',
+        'pic1': 'https://images.launchbox-app.com/fa16a7bd-b9b4-4937-90c5-f56bbf5b68af.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y_3CIzvqEFc&list=PLAP1EKQHVw8HNjPYvF19_RHJgrysn7SKw&index=3',
     },
     'SLKA25442': {
         'id': 'SLKA25442',
         'title': '007 - Quantum of Solace',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a94cab5a-d8c4-4d01-a7a7-3a0522decbec.png',
+        'pic1': 'https://images.launchbox-app.com/3a6f63ad-869c-484e-9b45-f13af1d36fff.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Iv00P5gMYmY&list=PLqcGvP7TBm_kcYZKQcbGwY4A3mUK1jhvD&index=2',
     },
     'SLPM66322': {
         'id': 'SLPM66322',
         'title': '007 - Russia yori Ai o Komete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66322/SLPM-66322-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24378,7 +24378,7 @@ games_ntsc_j = {
     'SLPM66901': {
         'id': 'SLPM66901',
         'title': '12Riven - The Psi-Climinal of Integral',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66901/SLPM-66901-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24386,15 +24386,15 @@ games_ntsc_j = {
     'SLPM62211': {
         'id': 'SLPM62211',
         'title': '18 Wheeler - American Pro Trucker',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62211/SLPM-62211-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/5f2141f9-6b20-4fb2-8e15-21d47feeb82b.png',
+        'pic1': 'https://images.launchbox-app.com/fcf43f67-5df7-4042-85a3-b269310c1bd0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=ym82TIiO02A&list=PLn4LsJg-62UYw7Ke6S8NkTwiQrcbcx1jq&index=1',
     },
     'SLPM65608': {
         'id': 'SLPM65608',
         'title': '3LDK - Shiawase ni Narou yo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65608/SLPM-65608-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24402,7 +24402,7 @@ games_ntsc_j = {
     'SLPM65607': {
         'id': 'SLPM65607',
         'title': '3LDK - Shiawase ni Narou yo (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65607/SLPM-65607-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24410,7 +24410,7 @@ games_ntsc_j = {
     'SLPM65008': {
         'id': 'SLPM65008',
         'title': '7 Blades',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65008/SLPM-65008-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24418,7 +24418,7 @@ games_ntsc_j = {
     'SLPM65057': {
         'id': 'SLPM65057',
         'title': '7 Blades',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65057/SLPM-65057-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24426,7 +24426,7 @@ games_ntsc_j = {
     'SLPS20509': {
         'id': 'SLPS20509',
         'title': '81diver',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20509/SLPS-20509-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24434,7 +24434,7 @@ games_ntsc_j = {
     'SLPS20006': {
         'id': 'SLPS20006',
         'title': 'A6 - A Ressha de Ikou 6',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20006/SLPS-20006-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24442,7 +24442,7 @@ games_ntsc_j = {
     'SLPS25906': {
         'id': 'SLPS25906',
         'title': 'ADK Damashii',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25906/SLPS-25906-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24450,7 +24450,7 @@ games_ntsc_j = {
     'SLPS25052': {
         'id': 'SLPS25052',
         'title': 'Ace Combat 04 - Shattered Skies',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25052.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24458,7 +24458,7 @@ games_ntsc_j = {
     'SLPS73205': {
         'id': 'SLPS73205',
         'title': 'Ace Combat 04 - Shattered Skies',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73205/SLPS-73205-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24466,7 +24466,7 @@ games_ntsc_j = {
     'SLPS73410': {
         'id': 'SLPS73410',
         'title': 'Ace Combat 04 - Shattered Skies',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73410/SLPS-73410-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24474,31 +24474,31 @@ games_ntsc_j = {
     'SCKA20042': {
         'id': 'SCKA20042',
         'title': 'Ace Combat 5 - The Unsung War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20042.jpg',
+        'pic0': 'https://images.launchbox-app.com//0a29661a-9080-4022-bdb5-8fc1c5db3044.png',
+        'pic1': 'https://images.launchbox-app.com//08622bb1-5cd1-4a96-a805-c132a24d583d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y6__YBUTxkI&list=PLB5A294C912C49005&index=1',
     },
     'SLPS25418': {
         'id': 'SLPS25418',
         'title': 'Ace Combat 5 - The Unsung War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25418.jpg',
+        'pic0': 'https://images.launchbox-app.com//0a29661a-9080-4022-bdb5-8fc1c5db3044.png',
+        'pic1': 'https://images.launchbox-app.com//08622bb1-5cd1-4a96-a805-c132a24d583d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y6__YBUTxkI&list=PLB5A294C912C49005&index=1',
     },
     'SLPS73218': {
         'id': 'SLPS73218',
         'title': 'Ace Combat 5 - The Unsung War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73218.jpg',
+        'pic0': 'https://images.launchbox-app.com//0a29661a-9080-4022-bdb5-8fc1c5db3044.png',
+        'pic1': 'https://images.launchbox-app.com//08622bb1-5cd1-4a96-a805-c132a24d583d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Y6__YBUTxkI&list=PLB5A294C912C49005&index=1',
     },
     'SCKA20058': {
         'id': 'SCKA20058',
         'title': 'Action Romance Bumpy Trot',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20058.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24506,7 +24506,7 @@ games_ntsc_j = {
     'SLPM65061': {
         'id': 'SLPM65061',
         'title': 'Adventure of Tokyo Disney Sea - Ushinawareta Houseki no Himitsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65061/SLPM-65061-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24514,7 +24514,7 @@ games_ntsc_j = {
     'SLPM62301': {
         'id': 'SLPM62301',
         'title': 'Aerobics Revolution',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62301/SLPM-62301-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24522,7 +24522,7 @@ games_ntsc_j = {
     'SLPM65482': {
         'id': 'SLPM65482',
         'title': 'After... Wasureenu Kizuna',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65482/SLPM-65482-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24530,7 +24530,7 @@ games_ntsc_j = {
     'SLPM65481': {
         'id': 'SLPM65481',
         'title': 'After... Wasureenu Kizuna (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65481/SLPM-65481-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24538,7 +24538,7 @@ games_ntsc_j = {
     'SLPM62076': {
         'id': 'SLPM62076',
         'title': 'Age of Empires II - The Age of Kings',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62076/SLPM-62076-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24546,7 +24546,7 @@ games_ntsc_j = {
     'SLPS25225': {
         'id': 'SLPS25225',
         'title': 'Ai yori Aoshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25225/SLPS-25225-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24554,7 +24554,7 @@ games_ntsc_j = {
     'SLPS25224': {
         'id': 'SLPS25224',
         'title': 'Ai yori Aoshi (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25224/SLPS-25224-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24562,7 +24562,7 @@ games_ntsc_j = {
     'SLPM65922': {
         'id': 'SLPM65922',
         'title': 'Aikagi - Nukumori to Hidamari no Naka de',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65922/SLPM-65922-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24570,7 +24570,7 @@ games_ntsc_j = {
     'SLPS25274': {
         'id': 'SLPS25274',
         'title': 'Aikagi - Nukumori to Hidamari no Naka de',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25274/SLPS-25274-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24578,7 +24578,7 @@ games_ntsc_j = {
     'SLPM65844': {
         'id': 'SLPM65844',
         'title': 'Air',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65844/SLPM-65844-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24586,7 +24586,7 @@ games_ntsc_j = {
     'SLPM66982': {
         'id': 'SLPM66982',
         'title': 'Air',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66982/SLPM-66982-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24594,7 +24594,7 @@ games_ntsc_j = {
     'SLPS25127': {
         'id': 'SLPS25127',
         'title': 'Air',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25127/SLPS-25127-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24602,7 +24602,7 @@ games_ntsc_j = {
     'SLPM65486': {
         'id': 'SLPM65486',
         'title': 'AirForce Delta - Blue Wing Knights',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65486/SLPM-65486-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24610,7 +24610,7 @@ games_ntsc_j = {
     'SLPM65722': {
         'id': 'SLPM65722',
         'title': 'AirForce Delta - Blue Wing Knights',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65722/SLPM-65722-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24618,15 +24618,15 @@ games_ntsc_j = {
     'SLKA25133': {
         'id': 'SLKA25133',
         'title': 'AirForce Delta Strike',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/a5e965ef-02a3-4cf7-a05e-ab4aa46bfd9e.png',
+        'pic0': 'https://images.launchbox-app.com/03cfdefa-bb55-4fea-a57b-9913b9618e45.png',
+        'pic1': 'https://images.launchbox-app.com/c3f0b5e5-a58c-4bcc-8e84-968337ae257f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=qMiSm-5eGnU',
     },
     'SLPS20196': {
         'id': 'SLPS20196',
         'title': 'Akagawa Jirou - Tsuki no Hikari - Shizumeru Kane no Satsujin',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20196/SLPS-20196-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24634,7 +24634,7 @@ games_ntsc_j = {
     'SLPS20415': {
         'id': 'SLPS20415',
         'title': 'Akagawa Jirou - Tsuki no Hikari - Shizumeru Kane no Satsujin',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20415/SLPS-20415-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24642,7 +24642,7 @@ games_ntsc_j = {
     'SLPM62269': {
         'id': 'SLPM62269',
         'title': 'Akagi - Yami ni Oritatta Tensai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62269/SLPM-62269-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24650,7 +24650,7 @@ games_ntsc_j = {
     'SLPM55006': {
         'id': 'SLPM55006',
         'title': 'Akaneiro ni Somaru Saka - Parallel',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55006/SLPM-55006-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24658,7 +24658,7 @@ games_ntsc_j = {
     'SLPS20150': {
         'id': 'SLPS20150',
         'title': 'Akira Psycho Ball',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20150.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24666,7 +24666,7 @@ games_ntsc_j = {
     'SLPM65151': {
         'id': 'SLPM65151',
         'title': 'Akudaikan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65151/SLPM-65151-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24674,7 +24674,7 @@ games_ntsc_j = {
     'SLPM65339': {
         'id': 'SLPM65339',
         'title': 'Akudaikan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65339/SLPM-65339-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24690,7 +24690,7 @@ games_ntsc_j = {
     'SLPS20181': {
         'id': 'SLPS20181',
         'title': 'Alpine Racer 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20181/SLPS-20181-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24698,7 +24698,7 @@ games_ntsc_j = {
     'SLPS25918': {
         'id': 'SLPS25918',
         'title': 'Amagami',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25918/SLPS-25918-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24706,7 +24706,7 @@ games_ntsc_j = {
     'SLPS25987': {
         'id': 'SLPS25987',
         'title': 'Amagami (ebKore Plus)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25987/SLPS-25987-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24714,7 +24714,7 @@ games_ntsc_j = {
     'SLPS25989': {
         'id': 'SLPS25989',
         'title': 'Amagami (ebKore Plus)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25989/SLPS-25989-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24722,7 +24722,7 @@ games_ntsc_j = {
     'SLPS25702': {
         'id': 'SLPS25702',
         'title': 'Amagoushi no Yakata',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25702/SLPS-25702-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24730,7 +24730,7 @@ games_ntsc_j = {
     'SLPS25847': {
         'id': 'SLPS25847',
         'title': 'Amagoushi no Yakata - Ichiyanagi Nagomu, Saisho no Junan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25847/SLPS-25847-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24738,7 +24738,7 @@ games_ntsc_j = {
     'SLPS25106': {
         'id': 'SLPS25106',
         'title': 'America Oudan Ultra Quiz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25106/SLPS-25106-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24746,7 +24746,7 @@ games_ntsc_j = {
     'SLPS25229': {
         'id': 'SLPS25229',
         'title': 'America Oudan Ultra Quiz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25229/SLPS-25229-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24754,7 +24754,7 @@ games_ntsc_j = {
     'SLPM55085': {
         'id': 'SLPM55085',
         'title': 'Angel Profile',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55085/SLPM-55085-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24762,7 +24762,7 @@ games_ntsc_j = {
     'SLPM66709': {
         'id': 'SLPM66709',
         'title': 'Angel Profile',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66709/SLPM-66709-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24770,7 +24770,7 @@ games_ntsc_j = {
     'SLPM65828': {
         'id': 'SLPM65828',
         'title': 'Angel Wish - Kimi no Egao ni Chu!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65828/SLPM-65828-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24778,7 +24778,7 @@ games_ntsc_j = {
     'SLPM65513': {
         'id': 'SLPM65513',
         'title': "Angel's Feather",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65513/SLPM-65513-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24786,7 +24786,7 @@ games_ntsc_j = {
     'SLPM65512': {
         'id': 'SLPM65512',
         'title': "Angel's Feather (Shokai Genteiban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65512/SLPM-65512-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24794,7 +24794,7 @@ games_ntsc_j = {
     'SLPM65943': {
         'id': 'SLPM65943',
         'title': "Angel's Feather - Kuro no Zan'ei",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65943/SLPM-65943-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24802,7 +24802,7 @@ games_ntsc_j = {
     'SLPM65239': {
         'id': 'SLPM65239',
         'title': 'Angelic Concert',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65239/SLPM-65239-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24810,7 +24810,7 @@ games_ntsc_j = {
     'SLPM65715': {
         'id': 'SLPM65715',
         'title': 'Angelique Etoile',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65715/SLPM-65715-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24818,7 +24818,7 @@ games_ntsc_j = {
     'SLPM66524': {
         'id': 'SLPM66524',
         'title': 'Angelique Etoile',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66524/SLPM-66524-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24826,7 +24826,7 @@ games_ntsc_j = {
     'SLPM66938': {
         'id': 'SLPM66938',
         'title': 'Angelique Etoile',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66938/SLPM-66938-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24834,7 +24834,7 @@ games_ntsc_j = {
     'SLPM65714': {
         'id': 'SLPM65714',
         'title': 'Angelique Etoile (Premium Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65714/SLPM-65714-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24842,7 +24842,7 @@ games_ntsc_j = {
     'SLPM62022': {
         'id': 'SLPM62022',
         'title': 'Angelique Trois',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62022/SLPM-62022-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24850,7 +24850,7 @@ games_ntsc_j = {
     'SLPM62021': {
         'id': 'SLPM62021',
         'title': 'Angelique Trois (Premium Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62021/SLPM-62021-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24858,7 +24858,7 @@ games_ntsc_j = {
     'SLPM65044': {
         'id': 'SLPM65044',
         'title': 'Angelique Trois - Aizouban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65044/SLPM-65044-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24866,7 +24866,7 @@ games_ntsc_j = {
     'SLPM65159': {
         'id': 'SLPM65159',
         'title': 'Angelique Trois - Aizouban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65159/SLPM-65159-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24874,7 +24874,7 @@ games_ntsc_j = {
     'SLPM65541': {
         'id': 'SLPM65541',
         'title': 'Angelique Trois - Aizouban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65541/SLPM-65541-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24882,7 +24882,7 @@ games_ntsc_j = {
     'SLPM66006': {
         'id': 'SLPM66006',
         'title': 'Angelique Trois - Aizouban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66006/SLPM-66006-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24890,7 +24890,7 @@ games_ntsc_j = {
     'SLPM65037': {
         'id': 'SLPM65037',
         'title': 'Angelique Trois - Aizouban (Shokai Gentei Package)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65037/SLPM-65037-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24898,7 +24898,7 @@ games_ntsc_j = {
     'SLPM65736': {
         'id': 'SLPM65736',
         'title': 'Ao no mama de...',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65736/SLPM-65736-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24906,7 +24906,7 @@ games_ntsc_j = {
     'SLPM65735': {
         'id': 'SLPM65735',
         'title': 'Ao no mama de... (Treasure Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65735/SLPM-65735-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24914,7 +24914,7 @@ games_ntsc_j = {
     'SLPM66959': {
         'id': 'SLPM66959',
         'title': 'Aoi Shiro',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66959/SLPM-66959-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24922,7 +24922,7 @@ games_ntsc_j = {
     'SLPM66958': {
         'id': 'SLPM66958',
         'title': 'Aoi Shiro (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66958/SLPM-66958-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24930,7 +24930,7 @@ games_ntsc_j = {
     'SLPS25749': {
         'id': 'SLPS25749',
         'title': 'Aoi Sora no Neosphere - Nanoca Flanka Hatsumei Koubouki 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25749/SLPS-25749-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24938,7 +24938,7 @@ games_ntsc_j = {
     'SLPS25748': {
         'id': 'SLPS25748',
         'title': 'Aoi Sora no Neosphere - Nanoca Flanka Hatsumei Koubouki 2 (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25748/SLPS-25748-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24946,7 +24946,7 @@ games_ntsc_j = {
     'SLPS25514': {
         'id': 'SLPS25514',
         'title': 'Aoi Umi no Tristia - Nanoca Flanka Hatsumei Koubouki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25514/SLPS-25514-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24954,7 +24954,7 @@ games_ntsc_j = {
     'SLPS25700': {
         'id': 'SLPS25700',
         'title': 'Aoi Umi no Tristia - Nanoca Flanka Hatsumei Koubouki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25700/SLPS-25700-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24962,7 +24962,7 @@ games_ntsc_j = {
     'SLPS25513': {
         'id': 'SLPS25513',
         'title': 'Aoi Umi no Tristia - Nanoca Flanka Hatsumei Koubouki (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25513/SLPS-25513-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24970,15 +24970,15 @@ games_ntsc_j = {
     'SCCS40001': {
         'id': 'SCCS40001',
         'title': 'Ape Escape 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCCS-40001.jpg',
+        'pic0': 'https://images.launchbox-app.com/a3d22b07-e19e-4592-9f0b-f37426354cc9.png',
+        'pic1': 'https://images.launchbox-app.com/1c5c8370-5dda-46db-be73-a587e88c304f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=RZpIFX57cnY',
     },
     'SLPM65710': {
         'id': 'SLPM65710',
         'title': 'Apocripha-0',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65710/SLPM-65710-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24986,7 +24986,7 @@ games_ntsc_j = {
     'SLPM66551': {
         'id': 'SLPM66551',
         'title': 'Appleseed EX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66551/SLPM-66551-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -24994,7 +24994,7 @@ games_ntsc_j = {
     'SLKA25161': {
         'id': 'SLKA25161',
         'title': 'Aqua Kids',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25161.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25002,7 +25002,7 @@ games_ntsc_j = {
     'SLPM65670': {
         'id': 'SLPM65670',
         'title': 'Aqua Kids',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65670/SLPM-65670-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25010,7 +25010,7 @@ games_ntsc_j = {
     'SLPS20027': {
         'id': 'SLPS20027',
         'title': 'Aquaqua',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20027/SLPS-20027-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25018,7 +25018,7 @@ games_ntsc_j = {
     'SLPM66847': {
         'id': 'SLPM66847',
         'title': 'Arabians Lost - The Engagement on Desert',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66847/SLPM-66847-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25026,7 +25026,7 @@ games_ntsc_j = {
     'SLKA25371': {
         'id': 'SLKA25371',
         'title': 'Arangjeon - Breakblow',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25371.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25034,7 +25034,7 @@ games_ntsc_j = {
     'SCKA20012': {
         'id': 'SCKA20012',
         'title': 'Arc the Lad - Jeongryeongui Hwanghon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20012.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25042,7 +25042,7 @@ games_ntsc_j = {
     'SCAJ20038': {
         'id': 'SCAJ20038',
         'title': 'Arc the Lad - Jing Ling Zhi Huang Hun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20038.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25050,7 +25050,7 @@ games_ntsc_j = {
     'SCAJ20019': {
         'id': 'SCAJ20019',
         'title': 'Arc the Lad - Seirei no Tasogare',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20019.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25058,7 +25058,7 @@ games_ntsc_j = {
     'SCPS15041': {
         'id': 'SCPS15041',
         'title': 'Arc the Lad - Seirei no Tasogare',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15041/SCPS-15041-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25066,7 +25066,7 @@ games_ntsc_j = {
     'SCPS15040': {
         'id': 'SCPS15040',
         'title': 'Arc the Lad - Seirei no Tasogare (Premium Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15040/SCPS-15040-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25074,23 +25074,23 @@ games_ntsc_j = {
     'SLPM55106': {
         'id': 'SLPM55106',
         'title': 'Arcana Heart',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55106/SLPM-55106-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/bf54e81c-e620-4b29-8b0f-57f62c0c0c45.png',
+        'pic1': 'https://images.launchbox-app.com/a23918cc-4648-445b-a014-ec27fc4ebe20.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5y9m3cai268&list=PLFCND4El7mE4wQJtrWm_I9i3f-Y1pH3k2&index=1',
     },
     'SLPM66850': {
         'id': 'SLPM66850',
         'title': 'Arcana Heart',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66850.jpg',
+        'pic0': 'https://images.launchbox-app.com/bf54e81c-e620-4b29-8b0f-57f62c0c0c45.png',
+        'pic1': 'https://images.launchbox-app.com/a23918cc-4648-445b-a014-ec27fc4ebe20.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5y9m3cai268&list=PLFCND4El7mE4wQJtrWm_I9i3f-Y1pH3k2&index=1',
     },
     'SLPM55168': {
         'id': 'SLPM55168',
         'title': 'Arcobaleno!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55168/SLPM-55168-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25098,7 +25098,7 @@ games_ntsc_j = {
     'SLPM55169': {
         'id': 'SLPM55169',
         'title': 'Arcobaleno!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55169/SLPM-55169-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25106,15 +25106,15 @@ games_ntsc_j = {
     'SLPM66468': {
         'id': 'SLPM66468',
         'title': 'Area 51',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66468/SLPM-66468-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/258285d0-7bb1-4c45-ac6e-aeb81df7a2bc.png',
+        'pic1': 'https://images.launchbox-app.com/f645d497-f74b-4118-bda7-536f17491228.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1q-2G6sUWqY&list=PLO4jlmGoc6uAe8asuAlK2RrLmFrhzP0fn&index=1',
     },
     'SCAJ20016': {
         'id': 'SCAJ20016',
         'title': 'Argus Zhanshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20016/SCAJ-20016-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25122,7 +25122,7 @@ games_ntsc_j = {
     'SCAJ20003': {
         'id': 'SCAJ20003',
         'title': 'Argus no Senshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20003.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25130,7 +25130,7 @@ games_ntsc_j = {
     'SLPS25178': {
         'id': 'SLPS25178',
         'title': 'Argus no Senshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25178.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25138,7 +25138,7 @@ games_ntsc_j = {
     'SCKA20006': {
         'id': 'SCKA20006',
         'title': 'Argus-ui Jeonsa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20006/SCKA-20006-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25146,7 +25146,7 @@ games_ntsc_j = {
     'SLPM66536': {
         'id': 'SLPM66536',
         'title': 'Aria - The Natural - Tooi Yume no Mirage',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66536/SLPM-66536-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25154,7 +25154,7 @@ games_ntsc_j = {
     'SLPM66967': {
         'id': 'SLPM66967',
         'title': 'Aria - The Natural - Tooi Yume no Mirage',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66967/SLPM-66967-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25162,7 +25162,7 @@ games_ntsc_j = {
     'SLPM55014': {
         'id': 'SLPM55014',
         'title': 'Aria - The Origination - Aoi Hoshi no El Cielo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55014/SLPM-55014-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25170,7 +25170,7 @@ games_ntsc_j = {
     'SLPM55282': {
         'id': 'SLPM55282',
         'title': 'Armen Noir',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55282/SLPM-55282-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25194,7 +25194,7 @@ games_ntsc_j = {
     'SLPM65441': {
         'id': 'SLPM65441',
         'title': 'Ashita no Joe - Masshiro ni Moe Tsukiro!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65441/SLPM-65441-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25202,7 +25202,7 @@ games_ntsc_j = {
     'SLPM65625': {
         'id': 'SLPM65625',
         'title': 'Ashita no Joe - Masshiro ni Moe Tsukiro!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65625/SLPM-65625-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25210,7 +25210,7 @@ games_ntsc_j = {
     'SLKA15023': {
         'id': 'SLKA15023',
         'title': 'Assault Suits Valken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15023/SLKA-15023-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25218,7 +25218,7 @@ games_ntsc_j = {
     'SLPM62501': {
         'id': 'SLPM62501',
         'title': 'Assault Suits Valken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62501/SLPM-62501-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25226,7 +25226,7 @@ games_ntsc_j = {
     'SLAJ25037': {
         'id': 'SLAJ25037',
         'title': 'Astro Boy - Tetsuwan Atom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25037.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25234,7 +25234,7 @@ games_ntsc_j = {
     'SLPM65551': {
         'id': 'SLPM65551',
         'title': 'Astro Boy - Tetsuwan Atom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65551/SLPM-65551-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25242,7 +25242,7 @@ games_ntsc_j = {
     'SLKA25159': {
         'id': 'SLKA25159',
         'title': 'Astro Boy Atom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25159/SLKA-25159-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25250,7 +25250,7 @@ games_ntsc_j = {
     'SCAJ20089': {
         'id': 'SCAJ20089',
         'title': 'Athens 2004',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20089.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25258,7 +25258,7 @@ games_ntsc_j = {
     'SCKA20031': {
         'id': 'SCKA20031',
         'title': 'Athens 2004',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20031.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25266,7 +25266,7 @@ games_ntsc_j = {
     'SCPS15074': {
         'id': 'SCPS15074',
         'title': 'Athens 2004',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15074/SCPS-15074-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25274,15 +25274,15 @@ games_ntsc_j = {
     'SLPM65124': {
         'id': 'SLPM65124',
         'title': 'Auto Modellista',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65124.jpg',
+        'pic0': 'https://images.launchbox-app.com/5f8a56cb-e2d4-4b78-8675-287101b58e3d.png',
+        'pic1': 'https://images.launchbox-app.com/a9c7138e-2f3c-4575-97f3-760a1349dd3a.png',
+        'snd0': 'https://www.youtube.com/watch?v=6q5ZOfcCM9k&list=PL577EB417A7C2CCF8&index=1',
     },
     'SLPM65183': {
         'id': 'SLPM65183',
         'title': 'Auto Modellista (Modem Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65183/SLPM-65183-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25290,7 +25290,7 @@ games_ntsc_j = {
     'SLPM65286': {
         'id': 'SLPM65286',
         'title': 'Auto Modellista - U.S.-Tuned',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65286/SLPM-65286-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25298,7 +25298,7 @@ games_ntsc_j = {
     'SLPM66491': {
         'id': 'SLPM66491',
         'title': "Ayakashibito - Gen'you Ibunroku",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66491/SLPM-66491-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25306,7 +25306,7 @@ games_ntsc_j = {
     'SLPM66862': {
         'id': 'SLPM66862',
         'title': "Ayakashibito - Gen'you Ibunroku",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66862/SLPM-66862-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25314,7 +25314,7 @@ games_ntsc_j = {
     'SLPS25818': {
         'id': 'SLPS25818',
         'title': 'Bakumatsu Renka - Karyuu Kenshiden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25818/SLPS-25818-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25322,7 +25322,7 @@ games_ntsc_j = {
     'SLPS25817': {
         'id': 'SLPS25817',
         'title': 'Bakumatsu Renka - Karyuu Kenshiden (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25817/SLPS-25817-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25330,7 +25330,7 @@ games_ntsc_j = {
     'SLPM65835': {
         'id': 'SLPM65835',
         'title': 'Bakumatsu Renka - Shinsengumi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65835/SLPM-65835-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25338,7 +25338,7 @@ games_ntsc_j = {
     'SLPM65234': {
         'id': 'SLPM65234',
         'title': 'Bakusou Dekotora Densetsu - Otoko Hanamichi Yume Roman',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65234/SLPM-65234-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25346,7 +25346,7 @@ games_ntsc_j = {
     'SCPS15062': {
         'id': 'SCPS15062',
         'title': 'Bakusou Mountain Bikers',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15062/SCPS-15062-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25354,7 +25354,7 @@ games_ntsc_j = {
     'SLPM66390': {
         'id': 'SLPM66390',
         'title': 'Bara no Ki ni Bara no Hanasaku - Das Versprechen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66390/SLPM-66390-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25362,9 +25362,9 @@ games_ntsc_j = {
     'SLKA15001': {
         'id': 'SLKA15001',
         'title': 'Barbarian',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-15001/SCKA-15001-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//31d7190a-1fbe-43da-82c0-0d067486fb19.png',
+        'pic1': 'https://images.launchbox-app.com//967fc856-e492-4299-b464-2153910cd279.jpg',
         #'snd0':
     },
     'SLPS20266': {
@@ -25378,39 +25378,39 @@ games_ntsc_j = {
     'SLKA25330': {
         'id': 'SLKA25330',
         'title': 'Battlefield 2 - Modern Combat',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25330/SLKA-25330-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//93de1a2a-30e1-41eb-9561-691f4fc69a6c.png',
+        'pic1': 'https://images.launchbox-app.com//acd1cf6d-ccf2-4b58-9f48-65859811220f.jpg',
         #'snd0':
     },
     'SLPM55034': {
         'id': 'SLPM55034',
         'title': 'Battlefield 2 - Modern Combat',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55034/SLPM-55034-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//93de1a2a-30e1-41eb-9561-691f4fc69a6c.png',
+        'pic1': 'https://images.launchbox-app.com//acd1cf6d-ccf2-4b58-9f48-65859811220f.jpg',
         #'snd0':
     },
     'SLPM66206': {
         'id': 'SLPM66206',
         'title': 'Battlefield 2 - Modern Combat',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66206.jpg',
+        'pic0': 'https://images.launchbox-app.com//93de1a2a-30e1-41eb-9561-691f4fc69a6c.png',
+        'pic1': 'https://images.launchbox-app.com//acd1cf6d-ccf2-4b58-9f48-65859811220f.jpg',
         #'snd0':
     },
     'SLPM66651': {
         'id': 'SLPM66651',
         'title': 'Battlefield 2 - Modern Combat',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66651.jpg',
+        'pic0': 'https://images.launchbox-app.com//93de1a2a-30e1-41eb-9561-691f4fc69a6c.png',
+        'pic1': 'https://images.launchbox-app.com//acd1cf6d-ccf2-4b58-9f48-65859811220f.jpg',
         #'snd0':
     },
     'SLPS25304': {
         'id': 'SLPS25304',
         'title': 'Beast Sapp',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25304.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25418,7 +25418,7 @@ games_ntsc_j = {
     'SLPM66181': {
         'id': 'SLPM66181',
         'title': 'Beat Down',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66181/SLPM-66181-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25426,7 +25426,7 @@ games_ntsc_j = {
     'SLPM66819': {
         'id': 'SLPM66819',
         'title': 'Beat Down',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66819.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25434,7 +25434,7 @@ games_ntsc_j = {
     'SLPS25474': {
         'id': 'SLPS25474',
         'title': 'Beck - The Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25474/SLPS-25474-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25442,7 +25442,7 @@ games_ntsc_j = {
     'SLKA25213': {
         'id': 'SLKA25213',
         'title': 'Berserk - Cheonnyeonjegug-ui Mae Pyeon - Seongmajeongi-ui Jang',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25213.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25450,7 +25450,7 @@ games_ntsc_j = {
     'SLPM65688': {
         'id': 'SLPM65688',
         'title': 'Berserk - Millennium Falcon-hen - Seima Senki no Shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65688/SLPM-65688-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25466,7 +25466,7 @@ games_ntsc_j = {
     'SLPS25658': {
         'id': 'SLPS25658',
         'title': 'Binchou-tan - Shiawase Goyomi (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25658/SLPS-25658-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25474,87 +25474,87 @@ games_ntsc_j = {
     'SLPM55143': {
         'id': 'SLPM55143',
         'title': 'Biohazard - Code - Veronica - Kanzenban',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55143/SLPM-55143-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/417b02fd-65f4-45b2-85e8-95b953adace2.png',
+        'pic1': 'https://images.launchbox-app.com/6dbc7bc4-be7b-4bb3-b846-e7037219f8a5.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_iQXXqpIgsY&list=PLmAjrkj1KHpKezCMrDT2xWiRe0nlo5eFU&index=1',
     },
     'SLPM65022': {
         'id': 'SLPM65022',
         'title': 'Biohazard - Code - Veronica - Kanzenban',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65022.jpg',
+        'pic0': 'https://images.launchbox-app.com/417b02fd-65f4-45b2-85e8-95b953adace2.png',
+        'pic1': 'https://images.launchbox-app.com/6dbc7bc4-be7b-4bb3-b846-e7037219f8a5.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_iQXXqpIgsY&list=PLmAjrkj1KHpKezCMrDT2xWiRe0nlo5eFU&index=1',
     },
     'SLPM65357': {
         'id': 'SLPM65357',
         'title': 'Biohazard - Code - Veronica - Kanzenban',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65357/SLPM-65357-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/417b02fd-65f4-45b2-85e8-95b953adace2.png',
+        'pic1': 'https://images.launchbox-app.com/6dbc7bc4-be7b-4bb3-b846-e7037219f8a5.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_iQXXqpIgsY&list=PLmAjrkj1KHpKezCMrDT2xWiRe0nlo5eFU&index=1',
     },
     'SLPM66520': {
         'id': 'SLPM66520',
         'title': 'Biohazard - Code - Veronica - Kanzenban',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66520/SLPM-66520-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/417b02fd-65f4-45b2-85e8-95b953adace2.png',
+        'pic1': 'https://images.launchbox-app.com/6dbc7bc4-be7b-4bb3-b846-e7037219f8a5.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=_iQXXqpIgsY&list=PLmAjrkj1KHpKezCMrDT2xWiRe0nlo5eFU&index=1',
     },
     'SLPM65428': {
         'id': 'SLPM65428',
         'title': 'Biohazard - Outbreak',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65428.jpg',
+        'pic0': 'https://images.launchbox-app.com/383007d8-1f01-4e8c-b0b6-c9afa301d20d.png',
+        'pic1': 'https://images.launchbox-app.com/b29cf055-f5e8-4503-881d-e0247ac568d2.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=KFVYCDnafwo&list=PLCAE88F4BE9EB70B6&index=2',
     },
     'SLPM74201': {
         'id': 'SLPM74201',
         'title': 'Biohazard - Outbreak',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74201/SLPM-74201-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/383007d8-1f01-4e8c-b0b6-c9afa301d20d.png',
+        'pic1': 'https://images.launchbox-app.com/b29cf055-f5e8-4503-881d-e0247ac568d2.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=KFVYCDnafwo&list=PLCAE88F4BE9EB70B6&index=2',
     },
     'SLPM66213': {
         'id': 'SLPM66213',
         'title': 'Biohazard 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66213.jpg',
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM74229': {
         'id': 'SLPM74229',
         'title': 'Biohazard 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74229/SLPM-74229-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM74262': {
         'id': 'SLPM74262',
         'title': 'Biohazard 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74262/SLPM-74262-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM74288': {
         'id': 'SLPM74288',
         'title': 'Biohazard 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74288/SLPM-74288-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM65348': {
         'id': 'SLPM65348',
         'title': 'Bistro Cupid 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65348/SLPM-65348-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25562,7 +25562,7 @@ games_ntsc_j = {
     'SLPM65347': {
         'id': 'SLPM65347',
         'title': 'Bistro Cupid 2 (Tokubetsuban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65347/SLPM-65347-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25571,38 +25571,38 @@ games_ntsc_j = {
         'id': 'SLKA25372',
         'title': 'Black',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/a3a008d1-d3df-462b-892d-7bd204c95770.png',
+        'pic1': 'https://images.launchbox-app.com/4b1d5651-cd78-43e8-b497-f1d1ce006383.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=L7TbG_vNdcY&list=PLaoclNLi3IsWFy2fd2BBv5z3WiWWDlKD8&index=1',
     },
     'SLPM66354': {
         'id': 'SLPM66354',
         'title': 'Black',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66354/SLPM-66354-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/a3a008d1-d3df-462b-892d-7bd204c95770.png',
+        'pic1': 'https://images.launchbox-app.com/4b1d5651-cd78-43e8-b497-f1d1ce006383.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=L7TbG_vNdcY&list=PLaoclNLi3IsWFy2fd2BBv5z3WiWWDlKD8&index=1',
     },
     'SLPM66731': {
         'id': 'SLPM66731',
         'title': 'Black',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66731/SLPM-66731-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/a3a008d1-d3df-462b-892d-7bd204c95770.png',
+        'pic1': 'https://images.launchbox-app.com/4b1d5651-cd78-43e8-b497-f1d1ce006383.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=L7TbG_vNdcY&list=PLaoclNLi3IsWFy2fd2BBv5z3WiWWDlKD8&index=1',
     },
     'SLPM66961': {
         'id': 'SLPM66961',
         'title': 'Black',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66961/SLPM-66961-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/a3a008d1-d3df-462b-892d-7bd204c95770.png',
+        'pic1': 'https://images.launchbox-app.com/4b1d5651-cd78-43e8-b497-f1d1ce006383.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=L7TbG_vNdcY&list=PLaoclNLi3IsWFy2fd2BBv5z3WiWWDlKD8&index=1',
     },
     'SCPS15087': {
         'id': 'SCPS15087',
         'title': 'Bleach - Erabareshi Tamashii',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15087/SCPS-15087-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25610,7 +25610,7 @@ games_ntsc_j = {
     'SCPS19331': {
         'id': 'SCPS19331',
         'title': 'Bleach - Erabareshi Tamashii',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19331/SCPS-19331-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25618,7 +25618,7 @@ games_ntsc_j = {
     'SCPS15007': {
         'id': 'SCPS15007',
         'title': 'Blood - The Last Vampire - Joukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15007/SCPS-15007-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25626,7 +25626,7 @@ games_ntsc_j = {
     'SCPS15112': {
         'id': 'SCPS15112',
         'title': 'Blood+ - Souyoku no Battle Rondo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15112/SCPS-15112-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25634,15 +25634,15 @@ games_ntsc_j = {
     'SLPM62055': {
         'id': 'SLPM62055',
         'title': 'Bloody Roar 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62055/SLPM-62055-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//3fdeebfd-3184-4cf3-a5f0-b1e8ba0f3567.png',
+        'pic1': 'https://images.launchbox-app.com//859b38a9-650f-45e1-a6a1-06a1cdae9712.jpg',
         #'snd0':
     },
     'SLPM65262': {
         'id': 'SLPM65262',
         'title': 'Bobobo-bo Bo-bobo - Hajike Matsuri',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65262/SLPM-65262-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25650,7 +25650,7 @@ games_ntsc_j = {
     'SLPM65912': {
         'id': 'SLPM65912',
         'title': 'Bobobo-bo Bo-bobo - Hajike Matsuri',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65912/SLPM-65912-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25658,7 +25658,7 @@ games_ntsc_j = {
     'SCPS15026': {
         'id': 'SCPS15026',
         'title': 'Boku no Natsuyasumi 2 - Umi no Bouken-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15026/SCPS-15026-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25666,7 +25666,7 @@ games_ntsc_j = {
     'SCPS19209': {
         'id': 'SCPS19209',
         'title': 'Boku no Natsuyasumi 2 - Umi no Bouken-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19209/SCPS-19209-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25674,7 +25674,7 @@ games_ntsc_j = {
     'SCPS19303': {
         'id': 'SCPS19303',
         'title': 'Boku no Natsuyasumi 2 - Umi no Bouken-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19303/SCPS-19303-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25682,7 +25682,7 @@ games_ntsc_j = {
     'SCPS11008': {
         'id': 'SCPS11008',
         'title': 'Boku to Maou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11008/SCPS-11008-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25690,7 +25690,7 @@ games_ntsc_j = {
     'SCPS19102': {
         'id': 'SCPS19102',
         'title': 'Boku to Maou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19102/SCPS-19102-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25698,7 +25698,7 @@ games_ntsc_j = {
     'SLPS25431': {
         'id': 'SLPS25431',
         'title': 'Bokujou Monogatari - Oh! Wonderful Life',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25431/SLPS-25431-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25706,7 +25706,7 @@ games_ntsc_j = {
     'SLPS25421': {
         'id': 'SLPS25421',
         'title': 'Bokujou Monogatari - Oh! Wonderful Life (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25421/SLPS-25421-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25714,7 +25714,7 @@ games_ntsc_j = {
     'SLPS73222': {
         'id': 'SLPS73222',
         'title': 'Bokujou Monogatari - Oh! Wonderful Life (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73222/SLPS-73222-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25722,7 +25722,7 @@ games_ntsc_j = {
     'SLPS20104': {
         'id': 'SLPS20104',
         'title': 'Bokujou Monogatari 3 - Heart ni Hi o Tsukete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20104/SLPS-20104-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25730,7 +25730,7 @@ games_ntsc_j = {
     'SLPS73003': {
         'id': 'SLPS73003',
         'title': 'Bokujou Monogatari 3 - Heart ni Hi o Tsukete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73003/SLPS-73003-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25738,7 +25738,7 @@ games_ntsc_j = {
     'SLPS73102': {
         'id': 'SLPS73102',
         'title': 'Bokujou Monogatari 3 - Heart ni Hi o Tsukete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73102/SLPS-73102-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25746,7 +25746,7 @@ games_ntsc_j = {
     'SLPS73109': {
         'id': 'SLPS73109',
         'title': 'Bokujou Monogatari 3 - Heart ni Hi o Tsukete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73109/SLPS-73109-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25754,7 +25754,7 @@ games_ntsc_j = {
     'SCPS15088': {
         'id': 'SCPS15088',
         'title': 'Bokura no Kazoku - My Family Growing Up in the 21st Century',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15088/SCPS-15088-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25770,7 +25770,7 @@ games_ntsc_j = {
     'SLPM65218': {
         'id': 'SLPM65218',
         'title': 'Bomberman Jetters',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65218/SLPM-65218-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25778,7 +25778,7 @@ games_ntsc_j = {
     'SLPM65485': {
         'id': 'SLPM65485',
         'title': 'Bomberman Jetters',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65485/SLPM-65485-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25842,7 +25842,7 @@ games_ntsc_j = {
     'SLPM67536': {
         'id': 'SLPM67536',
         'title': 'Bongsin Yeonui 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67536/SLPM-67536-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25850,7 +25850,7 @@ games_ntsc_j = {
     'SLPM65014': {
         'id': 'SLPM65014',
         'title': 'Bouken Jidai Katsugeki - Goemon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65014/SLPM-65014-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25858,7 +25858,7 @@ games_ntsc_j = {
     'SLPM65066': {
         'id': 'SLPM65066',
         'title': 'Bouken Jidai Katsugeki - Goemon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65066/SLPM-65066-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25866,7 +25866,7 @@ games_ntsc_j = {
     'SLPM65617': {
         'id': 'SLPM65617',
         'title': 'Bouken Jidai Katsugeki - Goemon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65617/SLPM-65617-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25874,7 +25874,7 @@ games_ntsc_j = {
     'SLPS25279': {
         'id': 'SLPS25279',
         'title': 'Bouken Shounen Club Gahou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25279/SLPS-25279-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25898,7 +25898,7 @@ games_ntsc_j = {
     'SCPS15111': {
         'id': 'SCPS15111',
         'title': 'Brave Story - Wataru no Bouken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15111/SCPS-15111-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25906,7 +25906,7 @@ games_ntsc_j = {
     'SCPS11013': {
         'id': 'SCPS11013',
         'title': 'Bravo Music',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11013/SCPS-11013-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25914,7 +25914,7 @@ games_ntsc_j = {
     'SCPS19105': {
         'id': 'SCPS19105',
         'title': 'Bravo Music',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19105/SCPS-19105-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25922,7 +25922,7 @@ games_ntsc_j = {
     'SCPS11023': {
         'id': 'SCPS11023',
         'title': 'Bravo Music - Chou Meikyoku-ban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11023/SCPS-11023-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25930,7 +25930,7 @@ games_ntsc_j = {
     'SCPS11019': {
         'id': 'SCPS11019',
         'title': 'Bravo Music - Chou Meikyoku-ban (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11019/SCPS-11019-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25938,7 +25938,7 @@ games_ntsc_j = {
     'SCPS11017': {
         'id': 'SCPS11017',
         'title': 'Bravo Music - Christmas Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11017/SCPS-11017-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25946,7 +25946,7 @@ games_ntsc_j = {
     'SLPM65196': {
         'id': 'SLPM65196',
         'title': 'Breath of Fire V - Dragon Quarter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65196/SLPM-65196-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25954,7 +25954,7 @@ games_ntsc_j = {
     'SLPM74410': {
         'id': 'SLPM74410',
         'title': 'Breath of Fire V - Dragon Quarter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74410/SLPM-74410-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25962,7 +25962,7 @@ games_ntsc_j = {
     'SLPS25356': {
         'id': 'SLPS25356',
         'title': 'Broken Sword - Nemureru Ryuu no Densetsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25356/SLPS-25356-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25970,7 +25970,7 @@ games_ntsc_j = {
     'SLPM66708': {
         'id': 'SLPM66708',
         'title': 'Brothers in Arms - Meiyo no Daishou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66708/SLPM-66708-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25978,7 +25978,7 @@ games_ntsc_j = {
     'SLPM62411': {
         'id': 'SLPM62411',
         'title': 'Buggy Grand Prix - Kattobi! Daisakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62411/SLPM-62411-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25986,7 +25986,7 @@ games_ntsc_j = {
     'SLKA25150': {
         'id': 'SLKA25150',
         'title': 'Bujingai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25150.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -25994,23 +25994,23 @@ games_ntsc_j = {
     'SLPS25879': {
         'id': 'SLPS25879',
         'title': 'Bully',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25879/SLPS-25879-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//6a6c0095-2a4b-4f88-a852-ca4f3296b22f.png',
+        'pic1': 'https://gamesdb-images.launchbox.gg/r2_b0293844-69aa-4b6a-99e5-c9729d9c7145.jpg',
         #'snd0':
     },
     'SLKA25260': {
         'id': 'SLKA25260',
         'title': 'Burnout Dominator',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/1bdc13f6-7612-4512-a276-a952951201d3.png',
+        'pic1': 'https://images.launchbox-app.com/92a6df04-aa5c-4895-8f49-51237a8c7c16.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Bxvw_VgJfOs&list=PLg_46xJq8ckvdJcJF5Wox4k2ASun8DhxT&index=1',
     },
     'SLPM65911': {
         'id': 'SLPM65911',
         'title': 'Cafe Lindbergh - Summer Season',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65911/SLPM-65911-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26018,7 +26018,7 @@ games_ntsc_j = {
     'SLPM65910': {
         'id': 'SLPM65910',
         'title': 'Cafe Lindbergh - Summer Season (Sweet Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65910/SLPM-65910-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26026,7 +26026,7 @@ games_ntsc_j = {
     'SLPM65294': {
         'id': 'SLPM65294',
         'title': 'Cafe Little Wish - Mahou no Recipe (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65294/SLPM-65294-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26034,23 +26034,23 @@ games_ntsc_j = {
     'SLPM66159': {
         'id': 'SLPM66159',
         'title': 'Call of Duty - Finest Hour',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66159/SLPM-66159-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/af2850da-cf89-4c06-8b90-53014ebcfd77.png',
+        'pic1': 'https://images.launchbox-app.com/9f0970e9-1f40-4bde-bb69-8e42a4b1c2e4.png',
+        'snd0': 'https://www.youtube.com/watch?v=TxqImKW98qE&list=PLm4Rqr5BVZfR9H732HDZyTEfRStONA7_U&index=2',
     },
     'SLPM66328': {
         'id': 'SLPM66328',
         'title': 'Call of Duty 2 - Big Red One',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66328/SLPM-66328-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/6e909a2d-a169-40f1-8e9d-266fbeb39cc0.png',
+        'pic1': 'https://images.launchbox-app.com/f781d0d4-4d13-45d1-9b30-e6f3cd924559.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=yOvqDX4Zpt8&list=PLNsKtTiwb8JFrPkG6L3MU3qnU6yzhGg5p&index=1',
     },
     'SLPM65448': {
         'id': 'SLPM65448',
         'title': 'Cambrian QTS - Kaseki ni Natte mo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65448/SLPM-65448-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26058,7 +26058,7 @@ games_ntsc_j = {
     'SLPS25219': {
         'id': 'SLPS25219',
         'title': 'Canary - Kono Omoi o Uta ni Nosete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25219/SLPS-25219-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26066,7 +26066,7 @@ games_ntsc_j = {
     'SLPM65923': {
         'id': 'SLPM65923',
         'title': 'Canvas - Sepia-iro no Motif',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65923/SLPM-65923-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26074,7 +26074,7 @@ games_ntsc_j = {
     'SLPS25223': {
         'id': 'SLPS25223',
         'title': 'Canvas - Sepia-iro no Motif',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25223/SLPS-25223-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26082,7 +26082,7 @@ games_ntsc_j = {
     'SLPM55187': {
         'id': 'SLPM55187',
         'title': 'Canvas 3 - Tanshoku no Pastel',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55187.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26090,7 +26090,7 @@ games_ntsc_j = {
     'SLPM65794': {
         'id': 'SLPM65794',
         'title': 'Capcom Fighting Jam',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65794/SLPM-65794-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26098,7 +26098,7 @@ games_ntsc_j = {
     'SLPM66586': {
         'id': 'SLPM66586',
         'title': 'Cartagra - Tamashii no Kunou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66586/SLPM-66586-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26106,7 +26106,7 @@ games_ntsc_j = {
     'SLPM66605': {
         'id': 'SLPM66605',
         'title': 'Castle Fantasia - Arihato Senki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66605/SLPM-66605-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26114,7 +26114,7 @@ games_ntsc_j = {
     'SLKA25082': {
         'id': 'SLKA25082',
         'title': 'Castlevania',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25082/SLKA-25082-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26122,7 +26122,7 @@ games_ntsc_j = {
     'SLPM65444': {
         'id': 'SLPM65444',
         'title': 'Castlevania',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65444.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26130,7 +26130,7 @@ games_ntsc_j = {
     'SLPM65406': {
         'id': 'SLPM65406',
         'title': 'Castlevania (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65406/SLPM-65406-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26138,7 +26138,7 @@ games_ntsc_j = {
     'SLPM66816': {
         'id': 'SLPM66816',
         'title': 'Chanter - Kimi no Uta ga Todoitara',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66816/SLPM-66816-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26146,7 +26146,7 @@ games_ntsc_j = {
     'SLPM66176': {
         'id': 'SLPM66176',
         'title': 'Chaos Field - New Order',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66176/SLPM-66176-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26154,31 +26154,31 @@ games_ntsc_j = {
     'SLKA25026': {
         'id': 'SLKA25026',
         'title': 'Chaos Legion',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25026.jpg',
+        'pic0': 'https://images.launchbox-app.com/f0c74e30-b7b6-4e54-98a0-61992dfbe709.png',
+        'pic1': 'https://images.launchbox-app.com/f965352b-6258-4f23-842e-d0573643f09e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xP4QvaUFwu0',
     },
     'SLPM65249': {
         'id': 'SLPM65249',
         'title': 'Chaos Legion',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65249.jpg',
+        'pic0': 'https://images.launchbox-app.com/f0c74e30-b7b6-4e54-98a0-61992dfbe709.png',
+        'pic1': 'https://images.launchbox-app.com/f965352b-6258-4f23-842e-d0573643f09e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xP4QvaUFwu0',
     },
     'SLPM66553': {
         'id': 'SLPM66553',
         'title': 'Chaos Wars',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/5fc7ee15-b348-46af-86e0-a01551bfbf53.jpg',
+        'pic0': 'https://images.launchbox-app.com/bf63e934-2d70-4797-aba5-5101282c7b08.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25444': {
         'id': 'SLPS25444',
         'title': 'Cherry Blossom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25444/SLPS-25444-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26186,7 +26186,7 @@ games_ntsc_j = {
     'SLPS25580': {
         'id': 'SLPS25580',
         'title': 'Chicken Little',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25580/SLPS-25580-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26194,7 +26194,7 @@ games_ntsc_j = {
     'SLPM65255': {
         'id': 'SLPM65255',
         'title': 'Chobits - Chii dake no Hito',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65255/SLPM-65255-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26202,7 +26202,7 @@ games_ntsc_j = {
     'SLPM66001': {
         'id': 'SLPM66001',
         'title': 'Chocolat - Maid Cafe Curio',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66001/SLPM-66001-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26210,7 +26210,7 @@ games_ntsc_j = {
     'SLPM65207': {
         'id': 'SLPM65207',
         'title': 'Chou Battle Houshin',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65207.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26226,7 +26226,7 @@ games_ntsc_j = {
     'SLPS20230': {
         'id': 'SLPS20230',
         'title': 'Chulip',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/a800651b-99ba-4fd6-a64a-ba0e8f70112a.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26234,7 +26234,7 @@ games_ntsc_j = {
     'SLPS20283': {
         'id': 'SLPS20283',
         'title': 'Chulip',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/a800651b-99ba-4fd6-a64a-ba0e8f70112a.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26242,7 +26242,7 @@ games_ntsc_j = {
     'SLPS20471': {
         'id': 'SLPS20471',
         'title': 'Chulip',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/a800651b-99ba-4fd6-a64a-ba0e8f70112a.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26250,7 +26250,7 @@ games_ntsc_j = {
     'SLPS25415': {
         'id': 'SLPS25415',
         'title': 'Chuuka na Janshi - Tenhoo Painyan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25415/SLPS-25415-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26258,7 +26258,7 @@ games_ntsc_j = {
     'SLPM66302': {
         'id': 'SLPM66302',
         'title': 'Clannad',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66302/SLPM-66302-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26266,7 +26266,7 @@ games_ntsc_j = {
     'SLPM66981': {
         'id': 'SLPM66981',
         'title': 'Clannad',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66981/SLPM-66981-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26274,7 +26274,7 @@ games_ntsc_j = {
     'SLPM55136': {
         'id': 'SLPM55136',
         'title': 'Clear - Atarashii Kaze no Fuku Oka de',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55136/SLPM-55136-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26282,7 +26282,7 @@ games_ntsc_j = {
     'SLPM62129': {
         'id': 'SLPM62129',
         'title': 'Climax Tennis',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62129/SLPM-62129-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26290,23 +26290,23 @@ games_ntsc_j = {
     'SLKA25051': {
         'id': 'SLKA25051',
         'title': 'Clock Tower 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25051.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_a5a5a279-485a-4ac9-ad97-666aacf7344f.png',
+        'pic1': 'https://images.launchbox-app.com/79c64d76-f266-4e05-b070-e82c6e797ff1.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=b_eHYtXE2Ro',
     },
     'SLPM65221': {
         'id': 'SLPM65221',
         'title': 'Clock Tower 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65221.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_a5a5a279-485a-4ac9-ad97-666aacf7344f.png',
+        'pic1': 'https://images.launchbox-app.com/79c64d76-f266-4e05-b070-e82c6e797ff1.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=b_eHYtXE2Ro',
     },
     'SLPM55281': {
         'id': 'SLPM55281',
         'title': 'Clock Zero - Shuuen no Ichibyou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55281/SLPM-55281-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26314,7 +26314,7 @@ games_ntsc_j = {
     'SLPM66137': {
         'id': 'SLPM66137',
         'title': "Clover Heart's - Looking for Happiness",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66137/SLPM-66137-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26322,7 +26322,7 @@ games_ntsc_j = {
     'SLPS25391': {
         'id': 'SLPS25391',
         'title': "Clover Heart's - Looking for Happiness",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25391/SLPS-25391-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26330,7 +26330,7 @@ games_ntsc_j = {
     'SLPS25390': {
         'id': 'SLPS25390',
         'title': "Clover Heart's - Looking for Happiness (Shokai Genteiban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25390/SLPS-25390-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26338,7 +26338,7 @@ games_ntsc_j = {
     'SLPM55255': {
         'id': 'SLPM55255',
         'title': 'Clover no Kuni no Alice - Wonderful Wonder World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55255/SLPM-55255-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26346,7 +26346,7 @@ games_ntsc_j = {
     'SLPS25654': {
         'id': 'SLPS25654',
         'title': 'Cluster Edge - Kimi o Matsu Mirai e no Akashi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25654/SLPS-25654-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26354,7 +26354,7 @@ games_ntsc_j = {
     'SLPS25653': {
         'id': 'SLPS25653',
         'title': 'Cluster Edge - Kimi o Matsu Mirai e no Akashi (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25653/SLPS-25653-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26362,7 +26362,7 @@ games_ntsc_j = {
     'SLPS25860': {
         'id': 'SLPS25860',
         'title': 'Code Geass - Hangyaku no Lelouch - Lost Colors',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25860/SLPS-25860-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26370,7 +26370,7 @@ games_ntsc_j = {
     'SLPM66805': {
         'id': 'SLPM66805',
         'title': 'Colorful Aquarium - My Little Mermaid',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66805/SLPM-66805-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26378,7 +26378,7 @@ games_ntsc_j = {
     'SLPM66804': {
         'id': 'SLPM66804',
         'title': 'Colorful Aquarium - My Little Mermaid (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66804.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26386,7 +26386,7 @@ games_ntsc_j = {
     'SLPM65589': {
         'id': 'SLPM65589',
         'title': 'Colorful Box - To Love',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65589/SLPM-65589-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26394,7 +26394,7 @@ games_ntsc_j = {
     'SLPM66414': {
         'id': 'SLPM66414',
         'title': 'Colorful Box - To Love',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66414/SLPM-66414-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26402,7 +26402,7 @@ games_ntsc_j = {
     'SLPM65588': {
         'id': 'SLPM65588',
         'title': 'Colorful Box - To Love (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65588/SLPM-65588-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26410,7 +26410,7 @@ games_ntsc_j = {
     'SLPM65169': {
         'id': 'SLPM65169',
         'title': 'CombatQueen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65169/SLPM-65169-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26418,7 +26418,7 @@ games_ntsc_j = {
     'SCKA10006': {
         'id': 'SCKA10006',
         'title': 'Come on Baby',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-10006.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26426,10 +26426,10 @@ games_ntsc_j = {
     'SLPM66492': {
         'id': 'SLPM66492',
         'title': 'Commandos - Strike Force',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66492/SLPM-66492-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/8ba00f4a-f4e0-42be-9a0a-834b1f45889d.png',
+        'pic1': 'https://images.launchbox-app.com/f4ae8314-d1ec-49da-bf54-f9f5cfb864fb.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=kuzWtVbE2MI',
     },
     'SLPM65507': {
         'id': 'SLPM65507',
@@ -26442,7 +26442,7 @@ games_ntsc_j = {
     'SLPM65743': {
         'id': 'SLPM65743',
         'title': 'Cool Girl (Aska Side)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65742/SLPM-65742-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26450,7 +26450,7 @@ games_ntsc_j = {
     'SLPM65505': {
         'id': 'SLPM65505',
         'title': 'Cool Girl (Aska Side) (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65504/SLPM-65504-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26458,7 +26458,7 @@ games_ntsc_j = {
     'SLPM65506': {
         'id': 'SLPM65506',
         'title': 'Cool Girl (Ice Side)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65506/SLPM-65506-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26466,7 +26466,7 @@ games_ntsc_j = {
     'SLPM65742': {
         'id': 'SLPM65742',
         'title': 'Cool Girl (Ice Side)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65742/SLPM-65742-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26474,7 +26474,7 @@ games_ntsc_j = {
     'SLPM65504': {
         'id': 'SLPM65504',
         'title': 'Cool Girl (Ice Side) (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65504/SLPM-65504-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26482,7 +26482,7 @@ games_ntsc_j = {
     'SLPM66429': {
         'id': 'SLPM66429',
         'title': 'Counter Terrorist Special Forces - Terror Taisaku Tokushu Butai - Nemesis no Shuurai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66429/SLPM-66429-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26498,7 +26498,7 @@ games_ntsc_j = {
     'SLPM66067': {
         'id': 'SLPM66067',
         'title': 'Crash Bandicoot - Bakusou! Nitro Kart',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66067/SLPM-66067-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26506,7 +26506,7 @@ games_ntsc_j = {
     'SLPM64513': {
         'id': 'SLPM64513',
         'title': 'Crash Bandicoot - Mawangui Buhwal',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64513.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26514,7 +26514,7 @@ games_ntsc_j = {
     'SLPM62114': {
         'id': 'SLPM62114',
         'title': 'Crash Bandicoot 4 - Sakuretsu! Majin Power',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62114/SLPM-62114-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26522,7 +26522,7 @@ games_ntsc_j = {
     'SLPM74003': {
         'id': 'SLPM74003',
         'title': 'Crash Bandicoot 4 - Sakuretsu! Majin Power',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74003/SLPM-74003-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26530,7 +26530,7 @@ games_ntsc_j = {
     'SLPM65801': {
         'id': 'SLPM65801',
         'title': 'Crash Bandicoot 5 - Eeee Crash to Cortex no Yabou!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65801/SLPM-65801-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26538,7 +26538,7 @@ games_ntsc_j = {
     'SLPM62188': {
         'id': 'SLPM62188',
         'title': "Crazy Bump's - Kattobi Car Battle!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62188/SLPM-62188-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26546,15 +26546,15 @@ games_ntsc_j = {
     'SLPM62102': {
         'id': 'SLPM62102',
         'title': 'Crazy Taxi',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62102.jpg',
+        'pic0': 'https://images.launchbox-app.com/9f744a47-46a4-46e6-9464-e6bb534df57b.png',
+        'pic1': 'https://images.launchbox-app.com/a1e20818-cb3a-42c2-ba6d-bb46454a07e3.jpg',
         #'snd0':
     },
     'SLPM55285': {
         'id': 'SLPM55285',
         'title': 'Crimson Empire - Circumstances to Serve a Noble',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55285/SLPM-55285-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26562,7 +26562,7 @@ games_ntsc_j = {
     'SLPM65547': {
         'id': 'SLPM65547',
         'title': 'Cross Channel - To All People',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65547/SLPM-65547-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26570,7 +26570,7 @@ games_ntsc_j = {
     'SLPM65546': {
         'id': 'SLPM65546',
         'title': 'Cross Channel - To All People (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65546/SLPM-65546-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26578,15 +26578,15 @@ games_ntsc_j = {
     'SLKA25107': {
         'id': 'SLKA25107',
         'title': 'Crouching Tiger, Hidden Dragon',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25107/SLKA-25107-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f99c676f-d60c-4341-984a-ea25b44d6394.png',
+        'pic1': 'https://images.launchbox-app.com/7a55e4eb-932b-4c03-ba92-0b2cd81b0247.jpg',
         #'snd0':
     },
     'SLPS20367': {
         'id': 'SLPS20367',
         'title': "Curry House CoCo Ichiban'ya - Kyou mo Genki da! Curry ga Umai!!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20367/SLPS-20367-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26594,7 +26594,7 @@ games_ntsc_j = {
     'SLPM66905': {
         'id': 'SLPM66905',
         'title': 'D.C. - Da Capo - The Origin',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66905/SLPM-66905-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26602,7 +26602,7 @@ games_ntsc_j = {
     'SLPM66226': {
         'id': 'SLPM66226',
         'title': 'D.C.F.S. - Da Capo - Four Seasons',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66226/SLPM-66226-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26610,7 +26610,7 @@ games_ntsc_j = {
     'SLPM66225': {
         'id': 'SLPM66225',
         'title': 'D.C.F.S. - Da Capo - Four Seasons (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66225.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26618,7 +26618,7 @@ games_ntsc_j = {
     'SLPM66924': {
         'id': 'SLPM66924',
         'title': 'D.C.II P.S. - Da Capo II - Plus Situation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66924/SLPM-66924-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26626,7 +26626,7 @@ games_ntsc_j = {
     'SLPM66925': {
         'id': 'SLPM66925',
         'title': 'D.C.II P.S. - Da Capo II - Plus Situation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66924/SLPM-66924-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26634,7 +26634,7 @@ games_ntsc_j = {
     'SLPM66922': {
         'id': 'SLPM66922',
         'title': 'D.C.II P.S. - Da Capo II - Plus Situation (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66922.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26642,7 +26642,7 @@ games_ntsc_j = {
     'SLPM66923': {
         'id': 'SLPM66923',
         'title': 'D.C.II P.S. - Da Capo II - Plus Situation (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66922.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26650,7 +26650,7 @@ games_ntsc_j = {
     'SLPM65400': {
         'id': 'SLPM65400',
         'title': 'D.C.P.S. - Da Capo - Plus Situation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65400/SLPM-65400-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26658,7 +26658,7 @@ games_ntsc_j = {
     'SLPM66049': {
         'id': 'SLPM66049',
         'title': 'D.C.P.S. - Da Capo - Plus Situation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66049/SLPM-66049-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26666,7 +26666,7 @@ games_ntsc_j = {
     'SLPM65399': {
         'id': 'SLPM65399',
         'title': 'D.C.P.S. - Da Capo - Plus Situation (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65399/SLPM-65399-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26674,7 +26674,7 @@ games_ntsc_j = {
     'SLPM65368': {
         'id': 'SLPM65368',
         'title': 'D.N.Angel - TV Animation Series - Kurenai no Tsubasa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65368/SLPM-65368-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26682,7 +26682,7 @@ games_ntsc_j = {
     'SLPM65775': {
         'id': 'SLPM65775',
         'title': 'DDR Festival - Dance Dance Revolution',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65775/SLPM-65775-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26690,7 +26690,7 @@ games_ntsc_j = {
     'SLPS25026': {
         'id': 'SLPS25026',
         'title': 'DOA2 - Hardcore',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25026.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26698,7 +26698,7 @@ games_ntsc_j = {
     'SLPS73406': {
         'id': 'SLPS73406',
         'title': 'DOA2 - Hardcore',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73406/SLPS-73406-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26706,7 +26706,7 @@ games_ntsc_j = {
     'SLPS25374': {
         'id': 'SLPS25374',
         'title': 'Daidassou - The Great Escape',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25374/SLPS-25374-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26714,7 +26714,7 @@ games_ntsc_j = {
     'SLPS20472': {
         'id': 'SLPS20472',
         'title': 'Daito Giken Koushiki Pachi-Slot Simulator - Hihouden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20472/SLPS-20472-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26722,7 +26722,7 @@ games_ntsc_j = {
     'SLPS20442': {
         'id': 'SLPS20442',
         'title': 'Daito Giken Koushiki Pachi-Slot Simulator - Ossu! Banchou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20442/SLPS-20442-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26730,7 +26730,7 @@ games_ntsc_j = {
     'SLPS20376': {
         'id': 'SLPS20376',
         'title': 'Daito Giken Koushiki Pachi-Slot Simulator - Yoshimune',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20376/SLPS-20376-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26738,71 +26738,71 @@ games_ntsc_j = {
     'SLPM66609': {
         'id': 'SLPM66609',
         'title': 'Dance Dance Revolution SuperNova',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_c111ba5c-6809-40e0-8154-c41354831cf1.jpg',
+        'pic0': 'https://images.launchbox-app.com/0115f97b-fd6c-4339-9573-3df0a78776ed.png',
         #'pic1':
         #'snd0':
     },
     'SLPM55090': {
         'id': 'SLPM55090',
         'title': 'Dance Dance Revolution X',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/cb2532c6-cf6e-47d8-bad0-f3a1bc913605.jpg',
+        'pic0': 'https://images.launchbox-app.com/061ee8e9-7ddc-4339-b207-1d1e135822d7.png',
         #'pic1':
         #'snd0':
     },
     'SCPS15033': {
         'id': 'SCPS15033',
         'title': 'Dark Chronicle',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15033/SCPS-15033-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/69150c61-e9ef-47ca-83f1-43c553c95bb5.png',
+        'pic1': 'https://images.launchbox-app.com/f7297f60-9676-4a83-a900-c0990fab5e0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PgUhYFkVdSY&list=PL7704DD431172739B&index=1',
     },
     'SCPS19215': {
         'id': 'SCPS19215',
         'title': 'Dark Chronicle',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19215/SCPS-19215-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/69150c61-e9ef-47ca-83f1-43c553c95bb5.png',
+        'pic1': 'https://images.launchbox-app.com/f7297f60-9676-4a83-a900-c0990fab5e0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PgUhYFkVdSY&list=PL7704DD431172739B&index=1',
     },
     'SCPS19306': {
         'id': 'SCPS19306',
         'title': 'Dark Chronicle',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19306/SCPS-19306-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/69150c61-e9ef-47ca-83f1-43c553c95bb5.png',
+        'pic1': 'https://images.launchbox-app.com/f7297f60-9676-4a83-a900-c0990fab5e0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PgUhYFkVdSY&list=PL7704DD431172739B&index=1',
     },
     'SCPS15004': {
         'id': 'SCPS15004',
         'title': 'Dark Cloud',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15004.jpg',
+        'pic0': 'https://images.launchbox-app.com/37954c28-ef54-452f-aa0e-d11bba07d7bc.png',
+        'pic1': 'https://images.launchbox-app.com/c3569359-d9fe-4f5a-aa07-83cd0faa60ef.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5gJ3qHyqCa4&list=PL37347BD7EE891CD6&index=1',
     },
     'SCPS19203': {
         'id': 'SCPS19203',
         'title': 'Dark Cloud',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19203/SCPS-19203-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/37954c28-ef54-452f-aa0e-d11bba07d7bc.png',
+        'pic1': 'https://images.launchbox-app.com/c3569359-d9fe-4f5a-aa07-83cd0faa60ef.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5gJ3qHyqCa4&list=PL37347BD7EE891CD6&index=1',
     },
     'SCKA20014': {
         'id': 'SCKA20014',
         'title': 'Dark Cloud 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20014.jpg',
+        'pic0': 'https://images.launchbox-app.com/69150c61-e9ef-47ca-83f1-43c553c95bb5.png',
+        'pic1': 'https://images.launchbox-app.com/f7297f60-9676-4a83-a900-c0990fab5e0f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PgUhYFkVdSY&list=PL7704DD431172739B&index=1',
     },
     'SLPS25002': {
         'id': 'SLPS25002',
         'title': 'Dead or Alive 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25002/SLPS-25002-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26810,23 +26810,23 @@ games_ntsc_j = {
     'SCAJ20035': {
         'id': 'SCAJ20035',
         'title': 'Dead to Rights',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20035.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/238d85bc-0230-4608-acb8-2d1a2178b0b9.jpg',
         #'snd0':
     },
     'SLPS25268': {
         'id': 'SLPS25268',
         'title': 'Dead to Rights',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25268/SLPS-25268-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/238d85bc-0230-4608-acb8-2d1a2178b0b9.jpg',
         #'snd0':
     },
     'SLPM65366': {
         'id': 'SLPM65366',
         'title': 'Dear Boys - Fast Break!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65366/SLPM-65366-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26834,7 +26834,7 @@ games_ntsc_j = {
     'SLPM65624': {
         'id': 'SLPM65624',
         'title': 'Dear Boys - Fast Break!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65624/SLPM-65624-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26842,7 +26842,7 @@ games_ntsc_j = {
     'SLPM65918': {
         'id': 'SLPM65918',
         'title': 'Dear My Friend - Love Like Powdery Snow',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65918/SLPM-65918-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26850,7 +26850,7 @@ games_ntsc_j = {
     'SLPS25810': {
         'id': 'SLPS25810',
         'title': 'Dear My Sun!! Musuko Ikusei Capriccio',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25810/SLPS-25810-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26858,7 +26858,7 @@ games_ntsc_j = {
     'SLPS25804': {
         'id': 'SLPS25804',
         'title': 'Dear My Sun!! Musuko Ikusei Capriccio (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25804/SLPS-25804-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26866,7 +26866,7 @@ games_ntsc_j = {
     'SLPS25372': {
         'id': 'SLPS25372',
         'title': 'DearS',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25372/SLPS-25372-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26874,7 +26874,7 @@ games_ntsc_j = {
     'SLPS25371': {
         'id': 'SLPS25371',
         'title': 'DearS (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25371.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26882,7 +26882,7 @@ games_ntsc_j = {
     'SLPM55239': {
         'id': 'SLPM55239',
         'title': 'Death Connection',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55239/SLPM-55239-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26890,7 +26890,7 @@ games_ntsc_j = {
     'SLPM62401': {
         'id': 'SLPM62401',
         'title': 'Death Crimson OX+',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62401/SLPM-62401-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26898,7 +26898,7 @@ games_ntsc_j = {
     'SLPS25422': {
         'id': 'SLPS25422',
         'title': 'Death by Degrees - Tekken - Nina Williams',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25422/SLPS-25422-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26906,31 +26906,31 @@ games_ntsc_j = {
     'SLPM66463': {
         'id': 'SLPM66463',
         'title': 'Def Jam - Fight for NY',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66463.jpg',
+        'pic0': 'https://images.launchbox-app.com/2d72e2f0-79b6-43b8-858b-6865c0cf56fa.png',
+        'pic1': 'https://images.launchbox-app.com/2f34b1d7-a5ff-462c-9dff-027a45a709f9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6JEts9Em5-A',
     },
     'SLPM65802': {
         'id': 'SLPM65802',
         'title': 'Def Jam - Vendetta',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65802/SLPM-65802-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_cebff015-c5ee-4d99-9623-33a9989967b1.png',
+        'pic1': 'https://images.launchbox-app.com/2ec7932a-8d61-43db-9415-bcf5cca6e53d.jpg',
         #'snd0':
     },
     'SLPS25275': {
         'id': 'SLPS25275',
         'title': 'Def Jam - Vendetta',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25275/SLPS-25275-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_cebff015-c5ee-4d99-9623-33a9989967b1.png',
+        'pic1': 'https://images.launchbox-app.com/2ec7932a-8d61-43db-9415-bcf5cca6e53d.jpg',
         #'snd0':
     },
     'SCKA20051': {
         'id': 'SCKA20051',
         'title': 'Degul Degul Jjondeuk Jjondeuk - Goehon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20051.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26938,7 +26938,7 @@ games_ntsc_j = {
     'SLPM65913': {
         'id': 'SLPM65913',
         'title': 'Demento',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65913/SLPM-65913-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26946,7 +26946,7 @@ games_ntsc_j = {
     'SLPM66638': {
         'id': 'SLPM66638',
         'title': 'Demento',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66638.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26954,7 +26954,7 @@ games_ntsc_j = {
     'SCKA20115': {
         'id': 'SCKA20115',
         'title': 'Dennou Senki - Virtual-On Marz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20115.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26962,7 +26962,7 @@ games_ntsc_j = {
     'SLPM65303': {
         'id': 'SLPM65303',
         'title': 'Dennou Senki - Virtual-On Marz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65303.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26970,7 +26970,7 @@ games_ntsc_j = {
     'SLPM74421': {
         'id': 'SLPM74421',
         'title': 'Dennou Senki - Virtual-On Marz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74421/SLPM-74421-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26978,7 +26978,7 @@ games_ntsc_j = {
     'SLPM62049': {
         'id': 'SLPM62049',
         'title': 'Densha de Go! 3 - Tsuukin-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62049/SLPM-62049-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26986,7 +26986,7 @@ games_ntsc_j = {
     'SLPM65590': {
         'id': 'SLPM65590',
         'title': 'Densha de Go! Final',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65590/SLPM-65590-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -26994,7 +26994,7 @@ games_ntsc_j = {
     'SLPM66772': {
         'id': 'SLPM66772',
         'title': 'Densha de Go! Final',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66772/SLPM-66772-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27002,7 +27002,7 @@ games_ntsc_j = {
     'SLPM74214': {
         'id': 'SLPM74214',
         'title': 'Densha de Go! Final',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74214/SLPM-74214-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27010,7 +27010,7 @@ games_ntsc_j = {
     'SLPM65243': {
         'id': 'SLPM65243',
         'title': 'Densha de Go! Professional 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65243/SLPM-65243-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27018,7 +27018,7 @@ games_ntsc_j = {
     'SLPM65661': {
         'id': 'SLPM65661',
         'title': 'Densha de Go! Professional 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65661/SLPM-65661-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27026,7 +27026,7 @@ games_ntsc_j = {
     'SLPM65148': {
         'id': 'SLPM65148',
         'title': 'Densha de Go! Ryojou-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65148/SLPM-65148-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27034,7 +27034,7 @@ games_ntsc_j = {
     'SLPM65810': {
         'id': 'SLPM65810',
         'title': 'Densha de Go! Ryojou-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65810/SLPM-65810-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27042,7 +27042,7 @@ games_ntsc_j = {
     'SLPM65039': {
         'id': 'SLPM65039',
         'title': "Densha de Go! Shinkansen - San'you Shinkansen-hen",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65039/SLPM-65039-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27050,7 +27050,7 @@ games_ntsc_j = {
     'SLPM74403': {
         'id': 'SLPM74403',
         'title': "Densha de Go! Shinkansen - San'you Shinkansen-hen",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74403/SLPM-74403-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27058,7 +27058,7 @@ games_ntsc_j = {
     'SLPM55259': {
         'id': 'SLPM55259',
         'title': 'Desert Kingdom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55259/SLPM-55259-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27066,7 +27066,7 @@ games_ntsc_j = {
     'SLPM66138': {
         'id': 'SLPM66138',
         'title': 'Desire',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66138/SLPM-66138-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27074,7 +27074,7 @@ games_ntsc_j = {
     'SLPS25392': {
         'id': 'SLPS25392',
         'title': 'Desire',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25392/SLPS-25392-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27082,7 +27082,7 @@ games_ntsc_j = {
     'SLPM66284': {
         'id': 'SLPM66284',
         'title': 'Dessert Love - Sweet Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66284/SLPM-66284-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27090,7 +27090,7 @@ games_ntsc_j = {
     'SLPM66661': {
         'id': 'SLPM66661',
         'title': 'Dessert Love - Sweet Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66661/SLPM-66661-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27098,95 +27098,95 @@ games_ntsc_j = {
     'SLPM66430': {
         'id': 'SLPM66430',
         'title': 'Destroy All Humans!',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66430/SLPM-66430-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/b713e0a9-f6d8-4043-914b-d605532b6bd7.png',
+        'pic1': 'https://images.launchbox-app.com/ccbffb83-c176-499a-8302-5cfac690b8b7.png',
+        'snd0': 'https://www.youtube.com/watch?v=EmkXYXCh7NI&list=PLO4jlmGoc6uCHvQ0eYfDUQSDrIaS7OQje&index=2',
     },
     'SLPM65038': {
         'id': 'SLPM65038',
         'title': 'Devil May Cry',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65038.jpg',
+        'pic0': 'https://images.launchbox-app.com/1b4d4313-b918-4087-9c7e-a00cb34fc5dc.png',
+        'pic1': 'https://images.launchbox-app.com/7731eb9a-5ea1-4f89-bf0a-a72202397072.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tboyQiURWKg&list=PL04qUiNqaN1pstv3MksUtuGjii65hpMhv&index=1',
     },
     'SLPM66502': {
         'id': 'SLPM66502',
         'title': 'Devil May Cry',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66502/SLPM-66502-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/1b4d4313-b918-4087-9c7e-a00cb34fc5dc.png',
+        'pic1': 'https://images.launchbox-app.com/7731eb9a-5ea1-4f89-bf0a-a72202397072.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tboyQiURWKg&list=PL04qUiNqaN1pstv3MksUtuGjii65hpMhv&index=1',
     },
     'SLPM67502': {
         'id': 'SLPM67502',
         'title': 'Devil May Cry',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67502/SLPM-67502-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/1b4d4313-b918-4087-9c7e-a00cb34fc5dc.png',
+        'pic1': 'https://images.launchbox-app.com/7731eb9a-5ea1-4f89-bf0a-a72202397072.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tboyQiURWKg&list=PL04qUiNqaN1pstv3MksUtuGjii65hpMhv&index=1',
     },
     'SLPM74230': {
         'id': 'SLPM74230',
         'title': 'Devil May Cry',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74230/SLPM-74230-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/1b4d4313-b918-4087-9c7e-a00cb34fc5dc.png',
+        'pic1': 'https://images.launchbox-app.com/7731eb9a-5ea1-4f89-bf0a-a72202397072.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tboyQiURWKg&list=PL04qUiNqaN1pstv3MksUtuGjii65hpMhv&index=1',
     },
     'SCCS40002': {
         'id': 'SCCS40002',
         'title': 'Devil May Cry 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCCS-40002.jpg',
+        'pic0': 'https://images.launchbox-app.com/9aa43b11-9f52-4796-b9c3-3b91afe4731e.png',
+        'pic1': 'https://images.launchbox-app.com/6563c99f-03a9-4623-a440-1fe17f88e7de.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XR3sIWQP45w&list=PL9410C1E516D56800&index=1',
     },
     'SCCS40003': {
         'id': 'SCCS40003',
         'title': 'Devil May Cry 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCCS-40002.jpg',
+        'pic0': 'https://images.launchbox-app.com/9aa43b11-9f52-4796-b9c3-3b91afe4731e.png',
+        'pic1': 'https://images.launchbox-app.com/6563c99f-03a9-4623-a440-1fe17f88e7de.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XR3sIWQP45w&list=PL9410C1E516D56800&index=1',
     },
     'SLKA25012': {
         'id': 'SLKA25012',
         'title': 'Devil May Cry 2 (Dante)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25012/SLKA-25012-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9aa43b11-9f52-4796-b9c3-3b91afe4731e.png',
+        'pic1': 'https://images.launchbox-app.com/6563c99f-03a9-4623-a440-1fe17f88e7de.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XR3sIWQP45w&list=PL9410C1E516D56800&index=1',
     },
     'SLPM65232': {
         'id': 'SLPM65232',
         'title': 'Devil May Cry 2 (Dante)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65232.jpg',
+        'pic0': 'https://images.launchbox-app.com/9aa43b11-9f52-4796-b9c3-3b91afe4731e.png',
+        'pic1': 'https://images.launchbox-app.com/6563c99f-03a9-4623-a440-1fe17f88e7de.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XR3sIWQP45w&list=PL9410C1E516D56800&index=1',
     },
     'SLKA25013': {
         'id': 'SLKA25013',
         'title': 'Devil May Cry 2 (Lucia)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25012/SLKA-25012-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9aa43b11-9f52-4796-b9c3-3b91afe4731e.png',
+        'pic1': 'https://images.launchbox-app.com/6563c99f-03a9-4623-a440-1fe17f88e7de.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XR3sIWQP45w&list=PL9410C1E516D56800&index=1',
     },
     'SLPM65233': {
         'id': 'SLPM65233',
         'title': 'Devil May Cry 2 (Lucia)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65232.jpg',
+        'pic0': 'https://images.launchbox-app.com/9aa43b11-9f52-4796-b9c3-3b91afe4731e.png',
+        'pic1': 'https://images.launchbox-app.com/6563c99f-03a9-4623-a440-1fe17f88e7de.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XR3sIWQP45w&list=PL9410C1E516D56800&index=1',
     },
     'SLPM65396': {
         'id': 'SLPM65396',
         'title': 'Di Gi Charat Fantasy Excellent',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65396/SLPM-65396-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27194,7 +27194,7 @@ games_ntsc_j = {
     'SLPM65395': {
         'id': 'SLPM65395',
         'title': 'Di Gi Charat Fantasy Excellent (Premium-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65395/SLPM-65395-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27202,7 +27202,7 @@ games_ntsc_j = {
     'SLPM62472': {
         'id': 'SLPM62472',
         'title': 'Diet Channel',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62472/SLPM-62472-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27210,7 +27210,7 @@ games_ntsc_j = {
     'SLPS25383': {
         'id': 'SLPS25383',
         'title': 'Digimon Battle Chronicle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25383/SLPS-25383-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27218,7 +27218,7 @@ games_ntsc_j = {
     'SLPS25453': {
         'id': 'SLPS25453',
         'title': 'Digimon World X',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25453/SLPS-25453-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27226,7 +27226,7 @@ games_ntsc_j = {
     'SLPM64532': {
         'id': 'SLPM64532',
         'title': 'Digital Holmes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64532/SLPM-64532-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27234,7 +27234,7 @@ games_ntsc_j = {
     'SLPS20138': {
         'id': 'SLPS20138',
         'title': 'Digital Holmes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20138/SLPS-20138-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27242,7 +27242,7 @@ games_ntsc_j = {
     'SCAJ20169': {
         'id': 'SCAJ20169',
         'title': 'Dirge of Cerberus - Final Fantasy VII',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20169.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27250,7 +27250,7 @@ games_ntsc_j = {
     'SLPM66271': {
         'id': 'SLPM66271',
         'title': 'Dirge of Cerberus - Final Fantasy VII',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66271.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27258,7 +27258,7 @@ games_ntsc_j = {
     'SLPM62168': {
         'id': 'SLPM62168',
         'title': 'Disney Golf Classic',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62168.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27266,15 +27266,15 @@ games_ntsc_j = {
     'SLKA25345': {
         'id': 'SLKA25345',
         'title': "Disney's Chicken Little",
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25345.jpg',
+        'pic0': 'https://images.launchbox-app.com/2c0f2294-7832-4677-8dd8-c8d4269cd728.png',
+        'pic1': 'https://images.launchbox-app.com/r2_beee1abf-de4b-4d2c-bb68-61b6f6530c26.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=gtYseM54qHg',
     },
     'SLPS25024': {
         'id': 'SLPS25024',
         'title': "Disney's Dinosaur",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25024/SLPS-25024-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27290,7 +27290,7 @@ games_ntsc_j = {
     'SLPS20160': {
         'id': 'SLPS20160',
         'title': "Disney's Tarzan - Freeride",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20160/SLPS-20160-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27298,7 +27298,7 @@ games_ntsc_j = {
     'SCKA20068': {
         'id': 'SCKA20068',
         'title': 'Disney-Pixar Cars',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20068.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27306,7 +27306,7 @@ games_ntsc_j = {
     'SLPM66462': {
         'id': 'SLPM66462',
         'title': 'Disney-Pixar Cars',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66462/SLPM-66462-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27314,7 +27314,7 @@ games_ntsc_j = {
     'SLPM66807': {
         'id': 'SLPM66807',
         'title': 'Disney-Pixar Remy no Oishii Restaurant',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66807/SLPM-66807-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27322,7 +27322,7 @@ games_ntsc_j = {
     'SLKA25226': {
         'id': 'SLKA25226',
         'title': 'Disney-Pixar The Incredibles',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25226.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27330,7 +27330,7 @@ games_ntsc_j = {
     'SLPM65615': {
         'id': 'SLPM65615',
         'title': 'Dokapon DX - Wataru Sekai wa Oni Darake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65615/SLPM-65615-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27338,7 +27338,7 @@ games_ntsc_j = {
     'SLPM66053': {
         'id': 'SLPM66053',
         'title': 'Dokapon DX - Wataru Sekai wa Oni Darake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66053/SLPM-66053-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27346,7 +27346,7 @@ games_ntsc_j = {
     'SLPM65750': {
         'id': 'SLPM65750',
         'title': 'Dokapon the World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65750/SLPM-65750-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27354,7 +27354,7 @@ games_ntsc_j = {
     'SLPM66623': {
         'id': 'SLPM66623',
         'title': 'Dokapon the World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66623/SLPM-66623-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27362,7 +27362,7 @@ games_ntsc_j = {
     'SCPS15067': {
         'id': 'SCPS15067',
         'title': 'Doko Demo Issho - Toro to Nagare-boshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15067/SCPS-15067-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27370,7 +27370,7 @@ games_ntsc_j = {
     'SLPM65866': {
         'id': 'SLPM65866',
         'title': 'Doko e Iku no Anohi - Hikaru Ashita e...',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65866/SLPM-65866-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27386,7 +27386,7 @@ games_ntsc_j = {
     'SLPS25121': {
         'id': 'SLPS25121',
         'title': 'Dot Hack Kansen Kakudai Vol. 1',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25121/SLPS-25121-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27394,7 +27394,7 @@ games_ntsc_j = {
     'SLPS73230': {
         'id': 'SLPS73230',
         'title': 'Dot Hack Kansen Kakudai Vol. 1',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73230/SLPS-73230-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27402,7 +27402,7 @@ games_ntsc_j = {
     'SLPM65703': {
         'id': 'SLPM65703',
         'title': 'Double Reaction! Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65703/SLPM-65703-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27410,7 +27410,7 @@ games_ntsc_j = {
     'SLPM65671': {
         'id': 'SLPM65671',
         'title': 'Double Wish (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65671/SLPM-65671-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27418,15 +27418,15 @@ games_ntsc_j = {
     'SLPS20248': {
         'id': 'SLPS20248',
         'title': 'Downforce',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/6bfc49bc-cf15-4958-bd61-668ea0f96428.jpg',
+        'pic0': 'https://images.launchbox-app.com/c4eb15fa-9b55-4695-92ea-0205233321c3.png',
         #'pic1':
         #'snd0':
     },
     'SCPS56010': {
         'id': 'SCPS56010',
         'title': 'Downhill Racer',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56010/SCPS-56010-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27434,7 +27434,7 @@ games_ntsc_j = {
     'SLPM55080': {
         'id': 'SLPM55080',
         'title': 'Drag-on Dragoon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55080/SLPM-55080-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27442,7 +27442,7 @@ games_ntsc_j = {
     'SLPM65266': {
         'id': 'SLPM65266',
         'title': 'Drag-on Dragoon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65266/SLPM-65266-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27458,7 +27458,7 @@ games_ntsc_j = {
     'SLPS25174': {
         'id': 'SLPS25174',
         'title': 'Dragon Ball Z',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25174.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27466,7 +27466,7 @@ games_ntsc_j = {
     'SLPS73207': {
         'id': 'SLPS73207',
         'title': 'Dragon Ball Z',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73207/SLPS-73207-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27474,7 +27474,7 @@ games_ntsc_j = {
     'SCCS40009': {
         'id': 'SCCS40009',
         'title': 'Dragon Ball Z 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCCS-40009.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27482,7 +27482,7 @@ games_ntsc_j = {
     'SLKA25062': {
         'id': 'SLKA25062',
         'title': 'Dragon Ball Z 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25062.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27490,7 +27490,7 @@ games_ntsc_j = {
     'SLPS25330': {
         'id': 'SLPS25330',
         'title': 'Dragon Ball Z 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25330.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27498,7 +27498,7 @@ games_ntsc_j = {
     'SLPS73208': {
         'id': 'SLPS73208',
         'title': 'Dragon Ball Z 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73208/SLPS-73208-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27514,7 +27514,7 @@ games_ntsc_j = {
     'SCAJ20110': {
         'id': 'SCAJ20110',
         'title': 'Dragon Quest VIII - Sora to Umi to Daichi to Norowareshi Himegimi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20110/SCAJ-20110-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27522,7 +27522,7 @@ games_ntsc_j = {
     'SLPM65888': {
         'id': 'SLPM65888',
         'title': 'Dragon Quest VIII - Sora to Umi to Daichi to Norowareshi Himegimi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65888.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27530,7 +27530,7 @@ games_ntsc_j = {
     'SLPM66481': {
         'id': 'SLPM66481',
         'title': 'Dragon Quest VIII - Sora to Umi to Daichi to Norowareshi Himegimi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66481/SLPM-66481-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27538,7 +27538,7 @@ games_ntsc_j = {
     'SLPS25871': {
         'id': 'SLPS25871',
         'title': 'Drastic Killer',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25871/SLPS-25871-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27546,7 +27546,7 @@ games_ntsc_j = {
     'SLPS25870': {
         'id': 'SLPS25870',
         'title': 'Drastic Killer (Drastic Killer Excellent Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25870/SLPS-25870-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27554,7 +27554,7 @@ games_ntsc_j = {
     'SLPS20016': {
         'id': 'SLPS20016',
         'title': 'Dream Audition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20016/SLPS-20016-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27562,7 +27562,7 @@ games_ntsc_j = {
     'SLPS20060': {
         'id': 'SLPS20060',
         'title': 'Dream Audition 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20060/SLPS-20060-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27570,7 +27570,7 @@ games_ntsc_j = {
     'SLPS20099': {
         'id': 'SLPS20099',
         'title': 'Dream Audition 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20099/SLPS-20099-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27578,7 +27578,7 @@ games_ntsc_j = {
     'SLPM65384': {
         'id': 'SLPM65384',
         'title': 'Dream Mix TV - World Fighters',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65384/SLPM-65384-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27586,10 +27586,10 @@ games_ntsc_j = {
     'SLPS20426': {
         'id': 'SLPS20426',
         'title': 'DreamWorks Madagascar',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20426/SLPS-20426-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/292fdddf-e4a2-4217-a405-e753f03bf9cc.png',
+        'pic1': 'https://images.launchbox-app.com/66fb5029-8361-4005-9819-f30082e8924d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=ylOGTqeGhgc',
     },
     'SLPM55139': {
         'id': 'SLPM55139',
@@ -27602,15 +27602,15 @@ games_ntsc_j = {
     'SLPS20007': {
         'id': 'SLPS20007',
         'title': 'Driving Emotion Type-S',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/cc47c8b7-0538-4e84-9ad6-87e281c5ef6b.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_910bbe63-92a5-4be4-9f49-3ef916761200.png',
         #'pic1':
         #'snd0':
     },
     'SLPM62001': {
         'id': 'SLPM62001',
         'title': 'DrumMania',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62001/SLPM-62001-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27618,23 +27618,23 @@ games_ntsc_j = {
     'SCPS15022': {
         'id': 'SCPS15022',
         'title': 'Dual Hearts',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15022/SCPS-15022-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/72571fc8-438a-4c6a-9825-dfac7dea1421.png',
+        'pic1': 'https://images.launchbox-app.com/r2_a2c5936e-1ff4-4223-84a9-04d832025f3a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oTgRNVgjtQU',
     },
     'SCPS55011': {
         'id': 'SCPS55011',
         'title': 'Dual Hearts',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55011.jpg',
+        'pic0': 'https://images.launchbox-app.com/72571fc8-438a-4c6a-9825-dfac7dea1421.png',
+        'pic1': 'https://images.launchbox-app.com/r2_a2c5936e-1ff4-4223-84a9-04d832025f3a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oTgRNVgjtQU',
     },
     'SLPM66139': {
         'id': 'SLPM66139',
         'title': 'Duel Savior Destiny',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66139/SLPM-66139-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27650,15 +27650,15 @@ games_ntsc_j = {
     'SLPM67521': {
         'id': 'SLPM67521',
         'title': 'E.O.E - Eve of Extinction',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67521/SLPM-67521-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/d7000716-7700-473c-b58a-f3c0d52d1ebe.png',
+        'pic1': 'https://images.launchbox-app.com/r2_a400c24f-f381-4685-ab6f-ebf0c2bec4a9.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=R7EC4QUHwY4',
     },
     'SLPM62116': {
         'id': 'SLPM62116',
         'title': 'EX Jinsei Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62116/SLPM-62116-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27666,7 +27666,7 @@ games_ntsc_j = {
     'SLPM62115': {
         'id': 'SLPM62115',
         'title': 'EX Jinsei Game (Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62115/SLPM-62115-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27674,7 +27674,7 @@ games_ntsc_j = {
     'SLPM65415': {
         'id': 'SLPM65415',
         'title': 'EX Jinsei Game II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65415/SLPM-65415-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27682,7 +27682,7 @@ games_ntsc_j = {
     'SLPM66251': {
         'id': 'SLPM66251',
         'title': 'EX Jinsei Game II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66251/SLPM-66251-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27690,7 +27690,7 @@ games_ntsc_j = {
     'SLPM74254': {
         'id': 'SLPM74254',
         'title': 'EX Jinsei Game II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74254/SLPM-74254-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27698,7 +27698,7 @@ games_ntsc_j = {
     'SLPM74274': {
         'id': 'SLPM74274',
         'title': 'EX Jinsei Game II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74274/SLPM-74274-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27706,7 +27706,7 @@ games_ntsc_j = {
     'SLPM62103': {
         'id': 'SLPM62103',
         'title': 'EX Okuman Chouja Game - The Money Battle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62103/SLPM-62103-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27714,7 +27714,7 @@ games_ntsc_j = {
     'SLPM62596': {
         'id': 'SLPM62596',
         'title': 'EX Okuman Chouja Game - The Money Battle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62596/SLPM-62596-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27722,7 +27722,7 @@ games_ntsc_j = {
     'SLPM62757': {
         'id': 'SLPM62757',
         'title': 'EX Okuman Chouja Game - The Money Battle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62757/SLPM-62757-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27730,7 +27730,7 @@ games_ntsc_j = {
     'SLPM66976': {
         'id': 'SLPM66976',
         'title': 'Edel Blume',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66976/SLPM-66976-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27738,7 +27738,7 @@ games_ntsc_j = {
     'SLPM66975': {
         'id': 'SLPM66975',
         'title': 'Edel Blume (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66975/SLPM-66975-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27746,7 +27746,7 @@ games_ntsc_j = {
     'SLPS25468': {
         'id': 'SLPS25468',
         'title': 'Eien no Aselia - Kono Daichi no Hate de',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25468/SLPS-25468-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27754,7 +27754,7 @@ games_ntsc_j = {
     'SLPM62623': {
         'id': 'SLPM62623',
         'title': 'Elemental Gelade - Matoe, Suifuu no Tsurugi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62623/SLPM-62623-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27762,7 +27762,7 @@ games_ntsc_j = {
     'SLPM66585': {
         'id': 'SLPM66585',
         'title': 'Elvandia Story',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66585/SLPM-66585-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27770,7 +27770,7 @@ games_ntsc_j = {
     'SLPS25220': {
         'id': 'SLPS25220',
         'title': 'Elysion - Eien no Sanctuary',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25220/SLPS-25220-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27778,7 +27778,7 @@ games_ntsc_j = {
     'SLPM62047': {
         'id': 'SLPM62047',
         'title': 'Endonesia',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62047/SLPM-62047-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27786,7 +27786,7 @@ games_ntsc_j = {
     'SLKA25181': {
         'id': 'SLKA25181',
         'title': 'Energy Airforce - Aim Strike!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25181.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27794,7 +27794,7 @@ games_ntsc_j = {
     'SLPM65374': {
         'id': 'SLPM65374',
         'title': 'Energy Airforce AimStrike!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65374.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27802,7 +27802,7 @@ games_ntsc_j = {
     'SLPS25517': {
         'id': 'SLPS25517',
         'title': 'Enjoy Golf!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25517/SLPS-25517-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27810,23 +27810,23 @@ games_ntsc_j = {
     'SLPM65948': {
         'id': 'SLPM65948',
         'title': 'Enthusia Professional Racing',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/ec41a6e8-80e9-4323-a8f1-13eea466d0cb.jpg',
+        'pic0': 'https://images.launchbox-app.com/1bd6ad6e-7be3-4d56-ad18-84dddf8e45ce.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66257': {
         'id': 'SLPM66257',
         'title': 'Enthusia Professional Racing',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/ec41a6e8-80e9-4323-a8f1-13eea466d0cb.jpg',
+        'pic0': 'https://images.launchbox-app.com/1bd6ad6e-7be3-4d56-ad18-84dddf8e45ce.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25188': {
         'id': 'SLPS25188',
         'title': 'Erde - Nezu no Ki no Shita de',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25188/SLPS-25188-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27834,7 +27834,7 @@ games_ntsc_j = {
     'SLPS25617': {
         'id': 'SLPS25617',
         'title': 'Etude Prologue - Yureugoku Kokoro no Katachi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25617/SLPS-25617-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27842,7 +27842,7 @@ games_ntsc_j = {
     'SLPS25554': {
         'id': 'SLPS25554',
         'title': 'Eureka Seven TR1 - New Wave',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25554/SLPS-25554-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27850,7 +27850,7 @@ games_ntsc_j = {
     'SLPS25707': {
         'id': 'SLPS25707',
         'title': 'Eureka Seven TR1 - New Wave Graduation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25707/SLPS-25707-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27858,7 +27858,7 @@ games_ntsc_j = {
     'SLPM62284': {
         'id': 'SLPM62284',
         'title': 'European Game Collection',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62284/SLPM-62284-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27866,7 +27866,7 @@ games_ntsc_j = {
     'SLPM65320': {
         'id': 'SLPM65320',
         'title': 'Eve - Burst Error Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65320/SLPM-65320-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27874,7 +27874,7 @@ games_ntsc_j = {
     'SLPM65930': {
         'id': 'SLPM65930',
         'title': 'Eve - Burst Error Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65930/SLPM-65930-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27882,7 +27882,7 @@ games_ntsc_j = {
     'SLPM65319': {
         'id': 'SLPM65319',
         'title': 'Eve - Burst Error Plus (Premium DVD-Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65319/SLPM-65319-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27890,7 +27890,7 @@ games_ntsc_j = {
     'SLPM66338': {
         'id': 'SLPM66338',
         'title': 'Eve - New Generation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66338/SLPM-66338-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27898,7 +27898,7 @@ games_ntsc_j = {
     'SLPM66337': {
         'id': 'SLPM66337',
         'title': 'Eve - New Generation (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66337/SLPM-66337-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27906,7 +27906,7 @@ games_ntsc_j = {
     'SLPS25149': {
         'id': 'SLPS25149',
         'title': 'Ever 17 - The Out of Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25149/SLPS-25149-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27914,7 +27914,7 @@ games_ntsc_j = {
     'SLPM55086': {
         'id': 'SLPM55086',
         'title': "Ever 17 - The Out of Infinity (Ren'ai Game Selection)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55086/SLPM-55086-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27922,7 +27922,7 @@ games_ntsc_j = {
     'SLPS25138': {
         'id': 'SLPS25138',
         'title': 'Ever 17 - The Out of Infinity (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25138/SLPS-25138-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27930,7 +27930,7 @@ games_ntsc_j = {
     'SLPM65421': {
         'id': 'SLPM65421',
         'title': 'Ever 17 - The Out of Infinity - Premium Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65421/SLPM-65421-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27938,10 +27938,10 @@ games_ntsc_j = {
     'SLPS25003': {
         'id': 'SLPS25003',
         'title': 'Evergrace',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25003.jpg',
+        'pic0': 'https://images.launchbox-app.com/2cd66524-d085-4df3-9565-6d0840816e21.png',
+        'pic1': 'https://images.launchbox-app.com/908e249a-58ed-4f68-a236-7838a7cdedb3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Doqmkem1cI8',
     },
     'SCKA20057': {
         'id': 'SCKA20057',
@@ -27962,7 +27962,7 @@ games_ntsc_j = {
     'SCKA20088': {
         'id': 'SCKA20088',
         'title': "Everybody's Tennis",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20085/SCKA-20085-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27970,15 +27970,15 @@ games_ntsc_j = {
     'SLKA25306': {
         'id': 'SLKA25306',
         'title': 'Evil Dead - Regeneration',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25306/SLKA-25306-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ae2f6c59-02f3-4cce-b923-188b88ce270d.png',
+        'pic1': 'https://images.launchbox-app.com/r2_86562122-2119-4af0-b839-33a5245486fe.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=ki2p8zt16Z4',
     },
     'SLPM65296': {
         'id': 'SLPM65296',
         'title': 'F - Fanatic (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65296/SLPM-65296-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -27987,9 +27987,9 @@ games_ntsc_j = {
         'id': 'SLPM62243',
         'title': 'F1 2002',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/05deadcc-9e01-4122-9576-acc4f48a9a20.png',
+        'pic1': 'https://images.launchbox-app.com/r2_c4a86c2a-de03-4756-80b9-518505f24aa8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PH_kIBV5lZQ',
     },
     'SLKA25408': {
         'id': 'SLKA25408',
@@ -28019,22 +28019,22 @@ games_ntsc_j = {
         'id': 'SLAJ25044',
         'title': 'FIFA Soccer 2005',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/r2_b02c1284-e2f5-4f07-ae77-008de4b2a557.png',
+        'pic1': 'https://images.launchbox-app.com/b9129aca-7d71-490f-85a6-59d54f031a0f.jpg',
         #'snd0':
     },
     'SLKA25378': {
         'id': 'SLKA25378',
         'title': 'FIFA World Cup Germany 2006',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_0ec939f6-eb86-4fc4-994b-cb23804f02d9.jpg',
+        'pic0': 'https://images.launchbox-app.com/a08ed741-dfbd-452e-b388-fb382626dd21.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66193': {
         'id': 'SLPM66193',
         'title': 'Fahrenheit',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66193/SLPM-66193-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28042,15 +28042,15 @@ games_ntsc_j = {
     'SLPM65915': {
         'id': 'SLPM65915',
         'title': 'Fallout - Brotherhood of Steel',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65915/SLPM-65915-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_acaeb817-1cd7-4690-8597-7b33e957fb23.png',
+        'pic1': 'https://images.launchbox-app.com/18dc555d-449c-455b-9ec8-eadd35d86ddb.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jgTQ3MdBlf4',
     },
     'SLPS25236': {
         'id': 'SLPS25236',
         'title': 'Fantastic Fortune 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25236.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28058,7 +28058,7 @@ games_ntsc_j = {
     'SLPS25396': {
         'id': 'SLPS25396',
         'title': 'Fantastic Fortune 2 - Triple Star',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25396/SLPS-25396-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28066,15 +28066,15 @@ games_ntsc_j = {
     'SCPS11002': {
         'id': 'SCPS11002',
         'title': 'Fantavision',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/3c65390c-2481-4fb1-b116-d322ce54f39a.jpg',
+        'pic0': 'https://images.launchbox-app.com/bc6f9637-6da4-4036-b283-47b122431aca.png',
+        'pic1': 'https://images.launchbox-app.com/r2_d3bc599e-0fb2-41e8-97d0-c21cecd5f4ab.png',
         #'snd0':
     },
     'SCPS55032': {
         'id': 'SCPS55032',
         'title': 'Fantavision - For You and Me',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55032.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28082,7 +28082,7 @@ games_ntsc_j = {
     'SLPM66513': {
         'id': 'SLPM66513',
         'title': 'Fate-Stay Night - Realta Nua',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66513/SLPM-66513-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28090,7 +28090,7 @@ games_ntsc_j = {
     'SLPM74270': {
         'id': 'SLPM74270',
         'title': 'Fate-Stay Night - Realta Nua',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74270/SLPM-74270-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28098,7 +28098,7 @@ games_ntsc_j = {
     'SLPM66512': {
         'id': 'SLPM66512',
         'title': 'Fate-Stay Night - Realta Nua (Extra Edition)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66512/SLPM-66512-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28106,7 +28106,7 @@ games_ntsc_j = {
     'SLPM55108': {
         'id': 'SLPM55108',
         'title': 'Fate-Unlimited Codes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55108/SLPM-55108-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28114,15 +28114,15 @@ games_ntsc_j = {
     'SLPM65178': {
         'id': 'SLPM65178',
         'title': 'Ferrari F355 Challenge',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/dcbe9054-6e6a-41b6-8fdb-fb43ff1b3d04.jpg',
+        'pic0': 'https://images.launchbox-app.com/319e53ed-93b1-4327-9acd-27c87b7412d3.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66435': {
         'id': 'SLPM66435',
         'title': 'Festa!! Hyper Girls Party',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66435/SLPM-66435-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28130,7 +28130,7 @@ games_ntsc_j = {
     'SLPM66434': {
         'id': 'SLPM66434',
         'title': 'Festa!! Hyper Girls Party (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66434/SLPM-66434-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28138,15 +28138,15 @@ games_ntsc_j = {
     'SLKA25373': {
         'id': 'SLKA25373',
         'title': 'Fight Night Round 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25373.jpg',
+        'pic0': 'https://images.launchbox-app.com/aff26f02-4eaf-4fee-ae37-2d61d7d41447.png',
+        'pic1': 'https://images.launchbox-app.com/r2_10fc343e-cca3-4a54-affa-22317b602b20.jpg',
         #'snd0':
     },
     'SLPS25545': {
         'id': 'SLPS25545',
         'title': 'Fighting for One Piece',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25545/SLPS-25545-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28154,7 +28154,7 @@ games_ntsc_j = {
     'SLPM65676': {
         'id': 'SLPM65676',
         'title': 'Final Approach',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65676/SLPM-65676-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28162,7 +28162,7 @@ games_ntsc_j = {
     'SLPM66323': {
         'id': 'SLPM66323',
         'title': 'Final Approach',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66323/SLPM-66323-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28170,7 +28170,7 @@ games_ntsc_j = {
     'SLPM65675': {
         'id': 'SLPM65675',
         'title': 'Final Approach (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65675/SLPM-65675-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28178,7 +28178,7 @@ games_ntsc_j = {
     'SLPM66943': {
         'id': 'SLPM66943',
         'title': 'Final Approach 2 - 1st Priority',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66943/SLPM-66943-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28186,7 +28186,7 @@ games_ntsc_j = {
     'SLPM66942': {
         'id': 'SLPM66942',
         'title': 'Final Approach 2 - 1st Priority (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66942/SLPM-66942-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28194,26 +28194,26 @@ games_ntsc_j = {
     'SLPM66124': {
         'id': 'SLPM66124',
         'title': 'Final Fantasy X',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66124/SLPM-66124-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e348ef0-fedf-4343-932c-51d4c9a17c0f.png',
+        'pic1': 'https://images.launchbox-app.com/ade3abff-cb1e-4258-a256-a8fabee18854.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0dTIDLZukqA&list=PLAA9BB4B3A9A0E516',
     },
     'SLPS25050': {
         'id': 'SLPS25050',
         'title': 'Final Fantasy X',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25050.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e348ef0-fedf-4343-932c-51d4c9a17c0f.png',
+        'pic1': 'https://images.launchbox-app.com/ade3abff-cb1e-4258-a256-a8fabee18854.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0dTIDLZukqA&list=PLAA9BB4B3A9A0E516',
     },
     'SLPS72501': {
         'id': 'SLPS72501',
         'title': 'Final Fantasy X',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-72501/SLPS-72501-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e348ef0-fedf-4343-932c-51d4c9a17c0f.png',
+        'pic1': 'https://images.launchbox-app.com/ade3abff-cb1e-4258-a256-a8fabee18854.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0dTIDLZukqA&list=PLAA9BB4B3A9A0E516',
     },
     'SLPM65115': {
         'id': 'SLPM65115',
@@ -28226,7 +28226,7 @@ games_ntsc_j = {
     'SLPM66677': {
         'id': 'SLPM66677',
         'title': 'Final Fantasy X International',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66677/SLPM-66677-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28234,7 +28234,7 @@ games_ntsc_j = {
     'SLPM67513': {
         'id': 'SLPM67513',
         'title': 'Final Fantasy X International',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67513.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28242,7 +28242,7 @@ games_ntsc_j = {
     'SLPS25088': {
         'id': 'SLPS25088',
         'title': 'Final Fantasy X International',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25088.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28250,31 +28250,31 @@ games_ntsc_j = {
     'SLKA25144': {
         'id': 'SLKA25144',
         'title': 'Final Fantasy X-2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25144/SLKA-25144-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/147b9d2e-aa0e-4ee3-b9a3-0cf494ba876f.png',
+        'pic1': 'https://images.launchbox-app.com/15d24617-0280-435a-8b74-3b5f44fb12ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1EKcCBnaHgI&list=PLVoerqML4MHhsWnDY_9ok4kV87Ug2V9_J&index=1',
     },
     'SLPM66125': {
         'id': 'SLPM66125',
         'title': 'Final Fantasy X-2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66125.jpg',
+        'pic0': 'https://images.launchbox-app.com/147b9d2e-aa0e-4ee3-b9a3-0cf494ba876f.png',
+        'pic1': 'https://images.launchbox-app.com/15d24617-0280-435a-8b74-3b5f44fb12ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1EKcCBnaHgI&list=PLVoerqML4MHhsWnDY_9ok4kV87Ug2V9_J&index=1',
     },
     'SLPS25250': {
         'id': 'SLPS25250',
         'title': 'Final Fantasy X-2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25250.jpg',
+        'pic0': 'https://images.launchbox-app.com/147b9d2e-aa0e-4ee3-b9a3-0cf494ba876f.png',
+        'pic1': 'https://images.launchbox-app.com/15d24617-0280-435a-8b74-3b5f44fb12ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1EKcCBnaHgI&list=PLVoerqML4MHhsWnDY_9ok4kV87Ug2V9_J&index=1',
     },
     'SCAJ20068': {
         'id': 'SCAJ20068',
         'title': 'Final Fantasy X-2 International + Last Mission',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20068.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28282,7 +28282,7 @@ games_ntsc_j = {
     'SLPM65478': {
         'id': 'SLPM65478',
         'title': 'Final Fantasy X-2 International + Last Mission',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65478/SLPM-65478-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28290,7 +28290,7 @@ games_ntsc_j = {
     'SLPM66678': {
         'id': 'SLPM66678',
         'title': 'Final Fantasy X-2 International + Last Mission',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66678/SLPM-66678-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28299,38 +28299,38 @@ games_ntsc_j = {
         'id': 'PBPX95525',
         'title': 'Final Fantasy XII',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/695d89ba-19f7-4b43-bbb1-39d1611defcb.png',
+        'pic1': 'https://images.launchbox-app.com/87a0bc2b-d87c-4b39-97b9-1ff9be64c4bd.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OxXeejVk2Xg&list=PLp_nLDzWK5NVlo4e-cd2HA02ts0HjtsKP&index=1',
     },
     'SCKA20073': {
         'id': 'SCKA20073',
         'title': 'Final Fantasy XII',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20073/SCKA-20073-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/695d89ba-19f7-4b43-bbb1-39d1611defcb.png',
+        'pic1': 'https://images.launchbox-app.com/87a0bc2b-d87c-4b39-97b9-1ff9be64c4bd.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OxXeejVk2Xg&list=PLp_nLDzWK5NVlo4e-cd2HA02ts0HjtsKP&index=1',
     },
     'SLPM55022': {
         'id': 'SLPM55022',
         'title': 'Final Fantasy XII',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55022/SLPM-55022-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/695d89ba-19f7-4b43-bbb1-39d1611defcb.png',
+        'pic1': 'https://images.launchbox-app.com/87a0bc2b-d87c-4b39-97b9-1ff9be64c4bd.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OxXeejVk2Xg&list=PLp_nLDzWK5NVlo4e-cd2HA02ts0HjtsKP&index=1',
     },
     'SLPM66320': {
         'id': 'SLPM66320',
         'title': 'Final Fantasy XII',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66320.jpg',
+        'pic0': 'https://images.launchbox-app.com/695d89ba-19f7-4b43-bbb1-39d1611defcb.png',
+        'pic1': 'https://images.launchbox-app.com/87a0bc2b-d87c-4b39-97b9-1ff9be64c4bd.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OxXeejVk2Xg&list=PLp_nLDzWK5NVlo4e-cd2HA02ts0HjtsKP&index=1',
     },
     'SCAJ20188': {
         'id': 'SCAJ20188',
         'title': 'Final Fantasy XII International - Zodiac Job System',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20188.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28346,7 +28346,7 @@ games_ntsc_j = {
     'SCKA20138': {
         'id': 'SCKA20138',
         'title': 'Final Fantasy XII International - Zodiac Job System',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20138/SCKA-20138-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28354,7 +28354,7 @@ games_ntsc_j = {
     'SLPM55210': {
         'id': 'SLPM55210',
         'title': 'Final Fantasy XII International - Zodiac Job System',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55210/SLPM-55210-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28362,7 +28362,7 @@ games_ntsc_j = {
     'SLPM66750': {
         'id': 'SLPM66750',
         'title': 'Final Fantasy XII International - Zodiac Job System',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66750/SLPM-66750-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28370,7 +28370,7 @@ games_ntsc_j = {
     'SLPM66254': {
         'id': 'SLPM66254',
         'title': 'Finalist',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66254/SLPM-66254-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28378,31 +28378,31 @@ games_ntsc_j = {
     'SLPM65470': {
         'id': 'SLPM65470',
         'title': 'Firefighter F.D.18',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65470/SLPM-65470-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/6964ef8f-3260-4b39-a0db-4765a8227764.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65744': {
         'id': 'SLPM65744',
         'title': 'Firefighter F.D.18',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65744/SLPM-65744-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/6964ef8f-3260-4b39-a0db-4765a8227764.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66017': {
         'id': 'SLPM66017',
         'title': 'Firefighter F.D.18',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66017/SLPM-66017-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/6964ef8f-3260-4b39-a0db-4765a8227764.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65313': {
         'id': 'SLPM65313',
         'title': 'First Kiss Stories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65313/SLPM-65313-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28410,7 +28410,7 @@ games_ntsc_j = {
     'SLPM65256': {
         'id': 'SLPM65256',
         'title': 'First Kiss Stories (Special CD Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65256/SLPM-65256-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28418,15 +28418,15 @@ games_ntsc_j = {
     'SLKA25401': {
         'id': 'SLKA25401',
         'title': 'FlatOut 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25401.jpg',
+        'pic0': 'https://images.launchbox-app.com/efca221d-dae9-4750-9646-9dca4411a477.png',
+        'pic1': 'https://images.launchbox-app.com/92c8afef-5618-48cb-82c1-2b7bc6218650.jpg',
         #'snd0':
     },
     'SLPM66591': {
         'id': 'SLPM66591',
         'title': 'FlatOut 2 GTR (Ganbare! Tobidase! Racing!!)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66591/SLPM-66591-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28434,7 +28434,7 @@ games_ntsc_j = {
     'SCPS15050': {
         'id': 'SCPS15050',
         'title': 'Flipnic',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15050/SCPS-15050-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28442,7 +28442,7 @@ games_ntsc_j = {
     'SLPM62096': {
         'id': 'SLPM62096',
         'title': 'Flying Circus - RC Copter Adventure Championship',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62096/SLPM-62096-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28450,7 +28450,7 @@ games_ntsc_j = {
     'SLPM62095': {
         'id': 'SLPM62095',
         'title': 'Flying Circus - RC Copter Adventure Championship (Propo-gata Controller Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62095/SLPM-62095-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28458,7 +28458,7 @@ games_ntsc_j = {
     'SLPS25506': {
         'id': 'SLPS25506',
         'title': "For Symphony - With All One's Heart",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25506/SLPS-25506-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28466,15 +28466,15 @@ games_ntsc_j = {
     'SLPM65927': {
         'id': 'SLPM65927',
         'title': 'Forgotten Realms - Demon Stone',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65927/SLPM-65927-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/1c14b11a-af7c-49a2-a1dd-a0e7d43864f7.jpg',
         #'snd0':
     },
     'SLPM66203': {
         'id': 'SLPM66203',
         'title': 'Fragments Blue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66203/SLPM-66203-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28482,7 +28482,7 @@ games_ntsc_j = {
     'SLPS25494': {
         'id': 'SLPS25494',
         'title': 'Fragrance Tale',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25494/SLPS-25494-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28490,31 +28490,31 @@ games_ntsc_j = {
     'SLPM65548': {
         'id': 'SLPM65548',
         'title': 'Freedom Fighters',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65548/SLPM-65548-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/5c407dc7-51d1-4c1c-a42b-3801d1ef3294.png',
+        'pic1': 'https://images.launchbox-app.com/r2_005f21cb-e6cc-4e02-aeaa-4f1239104a50.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VT0vSre0K-I',
     },
     'SLPM65803': {
         'id': 'SLPM65803',
         'title': 'Freedom Fighters',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65803/SLPM-65803-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/5c407dc7-51d1-4c1c-a42b-3801d1ef3294.png',
+        'pic1': 'https://images.launchbox-app.com/r2_005f21cb-e6cc-4e02-aeaa-4f1239104a50.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VT0vSre0K-I',
     },
     'SLPM64517': {
         'id': 'SLPM64517',
         'title': 'Freekstyle',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64517.jpg',
+        'pic0': 'https://images.launchbox-app.com/9a9a13bf-9ac7-4fa9-8cd5-98c6cf0f2b88.png',
+        'pic1': 'https://images.launchbox-app.com/e2d8a324-2b37-48e8-bd5b-5e29512cfa7d.png',
+        'snd0': 'https://www.youtube.com/watch?v=rED0f1I8EZI',
     },
     'SLPS25385': {
         'id': 'SLPS25385',
         'title': 'Friends - Seishun no Kagayaki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25385/SLPS-25385-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28522,23 +28522,23 @@ games_ntsc_j = {
     'SCAJ20057': {
         'id': 'SCAJ20057',
         'title': 'Front Mission 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20057.jpg',
+        'pic0': 'https://images.launchbox-app.com/64f50dc3-f972-499b-80b9-2ebc20a9457e.png',
+        'pic1': 'https://images.launchbox-app.com/1cb28458-8000-4eff-8785-c3fb3e7cb36a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=m4hemzlB6DY&list=PLuuldF8FtBTT90i_nlDSOwvFgVqRxvW11&index=1',
     },
     'SLPM65443': {
         'id': 'SLPM65443',
         'title': 'Front Mission 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65443.jpg',
+        'pic0': 'https://images.launchbox-app.com/64f50dc3-f972-499b-80b9-2ebc20a9457e.png',
+        'pic1': 'https://images.launchbox-app.com/1cb28458-8000-4eff-8785-c3fb3e7cb36a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=m4hemzlB6DY&list=PLuuldF8FtBTT90i_nlDSOwvFgVqRxvW11&index=1',
     },
     'SLPM55120': {
         'id': 'SLPM55120',
         'title': 'Fukakutei Sekai no Tantei Shinshi - Akugyou Souma no Jiken File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55120/SLPM-55120-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28546,7 +28546,7 @@ games_ntsc_j = {
     'SLPM65638': {
         'id': 'SLPM65638',
         'title': "Full House Kiss - Ren'ai Kaseifu Adventure",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65638/SLPM-65638-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28554,7 +28554,7 @@ games_ntsc_j = {
     'SLPM66640': {
         'id': 'SLPM66640',
         'title': "Full House Kiss - Ren'ai Kaseifu Adventure",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66640/SLPM-66640-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28562,7 +28562,7 @@ games_ntsc_j = {
     'SLPM66288': {
         'id': 'SLPM66288',
         'title': "Full House Kiss 2 - Ren'ai Kaseifu Adventure",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66288/SLPM-66288-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28570,7 +28570,7 @@ games_ntsc_j = {
     'SLPM66664': {
         'id': 'SLPM66664',
         'title': "Full House Kiss 2 - Ren'ai Kaseifu Adventure",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66664/SLPM-66664-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28578,23 +28578,23 @@ games_ntsc_j = {
     'SLKA25264': {
         'id': 'SLKA25264',
         'title': 'Full Spectrum Warrior',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25264.jpg',
+        'pic0': 'https://images.launchbox-app.com/638e2587-c90e-4ba9-a507-8d7330341ea8.png',
+        'pic1': 'https://images.launchbox-app.com/r2_401116cd-a919-42df-b7f7-55be53a9937b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=lA-qYykdt9w',
     },
     'SLPM66263': {
         'id': 'SLPM66263',
         'title': 'Full Spectrum Warrior',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66263/SLPM-66263-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/638e2587-c90e-4ba9-a507-8d7330341ea8.png',
+        'pic1': 'https://images.launchbox-app.com/r2_401116cd-a919-42df-b7f7-55be53a9937b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=lA-qYykdt9w',
     },
     'SLKA25352': {
         'id': 'SLKA25352',
         'title': 'Fullmetal Alchemist - Dream Carnival',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25352/SLKA-25352-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28602,7 +28602,7 @@ games_ntsc_j = {
     'SLPM65523': {
         'id': 'SLPM65523',
         'title': 'Furasera - Hurrah! Sailor',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65523/SLPM-65523-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28610,7 +28610,7 @@ games_ntsc_j = {
     'SLPM65493': {
         'id': 'SLPM65493',
         'title': 'Furasera - Hurrah! Sailor (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65493/SLPM-65493-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28618,7 +28618,7 @@ games_ntsc_j = {
     'SLPM66024': {
         'id': 'SLPM66024',
         'title': 'Fushigi Yuugi - Genbu Kaiden Gaiden - Kagami no Miko',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66024/SLPM-66024-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28626,7 +28626,7 @@ games_ntsc_j = {
     'SLPM67000': {
         'id': 'SLPM67000',
         'title': 'Fushigi Yuugi - Genbu Kaiden Gaiden - Kagami no Miko',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67000/SLPM-67000-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28634,7 +28634,7 @@ games_ntsc_j = {
     'SLPM66023': {
         'id': 'SLPM66023',
         'title': 'Fushigi Yuugi - Genbu Kaiden Gaiden - Kagami no Miko (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66023/SLPM-66023-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28642,7 +28642,7 @@ games_ntsc_j = {
     'SLPM66999': {
         'id': 'SLPM66999',
         'title': 'Fushigi Yuugi - Suzaku Ibun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66999/SLPM-66999-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28650,7 +28650,7 @@ games_ntsc_j = {
     'SLPM66998': {
         'id': 'SLPM66998',
         'title': 'Fushigi Yuugi - Suzaku Ibun (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66998/SLPM-66998-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28658,7 +28658,7 @@ games_ntsc_j = {
     'SLPM62341': {
         'id': 'SLPM62341',
         'title': 'Fushigi no Kuni no Alice',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62341/SLPM-62341-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28666,7 +28666,7 @@ games_ntsc_j = {
     'SLPM66112': {
         'id': 'SLPM66112',
         'title': 'Fushigi no Umi no Nadia - Inherit the Blue Water',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66112/SLPM-66112-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28674,7 +28674,7 @@ games_ntsc_j = {
     'SLPM66110': {
         'id': 'SLPM66110',
         'title': "Fushigi no Umi no Nadia - Inherit the Blue Water (Collector's Edition)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66110/SLPM-66110-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28682,7 +28682,7 @@ games_ntsc_j = {
     'SLPS25410': {
         'id': 'SLPS25410',
         'title': 'Futakoi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25410/SLPS-25410-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28690,7 +28690,7 @@ games_ntsc_j = {
     'SLPS25409': {
         'id': 'SLPS25409',
         'title': 'Futakoi (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25409/SLPS-25409-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28698,7 +28698,7 @@ games_ntsc_j = {
     'SLPS25624': {
         'id': 'SLPS25624',
         'title': 'Futakoi (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25624/SLPS-25624-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28706,7 +28706,7 @@ games_ntsc_j = {
     'SLPS25516': {
         'id': 'SLPS25516',
         'title': 'Futakoi Alternative - Koi to Shoujo to Machine Gun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25516/SLPS-25516-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28714,7 +28714,7 @@ games_ntsc_j = {
     'SLPS25633': {
         'id': 'SLPS25633',
         'title': 'Futakoi Alternative - Koi to Shoujo to Machine Gun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25633.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28722,7 +28722,7 @@ games_ntsc_j = {
     'SLPS25515': {
         'id': 'SLPS25515',
         'title': 'Futakoi Alternative - Koi to Shoujo to Machine Gun (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25515/SLPS-25515-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28730,7 +28730,7 @@ games_ntsc_j = {
     'SLPS25543': {
         'id': 'SLPS25543',
         'title': 'Futakoi-jima - Koi to Mizugi no Survival',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25543/SLPS-25543-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28746,7 +28746,7 @@ games_ntsc_j = {
     'SCPS15030': {
         'id': 'SCPS15030',
         'title': 'Futari no Fantavision',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15030.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28754,7 +28754,7 @@ games_ntsc_j = {
     'SLPS25307': {
         'id': 'SLPS25307',
         'title': 'Future GPX Cyber Formula - Road to the Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25307/SLPS-25307-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28762,7 +28762,7 @@ games_ntsc_j = {
     'SLPM66991': {
         'id': 'SLPM66991',
         'title': 'Fuuraiki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66991/SLPM-66991-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28770,7 +28770,7 @@ games_ntsc_j = {
     'SLPM66992': {
         'id': 'SLPM66992',
         'title': 'Fuuraiki 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66992/SLPM-66992-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28778,7 +28778,7 @@ games_ntsc_j = {
     'SLPM65813': {
         'id': 'SLPM65813',
         'title': 'Fuuun Bakumatsuden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65813/SLPM-65813-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28786,7 +28786,7 @@ games_ntsc_j = {
     'SLPM74228': {
         'id': 'SLPM74228',
         'title': 'Fuuun Bakumatsuden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74228/SLPM-74228-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28794,7 +28794,7 @@ games_ntsc_j = {
     'SLPM62327': {
         'id': 'SLPM62327',
         'title': 'G-Taste Mahjong',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62327/SLPM-62327-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28802,7 +28802,7 @@ games_ntsc_j = {
     'SLPM62453': {
         'id': 'SLPM62453',
         'title': 'G-Taste Mahjong',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62453/SLPM-62453-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28810,7 +28810,7 @@ games_ntsc_j = {
     'SLPM62326': {
         'id': 'SLPM62326',
         'title': 'G-Taste Mahjong (Special Ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62326/SLPM-62326-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28818,7 +28818,7 @@ games_ntsc_j = {
     'SLPM62020': {
         'id': 'SLPM62020',
         'title': 'GI Jockey 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62020/SLPM-62020-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28826,7 +28826,7 @@ games_ntsc_j = {
     'SLPM62262': {
         'id': 'SLPM62262',
         'title': 'GI Jockey 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62262/SLPM-62262-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28834,7 +28834,7 @@ games_ntsc_j = {
     'SLPM62277': {
         'id': 'SLPM62277',
         'title': 'GI Jockey 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62277/SLPM-62277-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28842,7 +28842,7 @@ games_ntsc_j = {
     'SLPM62536': {
         'id': 'SLPM62536',
         'title': 'GI Jockey 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62536/SLPM-62536-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28850,7 +28850,7 @@ games_ntsc_j = {
     'SLPM62279': {
         'id': 'SLPM62279',
         'title': 'GI Jockey 3 (Premium Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62279/SLPM-62279-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28866,7 +28866,7 @@ games_ntsc_j = {
     'SLPM62258': {
         'id': 'SLPM62258',
         'title': 'GTC Africa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62258/SLPM-62258-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28874,7 +28874,7 @@ games_ntsc_j = {
     'SCAJ20090': {
         'id': 'SCAJ20090',
         'title': 'Gacha Mecha Stadium - Saru Battle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20090/SCAJ-20090-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28882,7 +28882,7 @@ games_ntsc_j = {
     'SCPS15072': {
         'id': 'SCPS15072',
         'title': 'Gacha Mecha Stadium - Saru Battle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15072/SCPS-15072-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28890,7 +28890,7 @@ games_ntsc_j = {
     'SCPS11026': {
         'id': 'SCPS11026',
         'title': 'Gacharoku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11026/SCPS-11026-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28898,7 +28898,7 @@ games_ntsc_j = {
     'SCPS11034': {
         'id': 'SCPS11034',
         'title': 'Gacharoku 2 - Kondo wa Sekai Isshuu yo!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11034/SCPS-11034-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28906,7 +28906,7 @@ games_ntsc_j = {
     'SLPS20301': {
         'id': 'SLPS20301',
         'title': 'Gachinko Pro Yakyuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20301/SLPS-20301-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28914,7 +28914,7 @@ games_ntsc_j = {
     'SLPS25471': {
         'id': 'SLPS25471',
         'title': 'Gakkou o Tsukurou!! Happy Days',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25471/SLPS-25471-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28922,7 +28922,7 @@ games_ntsc_j = {
     'SLPS25598': {
         'id': 'SLPS25598',
         'title': 'Gakkou o Tsukurou!! Happy Days',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25598/SLPS-25598-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28930,7 +28930,7 @@ games_ntsc_j = {
     'SLPS25308': {
         'id': 'SLPS25308',
         'title': 'Gako Zouryuu - Crouching Tiger, Hidden Dragon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25308/SLPS-25308-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28938,7 +28938,7 @@ games_ntsc_j = {
     'SLPM66293': {
         'id': 'SLPM66293',
         'title': 'Gakuen Alice - Kira Kira Memory Kiss',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66293/SLPM-66293-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28946,7 +28946,7 @@ games_ntsc_j = {
     'SLPM66519': {
         'id': 'SLPM66519',
         'title': "Gakuen Heaven - Boy's Love Scramble!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66519/SLPM-66519-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28962,7 +28962,7 @@ games_ntsc_j = {
     'SLPS25282': {
         'id': 'SLPS25282',
         'title': "Gakuen Heaven - Boy's Love Scramble!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25282/SLPS-25282-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28970,7 +28970,7 @@ games_ntsc_j = {
     'SLPS25381': {
         'id': 'SLPS25381',
         'title': "Gakuen Heaven - Boy's Love Scramble! Type B",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25381/SLPS-25381-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28978,7 +28978,7 @@ games_ntsc_j = {
     'SLPM62597': {
         'id': 'SLPM62597',
         'title': "Gakuen Heaven - Okawari! Boy's Love Attack!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62597/SLPM-62597-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28986,7 +28986,7 @@ games_ntsc_j = {
     'SLPM62743': {
         'id': 'SLPM62743',
         'title': "Gakuen Heaven - Okawari! Boy's Love Attack!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62743/SLPM-62743-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -28994,7 +28994,7 @@ games_ntsc_j = {
     'SLPS25752': {
         'id': 'SLPS25752',
         'title': 'Gakuen Utopia - Manabi Straight! Kira Kira Happy Festa!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25752/SLPS-25752-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29002,7 +29002,7 @@ games_ntsc_j = {
     'SLPS25751': {
         'id': 'SLPS25751',
         'title': 'Gakuen Utopia - Manabi Straight! Kira Kira Happy Festa! (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25751/SLPS-25751-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29018,15 +29018,15 @@ games_ntsc_j = {
     'SLPS25119': {
         'id': 'SLPS25119',
         'title': 'Galerians - Ash',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25119.jpg',
+        'pic0': 'https://images.launchbox-app.com/ce929d84-6a20-4db0-a52e-4ce8c2b352a9.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25036': {
         'id': 'SLPS25036',
         'title': 'Gallop Racer 5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25036/SLPS-25036-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29034,7 +29034,7 @@ games_ntsc_j = {
     'SLPM65318': {
         'id': 'SLPM65318',
         'title': 'Gambler Densetsu Tetsuya - Kurouto Choujou Kessen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65318/SLPM-65318-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29042,7 +29042,7 @@ games_ntsc_j = {
     'SLPM62574': {
         'id': 'SLPM62574',
         'title': 'Gambler Densetsu Tetsuya Digest',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62574/SLPM-62574-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29050,7 +29050,7 @@ games_ntsc_j = {
     'SLPM62009': {
         'id': 'SLPM62009',
         'title': 'Ganbare! Nippon! Olympic 2000',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62009/SLPM-62009-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29058,7 +29058,7 @@ games_ntsc_j = {
     'SLPM65950': {
         'id': 'SLPM65950',
         'title': 'Gantz - The Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65950/SLPM-65950-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29074,7 +29074,7 @@ games_ntsc_j = {
     'SLPS25530': {
         'id': 'SLPS25530',
         'title': 'Garouden - Breakblow',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25530.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29082,7 +29082,7 @@ games_ntsc_j = {
     'SLPS25747': {
         'id': 'SLPS25747',
         'title': 'Garouden - Breakblow - Fist or Twist',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25747/SLPS-25747-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29090,15 +29090,15 @@ games_ntsc_j = {
     'SLPM62125': {
         'id': 'SLPM62125',
         'title': 'Gauntlet - Dark Legacy',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62125/SLPM-62125-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e66e84d7-c0a6-483f-a2ac-af0ee717a2fa.png',
+        'pic1': 'https://images.launchbox-app.com/2a87216e-3ee3-4f8a-b09a-ae0fa2ea42ae.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mOl1PG3s6oU',
     },
     'SLPS20091': {
         'id': 'SLPS20091',
         'title': 'Gekisha Boy 2 - Tokudane Taikoku Nippon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20091/SLPS-20091-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29106,7 +29106,7 @@ games_ntsc_j = {
     'SCAJ20134': {
         'id': 'SCAJ20134',
         'title': 'Genji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20134/SCAJ-20134-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29114,7 +29114,7 @@ games_ntsc_j = {
     'SCKA20052': {
         'id': 'SCKA20052',
         'title': 'Genji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20052/SCKA-20052-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29122,7 +29122,7 @@ games_ntsc_j = {
     'SCPS15095': {
         'id': 'SCPS15095',
         'title': 'Genji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15095/SCPS-15095-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29130,7 +29130,7 @@ games_ntsc_j = {
     'SCPS19318': {
         'id': 'SCPS19318',
         'title': 'Genji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19318/SCPS-19318-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29138,7 +29138,7 @@ games_ntsc_j = {
     'SCPS15014': {
         'id': 'SCPS15014',
         'title': 'Genshi no Kotoba',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15014/SCPS-15014-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29146,7 +29146,7 @@ games_ntsc_j = {
     'SLKA25009': {
         'id': 'SLKA25009',
         'title': 'Geomho 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25009.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29154,7 +29154,7 @@ games_ntsc_j = {
     'SLPM62276': {
         'id': 'SLPM62276',
         'title': "GetBackers - Dakkan'ya - Dakkan da yo! Zen'in Shuugou!!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62276/SLPM-62276-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29162,7 +29162,7 @@ games_ntsc_j = {
     'SLPM62376': {
         'id': 'SLPM62376',
         'title': "GetBackers - Dakkan'ya - Dakkan da yo! Zen'in Shuugou!!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62376/SLPM-62376-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29170,7 +29170,7 @@ games_ntsc_j = {
     'SLPM66754': {
         'id': 'SLPM66754',
         'title': 'Getsumento Heiki Mina - Futatsu no Project M',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66754/SLPM-66754-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29178,7 +29178,7 @@ games_ntsc_j = {
     'SLPM66753': {
         'id': 'SLPM66753',
         'title': 'Getsumento Heiki Mina - Futatsu no Project M (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66753/SLPM-66753-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29186,7 +29186,7 @@ games_ntsc_j = {
     'SLKA15034': {
         'id': 'SLKA15034',
         'title': 'Geunyukman Generations',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15034/SLKA-15034-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29194,15 +29194,15 @@ games_ntsc_j = {
     'SLPM65701': {
         'id': 'SLPM65701',
         'title': 'Ghosthunter',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65701/SLPM-65701-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/7c75062e-7908-4169-bfef-855fe413dc93.png',
+        'pic1': 'https://images.launchbox-app.com/f333f759-db0e-435d-9551-9d65e3fc840c.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=G6G1M0_X9Uk',
     },
     'SLPM66530': {
         'id': 'SLPM66530',
         'title': 'Gift - Prism',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66530/SLPM-66530-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29210,7 +29210,7 @@ games_ntsc_j = {
     'SLPM66786': {
         'id': 'SLPM66786',
         'title': 'Gift - Prism',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66786/SLPM-66786-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29218,7 +29218,7 @@ games_ntsc_j = {
     'SLPM62209': {
         'id': 'SLPM62209',
         'title': 'Gigantic Drive',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62209/SLPM-62209-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29226,7 +29226,7 @@ games_ntsc_j = {
     'SLPM66980': {
         'id': 'SLPM66980',
         'title': 'Gin no Eclipse',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66980/SLPM-66980-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29234,7 +29234,7 @@ games_ntsc_j = {
     'SLPS25809': {
         'id': 'SLPS25809',
         'title': 'Gintama - Gin-san to Issho! Boku no Kabuki-chou Nikki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25809/SLPS-25809-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29242,7 +29242,7 @@ games_ntsc_j = {
     'SLPM65856': {
         'id': 'SLPM65856',
         'title': "Girls Bravo - Romance 15's",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65856/SLPM-65856-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29250,7 +29250,7 @@ games_ntsc_j = {
     'SLPM65855': {
         'id': 'SLPM65855',
         'title': "Girls Bravo - Romance 15's (DX Pack)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65855/SLPM-65855-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29258,39 +29258,39 @@ games_ntsc_j = {
     'SLKA25216': {
         'id': 'SLKA25216',
         'title': 'Gitaroo Man',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25216/SLKA-25216-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7b8a719-3b87-4eea-a7ea-759014a4af80.png',
+        'pic1': 'https://images.launchbox-app.com/3b113179-049c-43fd-9543-ee646a744031.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y_QKGNE36tw',
     },
     'SLPM65012': {
         'id': 'SLPM65012',
         'title': 'Gitaroo Man',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65012/SLPM-65012-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7b8a719-3b87-4eea-a7ea-759014a4af80.png',
+        'pic1': 'https://images.launchbox-app.com/3b113179-049c-43fd-9543-ee646a744031.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y_QKGNE36tw',
     },
     'SLPM65160': {
         'id': 'SLPM65160',
         'title': 'Gitaroo Man',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65160/SLPM-65160-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7b8a719-3b87-4eea-a7ea-759014a4af80.png',
+        'pic1': 'https://images.launchbox-app.com/3b113179-049c-43fd-9543-ee646a744031.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y_QKGNE36tw',
     },
     'SLPM67508': {
         'id': 'SLPM67508',
         'title': 'Gitaroo Man',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67508.jpg',
+        'pic0': 'https://images.launchbox-app.com/e7b8a719-3b87-4eea-a7ea-759014a4af80.png',
+        'pic1': 'https://images.launchbox-app.com/3b113179-049c-43fd-9543-ee646a744031.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=y_QKGNE36tw',
     },
     'SLPM62062': {
         'id': 'SLPM62062',
         'title': 'Gitaroo Man One',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62062/SLPM-62062-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29298,7 +29298,7 @@ games_ntsc_j = {
     'SLPS20052': {
         'id': 'SLPS20052',
         'title': 'Global Folktale',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20052/SLPS-20052-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29306,55 +29306,55 @@ games_ntsc_j = {
     'SLPM66550': {
         'id': 'SLPM66550',
         'title': 'God Hand',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66550/SLPM-66550-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9f337eb9-7d2c-4ec9-871a-492ad32c4968.png',
+        'pic1': 'https://images.launchbox-app.com/117cf538-816c-4a23-a031-eb8d974d99b8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=f3zPH3ePyuk&list=PLYD_fG4xADjqlOBREFEgWYQqpwvgP_zFW&index=1',
     },
     'SLPM74241': {
         'id': 'SLPM74241',
         'title': 'God Hand',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74241/SLPM-74241-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9f337eb9-7d2c-4ec9-871a-492ad32c4968.png',
+        'pic1': 'https://images.launchbox-app.com/117cf538-816c-4a23-a031-eb8d974d99b8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=f3zPH3ePyuk&list=PLYD_fG4xADjqlOBREFEgWYQqpwvgP_zFW&index=1',
     },
     'SCAJ30010': {
         'id': 'SCAJ30010',
         'title': 'God of War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-30010/SCAJ-30010-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/cae50f8a-7dff-487c-89cd-d01c03b0d26e.png',
+        'pic1': 'https://images.launchbox-app.com/d9cde9a3-ba87-480e-8cee-705c72469d78.png',
+        'snd0': 'https://www.youtube.com/watch?v=2pdRUtncwrc&list=PLoU4WVLV2MKFX9AqSuqi94RjnvrbEmGeb&index=1',
     },
     'SLPM67010': {
         'id': 'SLPM67010',
         'title': 'God of War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67010/SLPM-67010-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/cae50f8a-7dff-487c-89cd-d01c03b0d26e.png',
+        'pic1': 'https://images.launchbox-app.com/d9cde9a3-ba87-480e-8cee-705c72469d78.png',
+        'snd0': 'https://www.youtube.com/watch?v=2pdRUtncwrc&list=PLoU4WVLV2MKFX9AqSuqi94RjnvrbEmGeb&index=1',
     },
     'SLPM67011': {
         'id': 'SLPM67011',
         'title': 'God of War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67011.jpg',
+        'pic0': 'https://images.launchbox-app.com/cae50f8a-7dff-487c-89cd-d01c03b0d26e.png',
+        'pic1': 'https://images.launchbox-app.com/d9cde9a3-ba87-480e-8cee-705c72469d78.png',
+        'snd0': 'https://www.youtube.com/watch?v=2pdRUtncwrc&list=PLoU4WVLV2MKFX9AqSuqi94RjnvrbEmGeb&index=1',
     },
     'SLPM67012': {
         'id': 'SLPM67012',
         'title': 'God of War',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67012/SLPM-67012-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/cae50f8a-7dff-487c-89cd-d01c03b0d26e.png',
+        'pic1': 'https://images.launchbox-app.com/d9cde9a3-ba87-480e-8cee-705c72469d78.png',
+        'snd0': 'https://www.youtube.com/watch?v=2pdRUtncwrc&list=PLoU4WVLV2MKFX9AqSuqi94RjnvrbEmGeb&index=1',
     },
     'SCKA30002': {
         'id': 'SCKA30002',
         'title': 'God of War - Yeonghonui Banyeokja',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-30002/SCKA-30002-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29362,7 +29362,7 @@ games_ntsc_j = {
     'SCKA30003': {
         'id': 'SCKA30003',
         'title': 'God of War - Yeonghonui Banyeokja',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-30003/SCKA-30003-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29370,31 +29370,31 @@ games_ntsc_j = {
     'SCAJ30011': {
         'id': 'SCAJ30011',
         'title': 'God of War II',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-30011.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f5c6eb8-4cfd-4ef7-90a4-4ac53ccd7168.png',
+        'pic1': 'https://images.launchbox-app.com/b0eeaece-eda9-4596-b7c4-7b6443a16f51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=zNCQahZU6BQ&list=PLCToLibb1EqPVC06ajmSo-zA2isJGEoma&index=1',
     },
     'SCKA30006': {
         'id': 'SCKA30006',
         'title': 'God of War II',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-30006/SCKA-30006-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f5c6eb8-4cfd-4ef7-90a4-4ac53ccd7168.png',
+        'pic1': 'https://images.launchbox-app.com/b0eeaece-eda9-4596-b7c4-7b6443a16f51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=zNCQahZU6BQ&list=PLCToLibb1EqPVC06ajmSo-zA2isJGEoma&index=1',
     },
     'SCKA30007': {
         'id': 'SCKA30007',
         'title': 'God of War II',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-30007/SCKA-30007-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f5c6eb8-4cfd-4ef7-90a4-4ac53ccd7168.png',
+        'pic1': 'https://images.launchbox-app.com/b0eeaece-eda9-4596-b7c4-7b6443a16f51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=zNCQahZU6BQ&list=PLCToLibb1EqPVC06ajmSo-zA2isJGEoma&index=1',
     },
     'SLPM67013': {
         'id': 'SLPM67013',
         'title': 'God of War II - Shuuen e no Jokyoku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67013/SLPM-67013-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29402,7 +29402,7 @@ games_ntsc_j = {
     'SLPM65805': {
         'id': 'SLPM65805',
         'title': 'Godzilla - Kaijuu Dairantou - Chikyuu Saishuu Kessen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65805/SLPM-65805-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29410,7 +29410,7 @@ games_ntsc_j = {
     'SCKA20025': {
         'id': 'SCKA20025',
         'title': 'Goehon - Gulryeora! Wangjanim!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20025/SCKA-20025-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29418,7 +29418,7 @@ games_ntsc_j = {
     'SLPM65046': {
         'id': 'SLPM65046',
         'title': 'Gofungo no Sekai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65046/SLPM-65046-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29426,7 +29426,7 @@ games_ntsc_j = {
     'SLPM66086': {
         'id': 'SLPM66086',
         'title': 'Gokujou Seitokai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66086/SLPM-66086-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29434,7 +29434,7 @@ games_ntsc_j = {
     'SLPM66631': {
         'id': 'SLPM66631',
         'title': 'Gokujou Seitokai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66631/SLPM-66631-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29450,7 +29450,7 @@ games_ntsc_j = {
     'SLPM65763': {
         'id': 'SLPM65763',
         'title': 'GoldenEye - Dark Agent',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65763/SLPM-65763-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29458,7 +29458,7 @@ games_ntsc_j = {
     'SLPM66145': {
         'id': 'SLPM66145',
         'title': 'GoldenEye - Dark Agent',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66145/SLPM-66145-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29466,7 +29466,7 @@ games_ntsc_j = {
     'SLPS20009': {
         'id': 'SLPS20009',
         'title': 'Golf Paradise',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20009.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29474,7 +29474,7 @@ games_ntsc_j = {
     'SLPS25027': {
         'id': 'SLPS25027',
         'title': 'Golf Paradise DX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25027/SLPS-25027-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29490,7 +29490,7 @@ games_ntsc_j = {
     'SLPM62007': {
         'id': 'SLPM62007',
         'title': 'Gradius III and IV - Fukkatsu no Shinwa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62007/SLPM-62007-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29498,7 +29498,7 @@ games_ntsc_j = {
     'SLPM62063': {
         'id': 'SLPM62063',
         'title': 'Gradius III and IV - Fukkatsu no Shinwa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62063/SLPM-62063-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29506,7 +29506,7 @@ games_ntsc_j = {
     'SLPM62530': {
         'id': 'SLPM62530',
         'title': 'Gradius III and IV - Fukkatsu no Shinwa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62530.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29514,50 +29514,50 @@ games_ntsc_j = {
     'SLPM62462': {
         'id': 'SLPM62462',
         'title': 'Gradius V',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62462/SLPM-62462-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/7b6a41ea-8b86-4c87-b4ba-b7a31d6f5b5b.png',
+        'pic1': 'https://images.launchbox-app.com/3bd2e92d-e5d3-4970-9715-0c00b3aa7947.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=bBeITEr5-Ds&list=PL2DF473A1136666B3&index=1',
     },
     'SLPM62621': {
         'id': 'SLPM62621',
         'title': 'Gradius V',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62621/SLPM-62621-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/7b6a41ea-8b86-4c87-b4ba-b7a31d6f5b5b.png',
+        'pic1': 'https://images.launchbox-app.com/3bd2e92d-e5d3-4970-9715-0c00b3aa7947.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=bBeITEr5-Ds&list=PL2DF473A1136666B3&index=1',
     },
     'PBPX95502': {
         'id': 'PBPX95502',
         'title': 'Gran Turismo 3 - A-Spec',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/5673cf64-1b11-42f5-8cc0-c6ce881c0efa.png',
+        'pic1': 'https://images.launchbox-app.com/d40efb5f-ffd1-49d2-8b5b-8593794f3587.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4XDGy60sRWY&list=PLg_46xJq8cksvhAGEIjZhxaL2M-EaxZUT&index=1',
     },
     'SCPS15009': {
         'id': 'SCPS15009',
         'title': 'Gran Turismo 3 - A-Spec',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15009.jpg',
+        'pic0': 'https://images.launchbox-app.com/5673cf64-1b11-42f5-8cc0-c6ce881c0efa.png',
+        'pic1': 'https://images.launchbox-app.com/d40efb5f-ffd1-49d2-8b5b-8593794f3587.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4XDGy60sRWY&list=PLg_46xJq8cksvhAGEIjZhxaL2M-EaxZUT&index=1',
     },
     'SCPS55007': {
         'id': 'SCPS55007',
         'title': 'Gran Turismo 3 - A-Spec',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55007.jpg',
+        'pic0': 'https://images.launchbox-app.com/5673cf64-1b11-42f5-8cc0-c6ce881c0efa.png',
+        'pic1': 'https://images.launchbox-app.com/d40efb5f-ffd1-49d2-8b5b-8593794f3587.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4XDGy60sRWY&list=PLg_46xJq8cksvhAGEIjZhxaL2M-EaxZUT&index=1',
     },
     'SCPS72001': {
         'id': 'SCPS72001',
         'title': 'Gran Turismo 3 - A-Spec',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-72001/SCPS-72001-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/5673cf64-1b11-42f5-8cc0-c6ce881c0efa.png',
+        'pic1': 'https://images.launchbox-app.com/d40efb5f-ffd1-49d2-8b5b-8593794f3587.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4XDGy60sRWY&list=PLg_46xJq8cksvhAGEIjZhxaL2M-EaxZUT&index=1',
     },
     'PBPX95601': {
         'id': 'PBPX95601',
@@ -29586,26 +29586,26 @@ games_ntsc_j = {
     'SLPM65488': {
         'id': 'SLPM65488',
         'title': 'Grand Theft Auto - Vice City',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65488/SLPM-65488-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9306f954-ae1a-4b4c-a642-b5362a25389a.png',
+        'pic1': 'https://images.launchbox-app.com/f4765e75-550a-4ef1-a9c8-9dfca78675b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PE485kpuqrs&list=PLffQpMcmLcI-3REhsGllOcwoAsYrQ9bra&index=1',
     },
     'SLPM66034': {
         'id': 'SLPM66034',
         'title': 'Grand Theft Auto - Vice City',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/9306f954-ae1a-4b4c-a642-b5362a25389a.png',
+        'pic1': 'https://images.launchbox-app.com/f4765e75-550a-4ef1-a9c8-9dfca78675b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PE485kpuqrs&list=PLffQpMcmLcI-3REhsGllOcwoAsYrQ9bra&index=1',
     },
     'SLPM66790': {
         'id': 'SLPM66790',
         'title': 'Grand Theft Auto - Vice City',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66790/SLPM-66790-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9306f954-ae1a-4b4c-a642-b5362a25389a.png',
+        'pic1': 'https://images.launchbox-app.com/f4765e75-550a-4ef1-a9c8-9dfca78675b0.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=PE485kpuqrs&list=PLffQpMcmLcI-3REhsGllOcwoAsYrQ9bra&index=1',
     },
     'SLPM55291': {
         'id': 'SLPM55291',
@@ -29618,47 +29618,47 @@ games_ntsc_j = {
     'SLPM55135': {
         'id': 'SLPM55135',
         'title': 'Grand Theft Auto - Vice City Stories',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55135/SLPM-55135-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e1e1515c-b659-40db-a77b-848b8689ac71.png',
+        'pic1': 'https://images.launchbox-app.com/1727f2a8-1946-4357-a34a-6659f9f6f07e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=9gv2QwwfhPI&list=PLffQpMcmLcI8T57IvBjm1aAozJW7ANrbx&index=1',
     },
     'SLPM66917': {
         'id': 'SLPM66917',
         'title': 'Grand Theft Auto - Vice City Stories',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66917/SLPM-66917-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e1e1515c-b659-40db-a77b-848b8689ac71.png',
+        'pic1': 'https://images.launchbox-app.com/1727f2a8-1946-4357-a34a-6659f9f6f07e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=9gv2QwwfhPI&list=PLffQpMcmLcI8T57IvBjm1aAozJW7ANrbx&index=1',
     },
     'SLPM65382': {
         'id': 'SLPM65382',
         'title': 'Grand Theft Auto III',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65382/SLPM-65382-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/627c511a-03e7-414e-a711-64fba321e2c8.png',
+        'pic1': 'https://images.launchbox-app.com/d60f5180-6a02-4872-8216-c2c1921abeea.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=znFpxo61WUg&list=PLffQpMcmLcI9y40MYLnLdapLAGvNGWIKC',
     },
     'SLPM65760': {
         'id': 'SLPM65760',
         'title': 'Grand Theft Auto III',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65760/SLPM-65760-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/627c511a-03e7-414e-a711-64fba321e2c8.png',
+        'pic1': 'https://images.launchbox-app.com/d60f5180-6a02-4872-8216-c2c1921abeea.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=znFpxo61WUg&list=PLffQpMcmLcI9y40MYLnLdapLAGvNGWIKC',
     },
     'SLPM66789': {
         'id': 'SLPM66789',
         'title': 'Grand Theft Auto III',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66789/SLPM-66789-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/627c511a-03e7-414e-a711-64fba321e2c8.png',
+        'pic1': 'https://images.launchbox-app.com/d60f5180-6a02-4872-8216-c2c1921abeea.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=znFpxo61WUg&list=PLffQpMcmLcI9y40MYLnLdapLAGvNGWIKC',
     },
     'SLPM55293': {
         'id': 'SLPM55293',
         'title': 'Grand Theft Auto III (Rockstar Classics)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55293/SLPM-55293-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29666,55 +29666,55 @@ games_ntsc_j = {
     'SCPS55012': {
         'id': 'SCPS55012',
         'title': 'Grandia II',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55012.jpg',
+        'pic0': 'https://images.launchbox-app.com/1d939ac0-7629-4147-9e6b-cd9f55e24448.png',
+        'pic1': 'https://images.launchbox-app.com/66de7915-bfd4-49d3-95cc-8258d6bdca5d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Tz3TCTkT4XY&list=PLp_nLDzWK5NW9E0JlDm6IwzPVAQ7qRrgM&index=1',
     },
     'SLPM65081': {
         'id': 'SLPM65081',
         'title': 'Grandia II',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65081/SLPM-65081-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/1d939ac0-7629-4147-9e6b-cd9f55e24448.png',
+        'pic1': 'https://images.launchbox-app.com/66de7915-bfd4-49d3-95cc-8258d6bdca5d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Tz3TCTkT4XY&list=PLp_nLDzWK5NW9E0JlDm6IwzPVAQ7qRrgM&index=1',
     },
     'SLPM65976': {
         'id': 'SLPM65976',
         'title': 'Grandia III',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65976.jpg',
+        'pic0': 'https://images.launchbox-app.com/1e7d53ff-a7f3-4435-a4c0-e8fe5584e666.png',
+        'pic1': 'https://images.launchbox-app.com/ae17c3f6-c260-4b8d-8a2b-48c86fba31f8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xi-pR_auhTM&list=PLqPwat9R5kaRcSlj2KkdBqvM2w4-agp0E&index=1',
     },
     'SLPM65977': {
         'id': 'SLPM65977',
         'title': 'Grandia III',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65976.jpg',
+        'pic0': 'https://images.launchbox-app.com/1e7d53ff-a7f3-4435-a4c0-e8fe5584e666.png',
+        'pic1': 'https://images.launchbox-app.com/ae17c3f6-c260-4b8d-8a2b-48c86fba31f8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xi-pR_auhTM&list=PLqPwat9R5kaRcSlj2KkdBqvM2w4-agp0E&index=1',
     },
     'SCPS55010': {
         'id': 'SCPS55010',
         'title': 'Grandia Xtreme',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55010.jpg',
+        'pic0': 'https://images.launchbox-app.com/f02599ce-c049-4a5a-b5e2-9abf100ee59c.png',
+        'pic1': 'https://images.launchbox-app.com/r2_7a719467-3e13-4eab-9e67-66966476c3c2.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=fH0Maxhe3Is',
     },
     'SLPM65089': {
         'id': 'SLPM65089',
         'title': 'Grandia Xtreme',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65089/SLPM-65089-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f02599ce-c049-4a5a-b5e2-9abf100ee59c.png',
+        'pic1': 'https://images.launchbox-app.com/r2_7a719467-3e13-4eab-9e67-66966476c3c2.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=fH0Maxhe3Is',
     },
     'SLPM65082': {
         'id': 'SLPM65082',
         'title': 'Grandia Xtreme (Limited Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65082/SLPM-65082-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29722,7 +29722,7 @@ games_ntsc_j = {
     'SLPS20038': {
         'id': 'SLPS20038',
         'title': 'Grappler Baki - Baki Saikyou Retsuden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20038/SLPS-20038-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29730,7 +29730,7 @@ games_ntsc_j = {
     'SLPM65281': {
         'id': 'SLPM65281',
         'title': 'Green Green - Kane no Ne - Dynamic',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65281/SLPM-65281-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29738,7 +29738,7 @@ games_ntsc_j = {
     'SLPM65283': {
         'id': 'SLPM65283',
         'title': 'Green Green - Kane no Ne - Romantic',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65283/SLPM-65283-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29746,7 +29746,7 @@ games_ntsc_j = {
     'SLPM65324': {
         'id': 'SLPM65324',
         'title': 'Gregory Horror Show - Soul Collector',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65324/SLPM-65324-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29754,31 +29754,31 @@ games_ntsc_j = {
     'SLKA25405': {
         'id': 'SLKA25405',
         'title': 'GrimGrimoire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25405/SLKA-25405-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/4e96f380-c0c0-4212-83b8-df0ba4caf2e4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_207683d5-559f-4844-8d7a-2ba951fd35bc.png',
+        'snd0': 'https://www.youtube.com/watch?v=19HkwCH_ZrY',
     },
     'SLPS25772': {
         'id': 'SLPS25772',
         'title': 'GrimGrimoire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25772/SLPS-25772-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/4e96f380-c0c0-4212-83b8-df0ba4caf2e4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_207683d5-559f-4844-8d7a-2ba951fd35bc.png',
+        'snd0': 'https://www.youtube.com/watch?v=19HkwCH_ZrY',
     },
     'SLPS25884': {
         'id': 'SLPS25884',
         'title': 'GrimGrimoire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25884/SLPS-25884-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/4e96f380-c0c0-4212-83b8-df0ba4caf2e4.png',
+        'pic1': 'https://images.launchbox-app.com/r2_207683d5-559f-4844-8d7a-2ba951fd35bc.png',
+        'snd0': 'https://www.youtube.com/watch?v=19HkwCH_ZrY',
     },
     'SLPS25771': {
         'id': 'SLPS25771',
         'title': 'GrimGrimoire (Shokai Seisanban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25771/SLPS-25771-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29786,7 +29786,7 @@ games_ntsc_j = {
     'SLPS25214': {
         'id': 'SLPS25214',
         'title': 'Guardian Angel',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25214/SLPS-25214-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29794,7 +29794,7 @@ games_ntsc_j = {
     'SLPS20137': {
         'id': 'SLPS20137',
         'title': 'Guilty Gear X Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20137.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29802,7 +29802,7 @@ games_ntsc_j = {
     'SLPS73005': {
         'id': 'SLPS73005',
         'title': 'Guilty Gear X Plus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73005/SLPS-73005-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29818,7 +29818,7 @@ games_ntsc_j = {
     'SLPM65886': {
         'id': 'SLPM65886',
         'title': 'Guisard Revolution - Bokura wa Omoi o Mi ni Matou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65886/SLPM-65886-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29826,15 +29826,15 @@ games_ntsc_j = {
     'SLPS25889': {
         'id': 'SLPS25889',
         'title': 'Guitar Hero - Aerosmith',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25889/SLPS-25889-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_d4fc8ddc-f233-4c2a-9ffb-8a04313083ae.png',
+        'pic1': 'https://images.launchbox-app.com/r2_d8767581-4ac9-4372-8e1c-d7089afedbae.jpg',
         #'snd0':
     },
     'SLPM65060': {
         'id': 'SLPM65060',
         'title': 'Gun Survivor 2 - Biohazard - Code - Veronica',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65060/SLPM-65060-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29842,7 +29842,7 @@ games_ntsc_j = {
     'SLPM65059': {
         'id': 'SLPM65059',
         'title': 'Gun Survivor 2 - Biohazard - Code - Veronica (With GunCon2)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65059.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29850,7 +29850,7 @@ games_ntsc_j = {
     'SLPM74409': {
         'id': 'SLPM74409',
         'title': 'Gun Survivor 2 - Biohazard - Code - Veronica (With GunCon2)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74409/SLPM-74409-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29858,7 +29858,7 @@ games_ntsc_j = {
     'SLPM65139': {
         'id': 'SLPM65139',
         'title': 'Gun Survivor 3 - Dino Crisis',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65139/SLPM-65139-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29866,15 +29866,15 @@ games_ntsc_j = {
     'SLPM65245': {
         'id': 'SLPM65245',
         'title': 'Gun Survivor 4 - Biohazard - Heroes Never Die',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65245.jpg',
+        'pic0': 'https://images.launchbox-app.com/3e8b18d4-71d7-43c6-ad4b-dd10dae4345f.png',
+        'pic1': 'https://images.launchbox-app.com/15c586ea-415b-4f84-b65d-c502bf2d5d04.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=6E3NUirqDPY&list=PLB69F2DE844696453&index=1',
     },
     'SLPM62469': {
         'id': 'SLPM62469',
         'title': 'Gunbird 1 & 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62469/SLPM-62469-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29890,7 +29890,7 @@ games_ntsc_j = {
     'SLPS73246': {
         'id': 'SLPS73246',
         'title': 'Gundam True Odyssey - Ushinawareshi G no Densetsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73246/SLPS-73246-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29899,30 +29899,30 @@ games_ntsc_j = {
         'id': 'SCPS56014',
         'title': 'Gungrave',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/c098faf0-905c-493c-b3c1-b7ef70254c00.png',
+        'pic1': 'https://images.launchbox-app.com/5b8abd9e-81f1-4aee-b14c-da6026fd8d07.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=DlDPlXU-KeA&list=PLP8_sGncyT5RuTRIo6_FOva32Y3UaG9zK&index=1',
     },
     'SLPM65153': {
         'id': 'SLPM65153',
         'title': 'Gungrave',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65153/SLPM-65153-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/c098faf0-905c-493c-b3c1-b7ef70254c00.png',
+        'pic1': 'https://images.launchbox-app.com/5b8abd9e-81f1-4aee-b14c-da6026fd8d07.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=DlDPlXU-KeA&list=PLP8_sGncyT5RuTRIo6_FOva32Y3UaG9zK&index=1',
     },
     'SLPM65502': {
         'id': 'SLPM65502',
         'title': 'Gungrave',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65502/SLPM-65502-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/c098faf0-905c-493c-b3c1-b7ef70254c00.png',
+        'pic1': 'https://images.launchbox-app.com/5b8abd9e-81f1-4aee-b14c-da6026fd8d07.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=DlDPlXU-KeA&list=PLP8_sGncyT5RuTRIo6_FOva32Y3UaG9zK&index=1',
     },
     'SLPM65152': {
         'id': 'SLPM65152',
         'title': 'Gungrave (Limited Edition)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65152/SLPM-65152-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29938,7 +29938,7 @@ games_ntsc_j = {
     'SCPS15110': {
         'id': 'SCPS15110',
         'title': 'Gunparade Orchestra - Ao no Shou - Hikari no Umi kara Tegami o Okuri masu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15110/SCPS-15110-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29946,7 +29946,7 @@ games_ntsc_j = {
     'SCPS15108': {
         'id': 'SCPS15108',
         'title': 'Gunparade Orchestra - Midori no Shou - Ookami to Kare no Shounen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15108/SCPS-15108-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29954,7 +29954,7 @@ games_ntsc_j = {
     'SCPS15107': {
         'id': 'SCPS15107',
         'title': 'Gunparade Orchestra - Midori no Shou - Ookami to Kare no Shounen (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15107/SCPS-15107-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29962,7 +29962,7 @@ games_ntsc_j = {
     'SCPS15104': {
         'id': 'SCPS15104',
         'title': 'Gunparade Orchestra - Shiro no Shou - Aomori Penguin Densetsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15104/SCPS-15104-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29970,7 +29970,7 @@ games_ntsc_j = {
     'SCPS15103': {
         'id': 'SCPS15103',
         'title': 'Gunparade Orchestra - Shiro no Shou - Aomori Penguin Densetsu (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15103/SCPS-15103-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29986,7 +29986,7 @@ games_ntsc_j = {
     'SLPS25373': {
         'id': 'SLPS25373',
         'title': 'Gunslinger Girl. Volume. II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25373/SLPS-25373-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -29994,7 +29994,7 @@ games_ntsc_j = {
     'SLKA25171': {
         'id': 'SLKA25171',
         'title': 'Guwon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25171/SLKA-25171-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30002,7 +30002,7 @@ games_ntsc_j = {
     'SLKA25193': {
         'id': 'SLKA25193',
         'title': 'Gwimuja 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25193.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30010,7 +30010,7 @@ games_ntsc_j = {
     'SLPM67518': {
         'id': 'SLPM67518',
         'title': 'Gwimuja 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67518.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30018,7 +30018,7 @@ games_ntsc_j = {
     'SLKA25093': {
         'id': 'SLKA25093',
         'title': 'Gwimuja 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25093/SLKA-25093-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30026,7 +30026,7 @@ games_ntsc_j = {
     'SLKA25092': {
         'id': 'SLKA25092',
         'title': 'Gwimuja Muroejeon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25092/SLKA-25092-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30034,7 +30034,7 @@ games_ntsc_j = {
     'SLPM67514': {
         'id': 'SLPM67514',
         'title': 'Gyeoljeon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67514.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30042,7 +30042,7 @@ games_ntsc_j = {
     'SLPM66921': {
         'id': 'SLPM66921',
         'title': 'H2O+ - Footprints in the Sand',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66921/SLPM-66921-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30050,7 +30050,7 @@ games_ntsc_j = {
     'SLPS25402': {
         'id': 'SLPS25402',
         'title': 'Hagane no Renkinjutsushi - Dream Carnival',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25402.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30058,7 +30058,7 @@ games_ntsc_j = {
     'SLPM65473': {
         'id': 'SLPM65473',
         'title': 'Hagane no Renkinjutsushi - Tobenai Tenshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65473/SLPM-65473-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30066,7 +30066,7 @@ games_ntsc_j = {
     'SLPM65708': {
         'id': 'SLPM65708',
         'title': 'Hagane no Renkinjutsushi 2 - Akaki Elixir no Akuma',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65708/SLPM-65708-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30074,7 +30074,7 @@ games_ntsc_j = {
     'SLPM65747': {
         'id': 'SLPM65747',
         'title': 'Hagane no Renkinjutsushi 2 - Akaki Elixir no Akuma',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65747/SLPM-65747-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30082,7 +30082,7 @@ games_ntsc_j = {
     'SLPM62273': {
         'id': 'SLPM62273',
         'title': 'Haishin 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62273/SLPM-62273-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30090,7 +30090,7 @@ games_ntsc_j = {
     'SLPM55125': {
         'id': 'SLPM55125',
         'title': 'Hakarena Heart - Kimi ga Tame ni Kagayaki o',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55125/SLPM-55125-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30098,7 +30098,7 @@ games_ntsc_j = {
     'SLPM66883': {
         'id': 'SLPM66883',
         'title': 'Hakarena Heart - Kimi ga Tame ni Kagayaki o',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66883/SLPM-66883-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30106,7 +30106,7 @@ games_ntsc_j = {
     'SLPM66882': {
         'id': 'SLPM66882',
         'title': 'Hakarena Heart - Kimi ga Tame ni Kagayaki o (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66882/SLPM-66882-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30114,7 +30114,7 @@ games_ntsc_j = {
     'SLPM55273': {
         'id': 'SLPM55273',
         'title': 'Hakuouki - Reimeiroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55273/SLPM-55273-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30122,7 +30122,7 @@ games_ntsc_j = {
     'SLPM55283': {
         'id': 'SLPM55283',
         'title': 'Hakuouki - Reimeiroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55283/SLPM-55283-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30130,7 +30130,7 @@ games_ntsc_j = {
     'SLPM55064': {
         'id': 'SLPM55064',
         'title': 'Hakuouki - Shinsengumi Kitan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55064/SLPM-55064-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30138,7 +30138,7 @@ games_ntsc_j = {
     'SLPM55063': {
         'id': 'SLPM55063',
         'title': 'Hakuouki - Shinsengumi Kitan (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55063/SLPM-55063-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30146,7 +30146,7 @@ games_ntsc_j = {
     'SLPM55207': {
         'id': 'SLPM55207',
         'title': 'Hakuouki - Zuisouroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55207/SLPM-55207-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30154,7 +30154,7 @@ games_ntsc_j = {
     'SLPM55208': {
         'id': 'SLPM55208',
         'title': 'Hakuouki - Zuisouroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55208/SLPM-55208-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30162,7 +30162,7 @@ games_ntsc_j = {
     'SLPM55057': {
         'id': 'SLPM55057',
         'title': 'Hakushaku to Yousei - Yume to Kizuna ni Omoi o Hasete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55057/SLPM-55057-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30170,7 +30170,7 @@ games_ntsc_j = {
     'SLPM65997': {
         'id': 'SLPM65997',
         'title': 'Hametsu no Mars',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65997.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30178,7 +30178,7 @@ games_ntsc_j = {
     'SLPM55263': {
         'id': 'SLPM55263',
         'title': 'Hana to Otome ni Shukufuku o - Harukaze no Okurimono',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55263/SLPM-55263-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30186,7 +30186,7 @@ games_ntsc_j = {
     'SLPS25034': {
         'id': 'SLPS25034',
         'title': 'Hana to Taiyou to Ame to',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25034/SLPS-25034-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30194,7 +30194,7 @@ games_ntsc_j = {
     'SLPS25154': {
         'id': 'SLPS25154',
         'title': 'Hana to Taiyou to Ame to',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25154/SLPS-25154-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30202,7 +30202,7 @@ games_ntsc_j = {
     'SLPS25451': {
         'id': 'SLPS25451',
         'title': 'Hana to Taiyou to Ame to',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25451/SLPS-25451-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30210,7 +30210,7 @@ games_ntsc_j = {
     'SLPS20309': {
         'id': 'SLPS20309',
         'title': 'Hanabi Hyakkei',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20309/SLPS-20309-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30218,7 +30218,7 @@ games_ntsc_j = {
     'SLPS20308': {
         'id': 'SLPS20308',
         'title': 'Hanabi Hyakkei (Tokutenban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20308/SLPS-20308-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30226,7 +30226,7 @@ games_ntsc_j = {
     'SLPS20294': {
         'id': 'SLPS20294',
         'title': 'Hanabi Shokunin ni Narou 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20294/SLPS-20294-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30234,7 +30234,7 @@ games_ntsc_j = {
     'SLPM66471': {
         'id': 'SLPM66471',
         'title': 'Hanakisou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66471/SLPM-66471-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30242,7 +30242,7 @@ games_ntsc_j = {
     'SLPS25868': {
         'id': 'SLPS25868',
         'title': 'Hanayoi Romanesque - Ai to Kanashimi - Sore wa Kimi no Tame no Aria',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25868/SLPS-25868-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30250,7 +30250,7 @@ games_ntsc_j = {
     'SLPS25867': {
         'id': 'SLPS25867',
         'title': 'Hanayoi Romanesque - Ai to Kanashimi - Sore wa Kimi no Tame no Aria (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25867/SLPS-25867-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30258,7 +30258,7 @@ games_ntsc_j = {
     'SLPS25720': {
         'id': 'SLPS25720',
         'title': 'Happiness! de Lucks',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25720/SLPS-25720-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30266,7 +30266,7 @@ games_ntsc_j = {
     'SLPS25811': {
         'id': 'SLPS25811',
         'title': 'Happiness! de Lucks',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25811/SLPS-25811-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30274,7 +30274,7 @@ games_ntsc_j = {
     'SLPS25719': {
         'id': 'SLPS25719',
         'title': 'Happiness! de Lucks (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25719/SLPS-25719-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30282,7 +30282,7 @@ games_ntsc_j = {
     'SLPM65220': {
         'id': 'SLPM65220',
         'title': 'Happy Breeding - Cheerful Party',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65220/SLPM-65220-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30290,7 +30290,7 @@ games_ntsc_j = {
     'SLPM65219': {
         'id': 'SLPM65219',
         'title': 'Happy Breeding - Cheerful Party (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65219/SLPM-65219-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30298,7 +30298,7 @@ games_ntsc_j = {
     'SLPS20050': {
         'id': 'SLPS20050',
         'title': 'Happy! Happy!! Boarders in Hokkaido Rusutsu Resort',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20050/SLPS-20050-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30306,7 +30306,7 @@ games_ntsc_j = {
     'SLPS20098': {
         'id': 'SLPS20098',
         'title': 'Hard Hitter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20098/SLPS-20098-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30314,7 +30314,7 @@ games_ntsc_j = {
     'SLPS20173': {
         'id': 'SLPS20173',
         'title': 'Hard Hitter 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20173/SLPS-20173-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30322,7 +30322,7 @@ games_ntsc_j = {
     'SLPS20270': {
         'id': 'SLPS20270',
         'title': 'Hard Hitter 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20270/SLPS-20270-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30330,7 +30330,7 @@ games_ntsc_j = {
     'SLPM65695': {
         'id': 'SLPM65695',
         'title': 'Hard Luck - Return of the Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65695/SLPM-65695-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30338,39 +30338,39 @@ games_ntsc_j = {
     'SLAJ25076': {
         'id': 'SLAJ25076',
         'title': 'Harry Potter and the Goblet of Fire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25076.jpg',
+        'pic0': 'https://images.launchbox-app.com/4a6b0af3-d1bd-4b01-8729-86b27dba49a0.png',
+        'pic1': 'https://images.launchbox-app.com/91f8077a-e0de-4415-9e8e-c3667b808628.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=T-mQcvNV2kA',
     },
     'SLKA25327': {
         'id': 'SLKA25327',
         'title': 'Harry Potter and the Goblet of Fire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25327.jpg',
+        'pic0': 'https://images.launchbox-app.com/4a6b0af3-d1bd-4b01-8729-86b27dba49a0.png',
+        'pic1': 'https://images.launchbox-app.com/91f8077a-e0de-4415-9e8e-c3667b808628.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=T-mQcvNV2kA',
     },
     'SLKA25271': {
         'id': 'SLKA25271',
         'title': 'Harry Potter and the Order of the Phoenix',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25271.jpg',
+        'pic0': 'https://images.launchbox-app.com/1f386f55-ad0f-4e84-8451-c70b8725e9bf.png',
+        'pic1': 'https://images.launchbox-app.com/1433080e-9f0e-4ba5-ac7e-6343ad4651fd.jpg',
         #'snd0':
     },
     'SLAJ25041': {
         'id': 'SLAJ25041',
         'title': 'Harry Potter and the Prisoner of Azkaban',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/fe29de82-6b1e-4ede-9162-33382d650025.png',
+        'pic1': 'https://images.launchbox-app.com/801eb342-1f00-471a-8356-1238c90a9124.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=xYNducoZxBw',
     },
     'SLPM66886': {
         'id': 'SLPM66886',
         'title': 'Harry Potter to Fushichou no Kishidan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66886/SLPM-66886-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30386,7 +30386,7 @@ games_ntsc_j = {
     'SLPM65650': {
         'id': 'SLPM65650',
         'title': 'Harry Potter to Kenja no Ishi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65650/SLPM-65650-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30394,7 +30394,7 @@ games_ntsc_j = {
     'SLPM66318': {
         'id': 'SLPM66318',
         'title': 'Haru no Ashioto - Step of Spring - Deliver Spring to Your Heart ... as Soon!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66318/SLPM-66318-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30402,7 +30402,7 @@ games_ntsc_j = {
     'SLPM65916': {
         'id': 'SLPM65916',
         'title': 'Harukanaru Toki no Naka de - Hachiyou-shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65916/SLPM-65916-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30410,7 +30410,7 @@ games_ntsc_j = {
     'SLPM66655': {
         'id': 'SLPM66655',
         'title': 'Harukanaru Toki no Naka de - Hachiyou-shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66655/SLPM-66655-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30434,7 +30434,7 @@ games_ntsc_j = {
     'SLPM55050': {
         'id': 'SLPM55050',
         'title': 'Harukanaru Toki no Naka de - Maihitoyo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55050/SLPM-55050-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30442,7 +30442,7 @@ games_ntsc_j = {
     'SLPM66548': {
         'id': 'SLPM66548',
         'title': 'Harukanaru Toki no Naka de - Maihitoyo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66548/SLPM-66548-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30466,7 +30466,7 @@ games_ntsc_j = {
     'SLPM55138': {
         'id': 'SLPM55138',
         'title': 'Harukanaru Toki no Naka de - Yume no Ukihashi Special',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55138/SLPM-55138-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30474,7 +30474,7 @@ games_ntsc_j = {
     'SLPM65092': {
         'id': 'SLPM65092',
         'title': 'Harukanaru Toki no Naka de 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65092.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30482,7 +30482,7 @@ games_ntsc_j = {
     'SLPM65833': {
         'id': 'SLPM65833',
         'title': 'Harukanaru Toki no Naka de 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65833/SLPM-65833-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30490,7 +30490,7 @@ games_ntsc_j = {
     'SLPM66654': {
         'id': 'SLPM66654',
         'title': 'Harukanaru Toki no Naka de 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66654/SLPM-66654-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30498,7 +30498,7 @@ games_ntsc_j = {
     'SLPM65091': {
         'id': 'SLPM65091',
         'title': 'Harukanaru Toki no Naka de 2 (Premium Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65091/SLPM-65091-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30522,7 +30522,7 @@ games_ntsc_j = {
     'SLPM65834': {
         'id': 'SLPM65834',
         'title': 'Harukanaru Toki no Naka de 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65834/SLPM-65834-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30530,7 +30530,7 @@ games_ntsc_j = {
     'SLPM66688': {
         'id': 'SLPM66688',
         'title': 'Harukanaru Toki no Naka de 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66688/SLPM-66688-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30562,7 +30562,7 @@ games_ntsc_j = {
     'SLPM65849': {
         'id': 'SLPM65849',
         'title': 'Harukanaru Toki no Naka de 3 (SLPM-65849)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65849/SLPM-65849-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30578,7 +30578,7 @@ games_ntsc_j = {
     'SLPM66100': {
         'id': 'SLPM66100',
         'title': 'Harukanaru Toki no Naka de 3 - Izayoiki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66100/SLPM-66100-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30586,7 +30586,7 @@ games_ntsc_j = {
     'SLPM66759': {
         'id': 'SLPM66759',
         'title': 'Harukanaru Toki no Naka de 3 - Izayoiki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66759/SLPM-66759-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30618,7 +30618,7 @@ games_ntsc_j = {
     'SLPM66348': {
         'id': 'SLPM66348',
         'title': 'Harukanaru Toki no Naka de 3 - Unmei no Labyrinth',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66348/SLPM-66348-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30626,7 +30626,7 @@ games_ntsc_j = {
     'SLPM66887': {
         'id': 'SLPM66887',
         'title': 'Harukanaru Toki no Naka de 3 - Unmei no Labyrinth',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66887/SLPM-66887-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30650,7 +30650,7 @@ games_ntsc_j = {
     'SLPM55296': {
         'id': 'SLPM55296',
         'title': 'Harukanaru Toki no Naka de 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55296/SLPM-55296-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30666,7 +30666,7 @@ games_ntsc_j = {
     'SLPM66952': {
         'id': 'SLPM66952',
         'title': 'Harukanaru Toki no Naka de 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66952.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30674,7 +30674,7 @@ games_ntsc_j = {
     'SLPM66026': {
         'id': 'SLPM66026',
         'title': 'Hatsukoi - First Kiss',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66026.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30682,7 +30682,7 @@ games_ntsc_j = {
     'SLPS20384': {
         'id': 'SLPS20384',
         'title': 'Hayarigami - Keishichou Kaii Jiken File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20384/SLPS-20384-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30690,7 +30690,7 @@ games_ntsc_j = {
     'SLPS20501': {
         'id': 'SLPS20501',
         'title': 'Hayarigami 2 - Keishichou Kaii Jiken File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20501/SLPS-20501-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30698,7 +30698,7 @@ games_ntsc_j = {
     'SLPS20422': {
         'id': 'SLPS20422',
         'title': 'Hayarigami Revenge - Keishichou Kaii Jiken File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20422/SLPS-20422-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30706,7 +30706,7 @@ games_ntsc_j = {
     'SLPM55044': {
         'id': 'SLPM55044',
         'title': 'Heart no Kuni no Alice - Wonderful Wonder World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55044/SLPM-55044-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30714,7 +30714,7 @@ games_ntsc_j = {
     'SCAJ20147': {
         'id': 'SCAJ20147',
         'title': 'Heavy Metal Thunder.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20147.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30722,7 +30722,7 @@ games_ntsc_j = {
     'SLPM66030': {
         'id': 'SLPM66030',
         'title': 'Heavy Metal Thunder.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66030/SLPM-66030-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30730,7 +30730,7 @@ games_ntsc_j = {
     'SLKA25279': {
         'id': 'SLKA25279',
         'title': 'Hello Kitty - Mission Rescue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25279/SLKA-25279-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30738,7 +30738,7 @@ games_ntsc_j = {
     'SLPM65831': {
         'id': 'SLPM65831',
         'title': 'Hello Kitty no PikoPiko Daisakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65831/SLPM-65831-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30746,15 +30746,15 @@ games_ntsc_j = {
     'SLPS25194': {
         'id': 'SLPS25194',
         'title': 'Herdy Gerdy',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25194/SLPS-25194-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/fcd40679-60b1-46db-aa50-d8a2085673e8.png',
+        'pic1': 'https://images.launchbox-app.com/b9ec5799-a430-4aa5-8eed-b13239e632e3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=3rKaES38c8w',
     },
     'SLPS25111': {
         'id': 'SLPS25111',
         'title': 'Higanbana',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25111/SLPS-25111-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30762,7 +30762,7 @@ games_ntsc_j = {
     'SLPM66620': {
         'id': 'SLPM66620',
         'title': 'Higurashi no Naku Koro ni - Matsuri',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66620/SLPM-66620-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30770,7 +30770,7 @@ games_ntsc_j = {
     'SLPM66913': {
         'id': 'SLPM66913',
         'title': 'Higurashi no Naku Koro ni - Matsuri - Kakera Asobi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66913/SLPM-66913-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30778,7 +30778,7 @@ games_ntsc_j = {
     'SLPM55214': {
         'id': 'SLPM55214',
         'title': 'Hiiro no Kakera - Shin Tamayori-hime Denshou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55214/SLPM-55214-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30786,7 +30786,7 @@ games_ntsc_j = {
     'SLPM55215': {
         'id': 'SLPM55215',
         'title': 'Hiiro no Kakera - Shin Tamayori-hime Denshou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55215/SLPM-55215-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30794,7 +30794,7 @@ games_ntsc_j = {
     'SLPM66454': {
         'id': 'SLPM66454',
         'title': 'Hiiro no Kakera - Tamayori-hime Kitan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66454/SLPM-66454-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30802,7 +30802,7 @@ games_ntsc_j = {
     'SLPM55216': {
         'id': 'SLPM55216',
         'title': 'Hiiro no Kakera - Tamayori-hime Kitan (Aizou-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55216/SLPM-55216-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30810,7 +30810,7 @@ games_ntsc_j = {
     'SLPM66453': {
         'id': 'SLPM66453',
         'title': 'Hiiro no Kakera - Tamayori-hime Kitan (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66453/SLPM-66453-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30818,7 +30818,7 @@ games_ntsc_j = {
     'SLPM55245': {
         'id': 'SLPM55245',
         'title': 'Himawari - Pebble in the Sky',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55245.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30826,7 +30826,7 @@ games_ntsc_j = {
     'SLPS25939': {
         'id': 'SLPS25939',
         'title': 'Himehibi - New Princess Days!! Zoku! Nigakki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25939/SLPS-25939-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30834,7 +30834,7 @@ games_ntsc_j = {
     'SLPS25721': {
         'id': 'SLPS25721',
         'title': 'Himehibi - Princess Days',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25721/SLPS-25721-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30842,7 +30842,7 @@ games_ntsc_j = {
     'SLPM62109': {
         'id': 'SLPM62109',
         'title': 'Hippa Linda',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62109/SLPM-62109-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30850,7 +30850,7 @@ games_ntsc_j = {
     'SLPS20412': {
         'id': 'SLPS20412',
         'title': 'Hissatsu Pachinko Station V10 - Rerere ni Omakase!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20412/SLPS-20412-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30858,7 +30858,7 @@ games_ntsc_j = {
     'SLPM66113': {
         'id': 'SLPM66113',
         'title': 'Hissatsu Ura Kagyou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66113.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30882,7 +30882,7 @@ games_ntsc_j = {
     'SLPM66825': {
         'id': 'SLPM66825',
         'title': 'Hisui no Shizuku - Hiiro no Kakera 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66825/SLPM-66825-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30890,7 +30890,7 @@ games_ntsc_j = {
     'SLPM66824': {
         'id': 'SLPM66824',
         'title': 'Hisui no Shizuku - Hiiro no Kakera 2 (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66824/SLPM-66824-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30898,7 +30898,7 @@ games_ntsc_j = {
     'SLPM65728': {
         'id': 'SLPM65728',
         'title': 'Hobbit no Bouken - Lord of the Rings - Hajimari no Monogatari',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65728/SLPM-65728-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30906,7 +30906,7 @@ games_ntsc_j = {
     'SLPM66439': {
         'id': 'SLPM66439',
         'title': 'Hokenshitsu e Youkoso (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66439/SLPM-66439-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30922,7 +30922,7 @@ games_ntsc_j = {
     'SLPM65963': {
         'id': 'SLPM65963',
         'title': 'Homemaid - Tsui no Yakata',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65963/SLPM-65963-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30930,7 +30930,7 @@ games_ntsc_j = {
     'SLPM65962': {
         'id': 'SLPM65962',
         'title': 'Homemaid - Tsui no Yakata (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65962/SLPM-65962-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30946,7 +30946,7 @@ games_ntsc_j = {
     'SLPM66395': {
         'id': 'SLPM66395',
         'title': 'Honoo no Takuhaibin',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66395.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30954,7 +30954,7 @@ games_ntsc_j = {
     'SLPS25146': {
         'id': 'SLPS25146',
         'title': 'Hooligan - Kimi no Naka no Yuuki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25146/SLPS-25146-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30962,7 +30962,7 @@ games_ntsc_j = {
     'SLPM66107': {
         'id': 'SLPM66107',
         'title': 'Hoshi no Furu Toki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66107/SLPM-66107-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30970,7 +30970,7 @@ games_ntsc_j = {
     'SLPM66106': {
         'id': 'SLPM66106',
         'title': 'Hoshi no Furu Toki (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66106/SLPM-66106-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30978,7 +30978,7 @@ games_ntsc_j = {
     'SLPM66920': {
         'id': 'SLPM66920',
         'title': 'Hoshifuru - Hoshi no Furu Machi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66920/SLPM-66920-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30986,7 +30986,7 @@ games_ntsc_j = {
     'SLPM66969': {
         'id': 'SLPM66969',
         'title': 'Hoshigari Empusa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66969/SLPM-66969-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -30994,7 +30994,7 @@ games_ntsc_j = {
     'SLPM66900': {
         'id': 'SLPM66900',
         'title': 'Hoshiiro no Okurimono',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66900/SLPM-66900-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31002,7 +31002,7 @@ games_ntsc_j = {
     'SLPM66870': {
         'id': 'SLPM66870',
         'title': 'Hoshiiro no Okurimono (Shokai Special Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66870/SLPM-66870-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31010,7 +31010,7 @@ games_ntsc_j = {
     'SLPM66914': {
         'id': 'SLPM66914',
         'title': 'Houkago wa Gin no Shirabe',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66914/SLPM-66914-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31018,7 +31018,7 @@ games_ntsc_j = {
     'SLPM65083': {
         'id': 'SLPM65083',
         'title': 'Houshin Engi 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65083/SLPM-65083-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31026,7 +31026,7 @@ games_ntsc_j = {
     'SLPM65536': {
         'id': 'SLPM65536',
         'title': 'Houshin Engi 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65536/SLPM-65536-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31042,7 +31042,7 @@ games_ntsc_j = {
     'SLPS20024': {
         'id': 'SLPS20024',
         'title': 'Hresvelgr',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20024/SLPS-20024-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31050,7 +31050,7 @@ games_ntsc_j = {
     'SLPS20059': {
         'id': 'SLPS20059',
         'title': 'Hresvelgr - International Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20059/SLPS-20059-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31058,7 +31058,7 @@ games_ntsc_j = {
     'SLPM62404': {
         'id': 'SLPM62404',
         'title': 'Hudson Selection Vol. 1 - Cubic Lode Runner',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62404/SLPM-62404-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31066,7 +31066,7 @@ games_ntsc_j = {
     'SLPM62583': {
         'id': 'SLPM62583',
         'title': 'Hudson Selection Vol. 1 - Cubic Lode Runner',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62583/SLPM-62583-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31074,7 +31074,7 @@ games_ntsc_j = {
     'SLPM62584': {
         'id': 'SLPM62584',
         'title': 'Hudson Selection Vol. 2 - Star Soldier',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62584/SLPM-62584-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31082,7 +31082,7 @@ games_ntsc_j = {
     'SLPM62418': {
         'id': 'SLPM62418',
         'title': 'Hudson Selection Vol. 3 - PC Genjin - Pithecanthropus Computerurus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62418.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31090,7 +31090,7 @@ games_ntsc_j = {
     'SLPM62569': {
         'id': 'SLPM62569',
         'title': 'Hudson Selection Vol. 3 - PC Genjin - Pithecanthropus Computerurus',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62569/SLPM-62569-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31098,7 +31098,7 @@ games_ntsc_j = {
     'SLPM62422': {
         'id': 'SLPM62422',
         'title': 'Hudson Selection Vol. 4 - Takahashi Meijin no Boukenjima',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62422.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31106,7 +31106,7 @@ games_ntsc_j = {
     'SLPM62570': {
         'id': 'SLPM62570',
         'title': 'Hudson Selection Vol. 4 - Takahashi Meijin no Boukenjima',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62570/SLPM-62570-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31114,7 +31114,7 @@ games_ntsc_j = {
     'SCPS15046': {
         'id': 'SCPS15046',
         'title': 'Hungry Ghosts',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15046/SCPS-15046-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31122,7 +31122,7 @@ games_ntsc_j = {
     'SLPM62067': {
         'id': 'SLPM62067',
         'title': 'Hunter x Hunter - Ryuumyaku no Saidan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62067.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31130,7 +31130,7 @@ games_ntsc_j = {
     'SLPM62278': {
         'id': 'SLPM62278',
         'title': 'Hunter x Hunter - Ryuumyaku no Saidan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62278/SLPM-62278-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31138,7 +31138,7 @@ games_ntsc_j = {
     'SLPM55159': {
         'id': 'SLPM55159',
         'title': 'Hyakko - Yorozuya Jikenbo!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55159.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31146,7 +31146,7 @@ games_ntsc_j = {
     'SLPM62126': {
         'id': 'SLPM62126',
         'title': 'Hyper Sports 2002 Winter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62126/SLPM-62126-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31154,7 +31154,7 @@ games_ntsc_j = {
     'SLPM66570': {
         'id': 'SLPM66570',
         'title': "I's Pure",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66570/SLPM-66570-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31162,7 +31162,7 @@ games_ntsc_j = {
     'SLPM66272': {
         'id': 'SLPM66272',
         'title': 'I-O',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66272/SLPM-66272-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31170,7 +31170,7 @@ games_ntsc_j = {
     'SLPM66497': {
         'id': 'SLPM66497',
         'title': 'Ice Age 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66497/SLPM-66497-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31178,7 +31178,7 @@ games_ntsc_j = {
     'SLPM62391': {
         'id': 'SLPM62391',
         'title': 'Ichigeki Satchuu!! Hoihoi-san',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62391/SLPM-62391-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31186,7 +31186,7 @@ games_ntsc_j = {
     'SLPM62721': {
         'id': 'SLPM62721',
         'title': 'Ichigeki Satchuu!! Hoihoi-san',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62721/SLPM-62721-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31194,7 +31194,7 @@ games_ntsc_j = {
     'SLPM62390': {
         'id': 'SLPM62390',
         'title': 'Ichigeki Satchuu!! Hoihoi-san (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62390/SLPM-62390-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31202,7 +31202,7 @@ games_ntsc_j = {
     'SLPM66335': {
         'id': 'SLPM66335',
         'title': 'Ichigo 100 Percent Strawberry Diary',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66335/SLPM-66335-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31210,7 +31210,7 @@ games_ntsc_j = {
     'SLPS25546': {
         'id': 'SLPS25546',
         'title': 'Ichigo Marshmallow (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25546/SLPS-25546-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31218,42 +31218,42 @@ games_ntsc_j = {
     'SCAJ20099': {
         'id': 'SCAJ20099',
         'title': 'Ico',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20099.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SCPS11003': {
         'id': 'SCPS11003',
         'title': 'Ico',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11003.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SCPS19151': {
         'id': 'SCPS19151',
         'title': 'Ico',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19151/SCPS-19151-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SCPS55001': {
         'id': 'SCPS55001',
         'title': 'Ico',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55001.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SCPS19103': {
         'id': 'SCPS19103',
         'title': 'Ico (PlayStation 2 the Best)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19103/SCPS-19103-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_7fe87cac-fd76-48e5-b010-a26a9507cb35.png',
+        'pic1': 'https://images.launchbox-app.com/c29bb5d1-a854-49cf-b9ff-96a1b3757d0b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=oz6wnvLBvpY',
     },
     'SLPS20039': {
         'id': 'SLPS20039',
@@ -31274,7 +31274,7 @@ games_ntsc_j = {
     'SLPM66785': {
         'id': 'SLPM66785',
         'title': 'Idol Janshi Suchie-Pai IV',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66785/SLPM-66785-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31282,7 +31282,7 @@ games_ntsc_j = {
     'SLPM66783': {
         'id': 'SLPM66783',
         'title': "Idol Janshi Suchie-Pai IV (Collector's Edition)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66783/SLPM-66783-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31290,7 +31290,7 @@ games_ntsc_j = {
     'SLPM66907': {
         'id': 'SLPM66907',
         'title': 'Iinazuke',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66907/SLPM-66907-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31298,7 +31298,7 @@ games_ntsc_j = {
     'SLPM66732': {
         'id': 'SLPM66732',
         'title': 'Iinazuke (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66732/SLPM-66732-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31306,7 +31306,7 @@ games_ntsc_j = {
     'SLPS25882': {
         'id': 'SLPS25882',
         'title': 'Ikki Tousen - Shining Dragon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25882/SLPS-25882-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31314,7 +31314,7 @@ games_ntsc_j = {
     'SLPS25797': {
         'id': 'SLPS25797',
         'title': 'Ikki Tousen - Shining Dragon (Gentei Bakuretsu Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25797/SLPS-25797-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31330,7 +31330,7 @@ games_ntsc_j = {
     'SLKA15015': {
         'id': 'SLKA15015',
         'title': 'Ilgyeok Salchung!! Hoihoi-san',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15015.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31338,10 +31338,10 @@ games_ntsc_j = {
     'SLKA25309': {
         'id': 'SLKA25309',
         'title': 'Indigo Prophecy',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25309.jpg',
+        'pic0': 'https://images.launchbox-app.com/1aaf4db3-6150-4185-9d66-ed6b3b5b9fa6.png',
+        'pic1': 'https://images.launchbox-app.com/2c520cdf-9ac7-466b-937f-c2de0f0cb8ac.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=RGwzwL4wovI',
     },
     'SLAJ25008': {
         'id': 'SLAJ25008',
@@ -31354,7 +31354,7 @@ games_ntsc_j = {
     'SLPM65268': {
         'id': 'SLPM65268',
         'title': 'Initial D - Special Stage',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65268/SLPM-65268-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31362,7 +31362,7 @@ games_ntsc_j = {
     'SLPM74420': {
         'id': 'SLPM74420',
         'title': 'Initial D - Special Stage',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74420/SLPM-74420-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31378,7 +31378,7 @@ games_ntsc_j = {
     'SLPS20123': {
         'id': 'SLPS20123',
         'title': 'Initial D - Takahashi Ryousuke no Typing Saisoku Riron',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20123.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31386,7 +31386,7 @@ games_ntsc_j = {
     'SLPM66554': {
         'id': 'SLPM66554',
         'title': 'Interlude',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66554/SLPM-66554-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31394,7 +31394,7 @@ games_ntsc_j = {
     'SLPS25320': {
         'id': 'SLPS25320',
         'title': 'Inuyasha - Juso no Kamen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25320/SLPS-25320-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31402,7 +31402,7 @@ games_ntsc_j = {
     'SLPS25552': {
         'id': 'SLPS25552',
         'title': 'Inuyasha - Juso no Kamen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25552/SLPS-25552-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31410,7 +31410,7 @@ games_ntsc_j = {
     'SLPS25518': {
         'id': 'SLPS25518',
         'title': 'Inuyasha - Ougi Ranbu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25518/SLPS-25518-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31426,7 +31426,7 @@ games_ntsc_j = {
     'SLPM66384': {
         'id': 'SLPM66384',
         'title': 'Iris',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66384/SLPM-66384-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31434,7 +31434,7 @@ games_ntsc_j = {
     'SLPS25216': {
         'id': 'SLPS25216',
         'title': 'Iris',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25216/SLPS-25216-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31442,7 +31442,7 @@ games_ntsc_j = {
     'SLPS25215': {
         'id': 'SLPS25215',
         'title': 'Iris (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25215/SLPS-25215-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31450,7 +31450,7 @@ games_ntsc_j = {
     'SLPM65594': {
         'id': 'SLPM65594',
         'title': 'Iris no Atelier - Eternal Mana',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65594/SLPM-65594-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31458,7 +31458,7 @@ games_ntsc_j = {
     'SLPM66081': {
         'id': 'SLPM66081',
         'title': 'Iris no Atelier - Eternal Mana (Gust Best Price)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66081/SLPM-66081-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31474,7 +31474,7 @@ games_ntsc_j = {
     'SLPM66858': {
         'id': 'SLPM66858',
         'title': 'Itsuka, Todoku, Ano Sora ni. - You no Michi to Hi no Tasogare to',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66858/SLPM-66858-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31482,7 +31482,7 @@ games_ntsc_j = {
     'SLPM66857': {
         'id': 'SLPM66857',
         'title': 'Itsuka, Todoku, Ano Sora ni. - You no Michi to Hi no Tasogare to (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66857/SLPM-66857-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31490,7 +31490,7 @@ games_ntsc_j = {
     'SLPM65545': {
         'id': 'SLPM65545',
         'title': 'Izayoi Renka - Kamifurusato',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65545/SLPM-65545-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31498,7 +31498,7 @@ games_ntsc_j = {
     'SLPM66192': {
         'id': 'SLPM66192',
         'title': 'Izumo 2 - Takeki Tsurugi no Senki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66192/SLPM-66192-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31506,7 +31506,7 @@ games_ntsc_j = {
     'SLPM66876': {
         'id': 'SLPM66876',
         'title': 'Izumo 2 - Takeki Tsurugi no Senki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66876/SLPM-66876-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31514,7 +31514,7 @@ games_ntsc_j = {
     'SLPM65832': {
         'id': 'SLPM65832',
         'title': 'Izumo Complete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65832/SLPM-65832-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31522,7 +31522,7 @@ games_ntsc_j = {
     'SLPM66801': {
         'id': 'SLPM66801',
         'title': 'Izumo Complete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66801/SLPM-66801-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31530,15 +31530,15 @@ games_ntsc_j = {
     'SCKA20010': {
         'id': 'SCKA20010',
         'title': 'Jak II',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20010.jpg',
+        'pic0': 'https://images.launchbox-app.com/a2f32d1a-f95b-452a-ac96-bc8ebeaffb95.png',
+        'pic1': 'https://images.launchbox-app.com/3c928c93-cc52-4a06-bf66-1e2a94e67cbf.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tLbtYv1WD2w',
     },
     'SCPS15057': {
         'id': 'SCPS15057',
         'title': 'Jak II - Jak x Daxter 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15057.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31546,15 +31546,15 @@ games_ntsc_j = {
     'SCPS56003': {
         'id': 'SCPS56003',
         'title': 'Jak and Daxter - The Precursor Legacy',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56003.jpg',
+        'pic0': 'https://images.launchbox-app.com/33631c6d-c584-408d-a83f-887988d28727.png',
+        'pic1': 'https://images.launchbox-app.com/d150a5fe-59b4-40d4-81ed-b66d3c202332.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iBCIEbZhVyw',
     },
     'SCPS15021': {
         'id': 'SCPS15021',
         'title': 'Jak x Daxter - Kyuu Sekai no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15021.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31562,7 +31562,7 @@ games_ntsc_j = {
     'SCPS19210': {
         'id': 'SCPS19210',
         'title': 'Jak x Daxter - Kyuu Sekai no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19210/SCPS-19210-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31570,7 +31570,7 @@ games_ntsc_j = {
     'SCPS55004': {
         'id': 'SCPS55004',
         'title': 'Jak x Daxter - Kyuu Sekai no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55004.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31586,7 +31586,7 @@ games_ntsc_j = {
     'SLPM65108': {
         'id': 'SLPM65108',
         'title': 'Jet de Go! 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65108/SLPM-65108-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31594,7 +31594,7 @@ games_ntsc_j = {
     'SLPM74407': {
         'id': 'SLPM74407',
         'title': 'Jet de Go! 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74407/SLPM-74407-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31602,7 +31602,7 @@ games_ntsc_j = {
     'SLPM66245': {
         'id': 'SLPM66245',
         'title': 'Jewels Ocean - Star of Sierra Leone',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66245/SLPM-66245-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31610,7 +31610,7 @@ games_ntsc_j = {
     'SLPM55212': {
         'id': 'SLPM55212',
         'title': 'Jigoku Shoujo Mioyosuga',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55212/SLPM-55212-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31618,7 +31618,7 @@ games_ntsc_j = {
     'SLPM62011': {
         'id': 'SLPM62011',
         'title': 'Jikkyou GI Stable',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62011/SLPM-62011-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31626,7 +31626,7 @@ games_ntsc_j = {
     'SLPM62151': {
         'id': 'SLPM62151',
         'title': 'Jikkyou GI Stable 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62151/SLPM-62151-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31634,7 +31634,7 @@ games_ntsc_j = {
     'SLPM55155': {
         'id': 'SLPM55155',
         'title': 'Jikkyou Powerful Major League 2009',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55155/SLPM-55155-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31658,7 +31658,7 @@ games_ntsc_j = {
     'SLPM65630': {
         'id': 'SLPM65630',
         'title': 'Jikkyou Powerful Pro Yakyuu 11',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65630/SLPM-65630-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31674,7 +31674,7 @@ games_ntsc_j = {
     'SLPM66061': {
         'id': 'SLPM66061',
         'title': 'Jikkyou Powerful Pro Yakyuu 12',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66061/SLPM-66061-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31682,7 +31682,7 @@ games_ntsc_j = {
     'SLPM66217': {
         'id': 'SLPM66217',
         'title': 'Jikkyou Powerful Pro Yakyuu 12 - Ketteiban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66217/SLPM-66217-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31690,7 +31690,7 @@ games_ntsc_j = {
     'SLPM66450': {
         'id': 'SLPM66450',
         'title': 'Jikkyou Powerful Pro Yakyuu 13',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66450/SLPM-66450-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31698,7 +31698,7 @@ games_ntsc_j = {
     'SLPM66590': {
         'id': 'SLPM66590',
         'title': 'Jikkyou Powerful Pro Yakyuu 13 - Ketteiban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66590/SLPM-66590-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31706,7 +31706,7 @@ games_ntsc_j = {
     'SLPM55024': {
         'id': 'SLPM55024',
         'title': 'Jikkyou Powerful Pro Yakyuu 15',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55024/SLPM-55024-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31714,7 +31714,7 @@ games_ntsc_j = {
     'SLPM62192': {
         'id': 'SLPM62192',
         'title': 'Jikkyou Powerful Pro Yakyuu 9',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62192/SLPM-62192-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31722,7 +31722,7 @@ games_ntsc_j = {
     'SLPM62274': {
         'id': 'SLPM62274',
         'title': 'Jikkyou Powerful Pro Yakyuu 9 - Ketteiban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62274/SLPM-62274-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31730,7 +31730,7 @@ games_ntsc_j = {
     'SLPM62002': {
         'id': 'SLPM62002',
         'title': 'Jikkyou World Soccer 2000',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62002/SLPM-62002-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31738,7 +31738,7 @@ games_ntsc_j = {
     'SLPS25498': {
         'id': 'SLPS25498',
         'title': 'Jikuu Boukenki Zentrix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25498/SLPS-25498-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31746,7 +31746,7 @@ games_ntsc_j = {
     'SLPM64551': {
         'id': 'SLPM64551',
         'title': 'Jin Hondura',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64551/SLPM-64551-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31754,7 +31754,7 @@ games_ntsc_j = {
     'SLPM64501': {
         'id': 'SLPM64501',
         'title': 'Jin Samguk Mussang',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64501.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31762,7 +31762,7 @@ games_ntsc_j = {
     'SLPM67523': {
         'id': 'SLPM67523',
         'title': 'Jin Samguk Mussang 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67523.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31770,7 +31770,7 @@ games_ntsc_j = {
     'SLKA25160': {
         'id': 'SLKA25160',
         'title': 'Jin Yeosin Jeonsaeng III - Nocturne Maniax',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25160/SLKA-25160-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31778,7 +31778,7 @@ games_ntsc_j = {
     'SLPS20373': {
         'id': 'SLPS20373',
         'title': 'Jissen Pachi-Slot Hisshouhou! Hokuto no Ken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20373/SLPS-20373-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31786,7 +31786,7 @@ games_ntsc_j = {
     'SLPS20372': {
         'id': 'SLPS20372',
         'title': 'Jissen Pachi-Slot Hisshouhou! Hokuto no Ken (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20372/SLPS-20372-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31794,7 +31794,7 @@ games_ntsc_j = {
     'SLPS20268': {
         'id': 'SLPS20268',
         'title': 'Jissen Pachi-Slot Hisshouhou! Salaryman Kintarou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20268/SLPS-20268-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31802,7 +31802,7 @@ games_ntsc_j = {
     'SLPS20267': {
         'id': 'SLPS20267',
         'title': 'Jissen Pachi-Slot Hisshouhou! Salaryman Kintarou (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20267/SLPS-20267-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31810,7 +31810,7 @@ games_ntsc_j = {
     'SLPS20193': {
         'id': 'SLPS20193',
         'title': "Jissen Pachi-Slot Hisshouhou! Sammy's Collection",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20193/SLPS-20193-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31818,7 +31818,7 @@ games_ntsc_j = {
     'SLPS20340': {
         'id': 'SLPS20340',
         'title': "Jissen Pachi-Slot Hisshouhou! Sammy's Collection 2",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20340/SLPS-20340-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31826,7 +31826,7 @@ games_ntsc_j = {
     'SLPS20339': {
         'id': 'SLPS20339',
         'title': "Jissen Pachi-Slot Hisshouhou! Sammy's Collection 2 DX",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20339/SLPS-20339-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31834,7 +31834,7 @@ games_ntsc_j = {
     'SLPS20293': {
         'id': 'SLPS20293',
         'title': 'Jissen Pachi-Slot Hisshouhou! Savanna Park',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20293/SLPS-20293-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31842,7 +31842,7 @@ games_ntsc_j = {
     'SLPS20292': {
         'id': 'SLPS20292',
         'title': 'Jissen Pachi-Slot Hisshouhou! Savanna Park DX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20292/SLPS-20292-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31850,7 +31850,7 @@ games_ntsc_j = {
     'SLPM66722': {
         'id': 'SLPM66722',
         'title': 'Jissen Pachinko Hisshouhou! CR Aladdin Destiny EX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66722/SLPM-66722-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31858,7 +31858,7 @@ games_ntsc_j = {
     'SLPS25068': {
         'id': 'SLPS25068',
         'title': 'Jitsumei Jikkyou Keiba - Dream Classic - 2001 Autumn',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25068/SLPS-25068-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31866,7 +31866,7 @@ games_ntsc_j = {
     'SLPS25021': {
         'id': 'SLPS25021',
         'title': 'Jitsumei Jikkyou Keiba - Dream Classic 2001 Spring',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25021/SLPS-25021-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31874,7 +31874,7 @@ games_ntsc_j = {
     'SLPS25125': {
         'id': 'SLPS25125',
         'title': 'Jitsumei Jikkyou Keiba - Dream Classic 2002',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25125/SLPS-25125-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31882,7 +31882,7 @@ games_ntsc_j = {
     'SLPM65140': {
         'id': 'SLPM65140',
         'title': 'Jojo no Kimyou na Bouken - Ougon no Kaze',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65140.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31890,7 +31890,7 @@ games_ntsc_j = {
     'SLPM66853': {
         'id': 'SLPM66853',
         'title': 'Jojo no Kimyou na Bouken - Ougon no Kaze',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66853/SLPM-66853-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31898,15 +31898,15 @@ games_ntsc_j = {
     'SLKA25283': {
         'id': 'SLKA25283',
         'title': 'Juiced',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25283.jpg',
+        'pic0': 'https://images.launchbox-app.com/a2ca27ec-6f48-44c2-ae72-d6ba8969cd30.png',
+        'pic1': 'https://images.launchbox-app.com/9f91f785-064b-4555-a867-acb22b285d4c.jpg',
         #'snd0':
     },
     'SLPM66277': {
         'id': 'SLPM66277',
         'title': 'Juiced - Tuned Car Densetsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66277/SLPM-66277-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31914,7 +31914,7 @@ games_ntsc_j = {
     'SLPS25901': {
         'id': 'SLPS25901',
         'title': 'Junjou Romantica - Koi no Doki Doki Daisakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25901/SLPS-25901-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31922,7 +31922,7 @@ games_ntsc_j = {
     'SLPS25902': {
         'id': 'SLPS25902',
         'title': 'Junjou Romantica - Koi no Doki Doki Daisakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25902/SLPS-25902-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31930,7 +31930,7 @@ games_ntsc_j = {
     'SLPM66765': {
         'id': 'SLPM66765',
         'title': 'Juujigen Rippoutai Cypher - Game of Survival',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66765/SLPM-66765-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31938,7 +31938,7 @@ games_ntsc_j = {
     'SLPM65338': {
         'id': 'SLPM65338',
         'title': 'Juunikoku-ki - Guren no Shirube Koujin no Michi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65338/SLPM-65338-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31946,7 +31946,7 @@ games_ntsc_j = {
     'SLPM65616': {
         'id': 'SLPM65616',
         'title': 'Juunikoku-ki - Guren no Shirube Koujin no Michi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65616/SLPM-65616-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31954,7 +31954,7 @@ games_ntsc_j = {
     'SLPM65796': {
         'id': 'SLPM65796',
         'title': 'Juuouki - Project Altered Beast',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65796.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31962,7 +31962,7 @@ games_ntsc_j = {
     'SCPS11009': {
         'id': 'SCPS11009',
         'title': 'Ka',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11009/SCPS-11009-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31970,7 +31970,7 @@ games_ntsc_j = {
     'SCPS19101': {
         'id': 'SCPS19101',
         'title': 'Ka',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19101/SCPS-19101-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31978,7 +31978,7 @@ games_ntsc_j = {
     'SCAJ20080': {
         'id': 'SCAJ20080',
         'title': 'Kaena',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20080.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31986,7 +31986,7 @@ games_ntsc_j = {
     'SLPS25295': {
         'id': 'SLPS25295',
         'title': 'Kaena',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25295/SLPS-25295-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -31994,7 +31994,7 @@ games_ntsc_j = {
     'SLPM62254': {
         'id': 'SLPM62254',
         'title': 'Kaerazu no Mori',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62254/SLPM-62254-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32002,7 +32002,7 @@ games_ntsc_j = {
     'SLPS25979': {
         'id': 'SLPS25979',
         'title': 'Kaeru Batake de Tsukamaete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25979/SLPS-25979-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32010,7 +32010,7 @@ games_ntsc_j = {
     'SLPS25988': {
         'id': 'SLPS25988',
         'title': 'Kaeru Batake de Tsukamaete - Natsu Chigira Sansen!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25988/SLPS-25988-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32018,7 +32018,7 @@ games_ntsc_j = {
     'SLPM65654': {
         'id': 'SLPM65654',
         'title': 'Kaiketsu! Osabakiina',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65654/SLPM-65654-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32026,7 +32026,7 @@ games_ntsc_j = {
     'SLPS25424': {
         'id': 'SLPS25424',
         'title': 'Kaitou Apricot Kanzenban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25424/SLPS-25424-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32034,7 +32034,7 @@ games_ntsc_j = {
     'SLPS25423': {
         'id': 'SLPS25423',
         'title': 'Kaitou Apricot Kanzenban (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25423/SLPS-25423-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32042,7 +32042,7 @@ games_ntsc_j = {
     'SCAJ20017': {
         'id': 'SCAJ20017',
         'title': 'Kaitou Sly Cooper',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20017.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32050,7 +32050,7 @@ games_ntsc_j = {
     'SCPS15036': {
         'id': 'SCPS15036',
         'title': 'Kaitou Sly Cooper',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15036/SCPS-15036-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32058,7 +32058,7 @@ games_ntsc_j = {
     'SCPS15090': {
         'id': 'SCPS15090',
         'title': 'Kaitou Sly Cooper 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15090/SCPS-15090-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32066,7 +32066,7 @@ games_ntsc_j = {
     'SLPS25657': {
         'id': 'SLPS25657',
         'title': 'Kakutou Bijin Wulong',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25657.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32074,7 +32074,7 @@ games_ntsc_j = {
     'SLPS25135': {
         'id': 'SLPS25135',
         'title': 'Kamaitachi no Yoru 2 - Kangoku-jima no Warabe-uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25135.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32082,7 +32082,7 @@ games_ntsc_j = {
     'SLPS73413': {
         'id': 'SLPS73413',
         'title': 'Kamaitachi no Yoru 2 - Kangoku-jima no Warabe-uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73413/SLPS-73413-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32090,7 +32090,7 @@ games_ntsc_j = {
     'SLPS25132': {
         'id': 'SLPS25132',
         'title': 'Kamaitachi no Yoru 2 - Kangoku-jima no Warabe-uta (Special Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25132/SLPS-25132-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32098,7 +32098,7 @@ games_ntsc_j = {
     'SLPM66452': {
         'id': 'SLPM66452',
         'title': 'Kamaitachi no Yoru X3 - Mikazuki-jima Jiken no Shinsou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66452/SLPM-66452-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32106,7 +32106,7 @@ games_ntsc_j = {
     'SLPS25944': {
         'id': 'SLPS25944',
         'title': 'Kamen Rider - Climax Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25944/SLPS-25944-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32114,7 +32114,7 @@ games_ntsc_j = {
     'SLPS25302': {
         'id': 'SLPS25302',
         'title': 'Kamen Rider - Seigi no Keifu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25302/SLPS-25302-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32122,7 +32122,7 @@ games_ntsc_j = {
     'SLPS20329': {
         'id': 'SLPS20329',
         'title': 'Kamen Rider 555',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20329/SLPS-20329-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32130,7 +32130,7 @@ games_ntsc_j = {
     'SLPS20402': {
         'id': 'SLPS20402',
         'title': 'Kamen Rider Blade',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20402/SLPS-20402-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32138,7 +32138,7 @@ games_ntsc_j = {
     'SLPS20447': {
         'id': 'SLPS20447',
         'title': 'Kamen Rider Hibiki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20447/SLPS-20447-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32146,7 +32146,7 @@ games_ntsc_j = {
     'SLPS20448': {
         'id': 'SLPS20448',
         'title': 'Kamen Rider Hibiki - Taiko no Tatsujin Special Version',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20447/SLPS-20447-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32154,7 +32154,7 @@ games_ntsc_j = {
     'SLPM66499': {
         'id': 'SLPM66499',
         'title': 'Kamisama Kazoku - Ouen Ganbou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66499/SLPM-66499-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32162,7 +32162,7 @@ games_ntsc_j = {
     'SLPM66477': {
         'id': 'SLPM66477',
         'title': 'Kamiwaza',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66477/SLPM-66477-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32170,7 +32170,7 @@ games_ntsc_j = {
     'SLPM65392': {
         'id': 'SLPM65392',
         'title': 'Kanojo no Densetsu, Boku no Sekiban - Amirion no Ken to Tomo ni',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65392.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32178,7 +32178,7 @@ games_ntsc_j = {
     'SLPM55041': {
         'id': 'SLPM55041',
         'title': 'Kanokon Esuii',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55041/SLPM-55041-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32186,7 +32186,7 @@ games_ntsc_j = {
     'SLPS20121': {
         'id': 'SLPS20121',
         'title': 'Kanon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20121/SLPS-20121-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32194,7 +32194,7 @@ games_ntsc_j = {
     'SLPM65842': {
         'id': 'SLPM65842',
         'title': 'Kanon (Best-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65842.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32202,7 +32202,7 @@ games_ntsc_j = {
     'SLPM55160': {
         'id': 'SLPM55160',
         'title': 'Kanuchi - Kuroki Tsubasa no Shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55160/SLPM-55160-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32210,7 +32210,7 @@ games_ntsc_j = {
     'SLPM55161': {
         'id': 'SLPM55161',
         'title': 'Kanuchi - Kuroki Tsubasa no Shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55161/SLPM-55161-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32218,7 +32218,7 @@ games_ntsc_j = {
     'SLPM55054': {
         'id': 'SLPM55054',
         'title': 'Kanuchi - Shiroki Tsubasa no Shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55054/SLPM-55054-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32226,7 +32226,7 @@ games_ntsc_j = {
     'SLPM55059': {
         'id': 'SLPM55059',
         'title': 'Kanuchi - Shiroki Tsubasa no Shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55059/SLPM-55059-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32234,7 +32234,7 @@ games_ntsc_j = {
     'SLPM55055': {
         'id': 'SLPM55055',
         'title': 'Kanuchi - Shiroki Tsubasa no Shou (Tokubetsu Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55055/SLPM-55055-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32242,7 +32242,7 @@ games_ntsc_j = {
     'SLPM62784': {
         'id': 'SLPM62784',
         'title': 'Kao no Nai Tsuki - Select Story',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62784.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32250,7 +32250,7 @@ games_ntsc_j = {
     'SLPM65629': {
         'id': 'SLPM65629',
         'title': 'Kappa no Kaikata - How to Breed Kappas',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65629/SLPM-65629-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32258,7 +32258,7 @@ games_ntsc_j = {
     'SLPM65970': {
         'id': 'SLPM65970',
         'title': 'Kappa no Kaikata - How to Breed Kappas',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65970/SLPM-65970-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32266,7 +32266,7 @@ games_ntsc_j = {
     'SLPS25621': {
         'id': 'SLPS25621',
         'title': 'Kashimashi - Girl Meets Girl - Hajimete no Natsu Monogatari.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25621/SLPS-25621-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32274,7 +32274,7 @@ games_ntsc_j = {
     'SLPM65762': {
         'id': 'SLPM65762',
         'title': 'Katakamuna - Ushinawareta Ingaritsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65762/SLPM-65762-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32282,7 +32282,7 @@ games_ntsc_j = {
     'SLPS25360': {
         'id': 'SLPS25360',
         'title': 'Katamari Damacy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25360.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32290,7 +32290,7 @@ games_ntsc_j = {
     'SLPS73210': {
         'id': 'SLPS73210',
         'title': 'Katamari Damacy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73210/SLPS-73210-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32298,7 +32298,7 @@ games_ntsc_j = {
     'SLPS73240': {
         'id': 'SLPS73240',
         'title': 'Katamari Damacy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73240/SLPS-73240-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32306,7 +32306,7 @@ games_ntsc_j = {
     'SLPS25806': {
         'id': 'SLPS25806',
         'title': 'Katekyoo Hitman Reborn! Dream Hyper Battle! Shinu Ki no Honoo to Kuroki Kioku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25806/SLPS-25806-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32314,7 +32314,7 @@ games_ntsc_j = {
     'SLPS25910': {
         'id': 'SLPS25910',
         'title': 'Katekyoo Hitman Reborn! Dream Hyper Battle! Shinu Ki no Honoo to Kuroki Kioku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25910/SLPS-25910-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32322,7 +32322,7 @@ games_ntsc_j = {
     'SLPS25820': {
         'id': 'SLPS25820',
         'title': "Katekyoo Hitman Reborn! Let's Ansatsu! Nerawareta 10-daime!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25820/SLPS-25820-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32330,7 +32330,7 @@ games_ntsc_j = {
     'SLPS25899': {
         'id': 'SLPS25899',
         'title': "Katekyoo Hitman Reborn! Let's Ansatsu! Nerawareta 10-daime!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25899/SLPS-25899-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32338,7 +32338,7 @@ games_ntsc_j = {
     'SLPS25883': {
         'id': 'SLPS25883',
         'title': 'Katekyoo Hitman Reborn! Nerae! Ring x Vongola Trainers',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25883/SLPS-25883-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32346,7 +32346,7 @@ games_ntsc_j = {
     'SLPS25931': {
         'id': 'SLPS25931',
         'title': 'Katekyoo Hitman Reborn! Nerae! Ring x Vongola Trainers',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25931/SLPS-25931-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32354,7 +32354,7 @@ games_ntsc_j = {
     'SLPM65250': {
         'id': 'SLPM65250',
         'title': 'Kattobi!! Golf',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65250/SLPM-65250-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32362,7 +32362,7 @@ games_ntsc_j = {
     'SLPS25597': {
         'id': 'SLPS25597',
         'title': 'Kawa no Nushi Tsuri - Wonderful Journey',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25597/SLPS-25597-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32370,7 +32370,7 @@ games_ntsc_j = {
     'SLPS25033': {
         'id': 'SLPS25033',
         'title': 'Kaze no Klonoa 2 - Sekai ga Nozonda Wasuremono',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25033/SLPS-25033-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32378,7 +32378,7 @@ games_ntsc_j = {
     'SLPS73404': {
         'id': 'SLPS73404',
         'title': 'Kaze no Klonoa 2 - Sekai ga Nozonda Wasuremono',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73404/SLPS-73404-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32386,7 +32386,7 @@ games_ntsc_j = {
     'SLPM55167': {
         'id': 'SLPM55167',
         'title': 'Kazeiro Surf',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55167/SLPM-55167-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32394,7 +32394,7 @@ games_ntsc_j = {
     'SLPM65889': {
         'id': 'SLPM65889',
         'title': 'Kazoku Keikaku - Kokoro no Kizuna',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65889/SLPM-65889-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32402,7 +32402,7 @@ games_ntsc_j = {
     'SLPM62512': {
         'id': 'SLPM62512',
         'title': 'Keiei Simulation - Jurassic Park',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62512.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32410,7 +32410,7 @@ games_ntsc_j = {
     'SLPM65418': {
         'id': 'SLPM65418',
         'title': "Kelly Slater's Pro Surfer 2003",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65418/SLPM-65418-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32418,7 +32418,7 @@ games_ntsc_j = {
     'SLPS20058': {
         'id': 'SLPS20058',
         'title': 'Kengou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20058/SLPS-20058-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32426,7 +32426,7 @@ games_ntsc_j = {
     'SLPS73002': {
         'id': 'SLPS73002',
         'title': 'Kengou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73002/SLPS-73002-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32434,7 +32434,7 @@ games_ntsc_j = {
     'SLPM65700': {
         'id': 'SLPM65700',
         'title': 'Kengou 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65700/SLPM-65700-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32442,7 +32442,7 @@ games_ntsc_j = {
     'SLPM74220': {
         'id': 'SLPM74220',
         'title': 'Kengou 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74220/SLPM-74220-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32450,7 +32450,7 @@ games_ntsc_j = {
     'SLPM66035': {
         'id': 'SLPM66035',
         'title': 'Kenka Banchou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66035/SLPM-66035-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32458,7 +32458,7 @@ games_ntsc_j = {
     'SLPM74221': {
         'id': 'SLPM74221',
         'title': 'Kenka Banchou (PlayStation 2 the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74221/SLPM-74221-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32466,7 +32466,7 @@ games_ntsc_j = {
     'SLPM65974': {
         'id': 'SLPM65974',
         'title': 'Kenka Banchou (Shokai Seisanban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65974/SLPM-65974-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32474,7 +32474,7 @@ games_ntsc_j = {
     'SLPM66632': {
         'id': 'SLPM66632',
         'title': 'Kenka Banchou 2 - Full Throttle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66632/SLPM-66632-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32482,7 +32482,7 @@ games_ntsc_j = {
     'SLPS73258': {
         'id': 'SLPS73258',
         'title': 'Kenka Banchou 2 - Full Throttle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73258/SLPS-73258-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32498,7 +32498,7 @@ games_ntsc_j = {
     'SLPS25319': {
         'id': 'SLPS25319',
         'title': 'Kero Kero King Super DX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25319/SLPS-25319-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32506,7 +32506,7 @@ games_ntsc_j = {
     'SLPS25399': {
         'id': 'SLPS25399',
         'title': 'Keroro Gunsou - Mero Mero Battle Royale',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25399.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32514,7 +32514,7 @@ games_ntsc_j = {
     'SLPS25568': {
         'id': 'SLPS25568',
         'title': 'Keroro Gunsou - Mero Mero Battle Royale',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25568/SLPS-25568-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32522,7 +32522,7 @@ games_ntsc_j = {
     'SLPM68525': {
         'id': 'SLPM68525',
         'title': 'Keshikyun Puzzle - Atori Mahiro vs. Saitou Hajime vs. Noel vs. Hakkai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-68525.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32530,15 +32530,15 @@ games_ntsc_j = {
     'SLPM65001': {
         'id': 'SLPM65001',
         'title': 'Kessen',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65001.jpg',
+        'pic0': 'https://images.launchbox-app.com/a9368626-568e-42c9-acd6-f4ebd7907866.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25020': {
         'id': 'SLPS25020',
         'title': 'Kidou Senshi Gundam',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25020/SLPS-25020-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32554,7 +32554,7 @@ games_ntsc_j = {
     'SLPS25485': {
         'id': 'SLPS25485',
         'title': 'Kidou Senshi Gundam - Ver. 1.5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25485/SLPS-25485-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32570,7 +32570,7 @@ games_ntsc_j = {
     'SLPS25186': {
         'id': 'SLPS25186',
         'title': 'Kidou Shinsengumi - Moe yo Ken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25186/SLPS-25186-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32586,7 +32586,7 @@ games_ntsc_j = {
     'SLPM62339': {
         'id': 'SLPM62339',
         'title': 'Kikou Heidan J-Phoenix 2 - Joshou-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62339/SLPM-62339-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32594,7 +32594,7 @@ games_ntsc_j = {
     'SLPM65947': {
         'id': 'SLPM65947',
         'title': 'Killer7',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65947/SLPM-65947-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32602,7 +32602,7 @@ games_ntsc_j = {
     'SLPM66744': {
         'id': 'SLPM66744',
         'title': 'Killer7',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66744/SLPM-66744-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32610,23 +32610,23 @@ games_ntsc_j = {
     'SCKA20048': {
         'id': 'SCKA20048',
         'title': 'Killzone',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20048/SCKA-20048-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/d46f335e-7104-4c88-8856-6d48c17dc902.png',
+        'pic1': 'https://images.launchbox-app.com/520a0033-4816-4ca9-808e-8dbd2a692dfc.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0YPQAilKtyE',
     },
     'SLPM66151': {
         'id': 'SLPM66151',
         'title': 'Killzone',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66151/SLPM-66151-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/d46f335e-7104-4c88-8856-6d48c17dc902.png',
+        'pic1': 'https://images.launchbox-app.com/520a0033-4816-4ca9-808e-8dbd2a692dfc.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0YPQAilKtyE',
     },
     'SLPM66934': {
         'id': 'SLPM66934',
         'title': 'Kimi ga Aruji de Shitsuji ga Ore de - Otsukae Nikki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66934/SLPM-66934-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32634,7 +32634,7 @@ games_ntsc_j = {
     'SLPM66933': {
         'id': 'SLPM66933',
         'title': 'Kimi ga Aruji de Shitsuji ga Ore de - Otsukae Nikki (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66933/SLPM-66933-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32642,7 +32642,7 @@ games_ntsc_j = {
     'SLPM65155': {
         'id': 'SLPM65155',
         'title': 'Kimi ga Nozomu Eien - Rumbling Hearts',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65155/SLPM-65155-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32650,7 +32650,7 @@ games_ntsc_j = {
     'SLPS25643': {
         'id': 'SLPS25643',
         'title': 'KimiKiss',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25643/SLPS-25643-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32658,7 +32658,7 @@ games_ntsc_j = {
     'SLPS25850': {
         'id': 'SLPS25850',
         'title': 'KimiKiss (ebKore Plus)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25850/SLPS-25850-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32666,7 +32666,7 @@ games_ntsc_j = {
     'SLPM66376': {
         'id': 'SLPM66376',
         'title': 'KimiSuta - Kimi to Study',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66376/SLPM-66376-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32674,7 +32674,7 @@ games_ntsc_j = {
     'SLPM55233': {
         'id': 'SLPM55233',
         'title': "Kin'iro no Corda",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55233/SLPM-55233-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32682,7 +32682,7 @@ games_ntsc_j = {
     'SLPM65567': {
         'id': 'SLPM65567',
         'title': "Kin'iro no Corda",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65567/SLPM-65567-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32690,7 +32690,7 @@ games_ntsc_j = {
     'SLPM66424': {
         'id': 'SLPM66424',
         'title': "Kin'iro no Corda",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66424/SLPM-66424-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32698,7 +32698,7 @@ games_ntsc_j = {
     'SLPM65566': {
         'id': 'SLPM65566',
         'title': "Kin'iro no Corda (Premium Box)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65566/SLPM-65566-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32706,7 +32706,7 @@ games_ntsc_j = {
     'SLPM55249': {
         'id': 'SLPM55249',
         'title': "Kin'iro no Corda 2",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55249/SLPM-55249-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32714,7 +32714,7 @@ games_ntsc_j = {
     'SLPM66700': {
         'id': 'SLPM66700',
         'title': "Kin'iro no Corda 2",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66700/SLPM-66700-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32722,7 +32722,7 @@ games_ntsc_j = {
     'SLPM66699': {
         'id': 'SLPM66699',
         'title': "Kin'iro no Corda 2 (Premium Box)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/KOEI-20122/KOEI-20122-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32730,7 +32730,7 @@ games_ntsc_j = {
     'SLPM66835': {
         'id': 'SLPM66835',
         'title': "Kin'iro no Corda 2 Encore",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66835/SLPM-66835-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32738,7 +32738,7 @@ games_ntsc_j = {
     'SLPM66834': {
         'id': 'SLPM66834',
         'title': "Kin'iro no Corda 2 Encore (Premium Box)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/KOEI-20134/KOEI-20134-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32746,7 +32746,7 @@ games_ntsc_j = {
     'SLPM55248': {
         'id': 'SLPM55248',
         'title': "Kin'iro no Corda 3",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55248/SLPM-55248-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32754,23 +32754,23 @@ games_ntsc_j = {
     'SLPM66122': {
         'id': 'SLPM66122',
         'title': 'Kingdom Hearts',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66122/SLPM-66122-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9acc899b-748e-4575-ae71-0d4dfb45d42d.png',
+        'pic1': 'https://images.launchbox-app.com/e40d584c-3280-4374-92e9-312497c2cf38.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Jk4P10nsq4c',
     },
     'SLPS25105': {
         'id': 'SLPS25105',
         'title': 'Kingdom Hearts',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25105.jpg',
+        'pic0': 'https://images.launchbox-app.com/9acc899b-748e-4575-ae71-0d4dfb45d42d.png',
+        'pic1': 'https://images.launchbox-app.com/e40d584c-3280-4374-92e9-312497c2cf38.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Jk4P10nsq4c',
     },
     'SCAJ20149': {
         'id': 'SCAJ20149',
         'title': 'Kingdom Hearts - Final Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20149.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32778,7 +32778,7 @@ games_ntsc_j = {
     'SLAJ25004': {
         'id': 'SLAJ25004',
         'title': 'Kingdom Hearts - Final Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25004.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32786,7 +32786,7 @@ games_ntsc_j = {
     'SLPM66123': {
         'id': 'SLPM66123',
         'title': 'Kingdom Hearts - Final Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66123/SLPM-66123-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32794,7 +32794,7 @@ games_ntsc_j = {
     'SLPS25198': {
         'id': 'SLPS25198',
         'title': 'Kingdom Hearts - Final Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25198/SLPS-25198-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32802,7 +32802,7 @@ games_ntsc_j = {
     'SLPS25197': {
         'id': 'SLPS25197',
         'title': 'Kingdom Hearts - Final Mix (Platinum Limited)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25197/SLPS-25197-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32810,7 +32810,7 @@ games_ntsc_j = {
     'SLPM65048': {
         'id': 'SLPM65048',
         'title': 'Kinniku Banzuke - Muscle Wars 21',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65048/SLPM-65048-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32818,7 +32818,7 @@ games_ntsc_j = {
     'SLPS25881': {
         'id': 'SLPS25881',
         'title': 'Kinnikuman - Muscle Grand Prix 2 - Tokumori',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25881/SLPS-25881-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32826,7 +32826,7 @@ games_ntsc_j = {
     'SLPS25676': {
         'id': 'SLPS25676',
         'title': 'Kinnikuman - Muscle Grand Prix Max',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25676/SLPS-25676-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32834,7 +32834,7 @@ games_ntsc_j = {
     'SLPS20369': {
         'id': 'SLPS20369',
         'title': 'Kinnikuman Generations',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20369/SLPS-20369-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32842,7 +32842,7 @@ games_ntsc_j = {
     'SLPS73105': {
         'id': 'SLPS73105',
         'title': 'Kinnikuman Generations',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73105/SLPS-73105-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32850,7 +32850,7 @@ games_ntsc_j = {
     'SLPS25248': {
         'id': 'SLPS25248',
         'title': 'Kino no Tabi - The Beautiful World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25248/SLPS-25248-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32858,7 +32858,7 @@ games_ntsc_j = {
     'SLPS25452': {
         'id': 'SLPS25452',
         'title': 'Kino no Tabi - The Beautiful World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25452/SLPS-25452-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32866,7 +32866,7 @@ games_ntsc_j = {
     'SLPS25570': {
         'id': 'SLPS25570',
         'title': 'Kino no Tabi II - The Beautiful World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25570/SLPS-25570-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32874,7 +32874,7 @@ games_ntsc_j = {
     'SLPS25754': {
         'id': 'SLPS25754',
         'title': 'Kino no Tabi II - The Beautiful World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25754/SLPS-25754-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32882,7 +32882,7 @@ games_ntsc_j = {
     'SLPM55132': {
         'id': 'SLPM55132',
         'title': "Kira Kira - Rock 'N' Roll Show (Shokai Genteiban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55132/SLPM-55132-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32890,7 +32890,7 @@ games_ntsc_j = {
     'SLPM65491': {
         'id': 'SLPM65491',
         'title': 'Kishin Houkou Demonbane',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65491/SLPM-65491-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32898,7 +32898,7 @@ games_ntsc_j = {
     'SLPM65490': {
         'id': 'SLPM65490',
         'title': 'Kishin Houkou Demonbane (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65490/SLPM-65490-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32906,7 +32906,7 @@ games_ntsc_j = {
     'SLPM66379': {
         'id': 'SLPM66379',
         'title': 'Kishin Houkou Demonbane (Kadokawa the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66379/SLPM-66379-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32914,7 +32914,7 @@ games_ntsc_j = {
     'SLPM65569': {
         'id': 'SLPM65569',
         'title': 'Kita e. - Diamond Dust+ - Kiss Is Beginning.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65569/SLPM-65569-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32922,7 +32922,7 @@ games_ntsc_j = {
     'SLPM55098': {
         'id': 'SLPM55098',
         'title': 'Koi Suru Otome to Shugo no Tate - The Shield of AIGIS',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55098/SLPM-55098-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32930,7 +32930,7 @@ games_ntsc_j = {
     'SLPM55067': {
         'id': 'SLPM55067',
         'title': 'Koihime Musou - Doki Otome Darake no Sangokushi Engi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55067/SLPM-55067-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32938,7 +32938,7 @@ games_ntsc_j = {
     'SLPM66161': {
         'id': 'SLPM66161',
         'title': 'Kokoro no Tobira',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66161/SLPM-66161-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32946,7 +32946,7 @@ games_ntsc_j = {
     'SLPS25348': {
         'id': 'SLPS25348',
         'title': 'Kokoro no Tobira (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25348/SLPS-25348-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32954,7 +32954,7 @@ games_ntsc_j = {
     'SLPM66152': {
         'id': 'SLPM66152',
         'title': 'Konneko - Keep a Memory Green',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66152/SLPM-66152-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32962,7 +32962,7 @@ games_ntsc_j = {
     'SLPM66695': {
         'id': 'SLPM66695',
         'title': 'Kono Aozora ni Yakusoku o - Melody of the Sun and Sea',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66695/SLPM-66695-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32970,7 +32970,7 @@ games_ntsc_j = {
     'SLPM65925': {
         'id': 'SLPM65925',
         'title': 'Kono Hareta Sora no Shita de - Under the Blue Sky',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65925/SLPM-65925-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32978,7 +32978,7 @@ games_ntsc_j = {
     'SLPM66182': {
         'id': 'SLPM66182',
         'title': 'Kono Hareta Sora no Shita de - Under the Blue Sky',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66182/SLPM-66182-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32986,7 +32986,7 @@ games_ntsc_j = {
     'SLPM65133': {
         'id': 'SLPM65133',
         'title': 'Konohana 2 - Todokanai Requiem',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65133/SLPM-65133-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -32994,7 +32994,7 @@ games_ntsc_j = {
     'SLPM65299': {
         'id': 'SLPM65299',
         'title': 'Konohana 3 - Itsuwari no Kage no Mukou ni',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65299/SLPM-65299-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33002,7 +33002,7 @@ games_ntsc_j = {
     'SLPS20259': {
         'id': 'SLPS20259',
         'title': 'Kotoba no Puzzle - Mojipittan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20259.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33010,7 +33010,7 @@ games_ntsc_j = {
     'SLPS73101': {
         'id': 'SLPS73101',
         'title': 'Kotoba no Puzzle - Mojipittan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73101/SLPS-73101-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33018,7 +33018,7 @@ games_ntsc_j = {
     'SLPM66332': {
         'id': 'SLPM66332',
         'title': 'Kouenji Joshi Soccer',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66332/SLPM-66332-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33026,7 +33026,7 @@ games_ntsc_j = {
     'SCPS15060': {
         'id': 'SCPS15060',
         'title': 'Koufuku Sousakan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15060/SCPS-15060-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33034,7 +33034,7 @@ games_ntsc_j = {
     'SCPS15064': {
         'id': 'SCPS15064',
         'title': 'Koukaku Kidoutai - Stand Alone Complex',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15064.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33050,7 +33050,7 @@ games_ntsc_j = {
     'SLPM65652': {
         'id': 'SLPM65652',
         'title': 'Kowloon Youma Gakuenki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65652.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33058,7 +33058,7 @@ games_ntsc_j = {
     'SLPM65651': {
         'id': 'SLPM65651',
         'title': 'Kowloon Youma Gakuenki (Deluxe Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65651/SLPM-65651-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33066,7 +33066,7 @@ games_ntsc_j = {
     'SLPM66511': {
         'id': 'SLPM66511',
         'title': 'Kowloon Youma Gakuenki re-charge',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66511/SLPM-66511-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33074,7 +33074,7 @@ games_ntsc_j = {
     'SLPM66987': {
         'id': 'SLPM66987',
         'title': 'Kowloon Youma Gakuenki re-charge',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66987/SLPM-66987-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33082,7 +33082,7 @@ games_ntsc_j = {
     'SLPS25729': {
         'id': 'SLPS25729',
         'title': 'Kujibiki Unbalance - Kaichou Onegai Smash Fight',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25729/SLPS-25729-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33090,7 +33090,7 @@ games_ntsc_j = {
     'SLPS25728': {
         'id': 'SLPS25728',
         'title': 'Kujibiki Unbalance - Kaichou Onegai Smash Fight (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25728/SLPS-25728-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33098,7 +33098,7 @@ games_ntsc_j = {
     'SCPS11031': {
         'id': 'SCPS11031',
         'title': 'Kuma Uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11031/SCPS-11031-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33106,7 +33106,7 @@ games_ntsc_j = {
     'SLAJ25031': {
         'id': 'SLAJ25031',
         'title': 'Kunoichi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25031.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33114,7 +33114,7 @@ games_ntsc_j = {
     'SLKA25135': {
         'id': 'SLKA25135',
         'title': 'Kunoichi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25135.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33122,7 +33122,7 @@ games_ntsc_j = {
     'SLPM65447': {
         'id': 'SLPM65447',
         'title': 'Kunoichi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65447.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33130,23 +33130,23 @@ games_ntsc_j = {
     'SCAJ20078': {
         'id': 'SCAJ20078',
         'title': 'Kuon',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20078.jpg',
+        'pic0': 'https://images.launchbox-app.com/c7ba7fe6-6bd6-4908-a6c1-3c8f71082374.png',
+        'pic1': 'https://images.launchbox-app.com/44c2411d-a6f5-46c4-84e3-7d52daa3146a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=EfGjQaja4Ys',
     },
     'SLPS25329': {
         'id': 'SLPS25329',
         'title': 'Kuon',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25329/SLPS-25329-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/c7ba7fe6-6bd6-4908-a6c1-3c8f71082374.png',
+        'pic1': 'https://images.launchbox-app.com/44c2411d-a6f5-46c4-84e3-7d52daa3146a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=EfGjQaja4Ys',
     },
     'SLPM66770': {
         'id': 'SLPM66770',
         'title': 'Kuon no Kizuna - Sairinshou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66770/SLPM-66770-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33154,7 +33154,7 @@ games_ntsc_j = {
     'SLPS25136': {
         'id': 'SLPS25136',
         'title': 'Kuon no Kizuna - Sairinshou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25136/SLPS-25136-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33162,7 +33162,7 @@ games_ntsc_j = {
     'SLPS25013': {
         'id': 'SLPS25013',
         'title': 'Kuri Kuri Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25013.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33170,7 +33170,7 @@ games_ntsc_j = {
     'SLPM62413': {
         'id': 'SLPM62413',
         'title': 'Kuusen II - Combat Flight Simulation II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62413/SLPM-62413-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33178,7 +33178,7 @@ games_ntsc_j = {
     'SLPS25663': {
         'id': 'SLPS25663',
         'title': 'Kyou kara Maou! Hajimari no Tabi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25663/SLPS-25663-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33186,7 +33186,7 @@ games_ntsc_j = {
     'SLPS25662': {
         'id': 'SLPS25662',
         'title': 'Kyou kara Maou! Hajimari no Tabi (Premium Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25662/SLPS-25662-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33194,7 +33194,7 @@ games_ntsc_j = {
     'SLPS25802': {
         'id': 'SLPS25802',
         'title': 'Kyou kara Maou! Shin Makoku no Kyuujitsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25802/SLPS-25802-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33202,7 +33202,7 @@ games_ntsc_j = {
     'SLPS25801': {
         'id': 'SLPS25801',
         'title': 'Kyou kara Maou! Shin Makoku no Kyuujitsu (Limited Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25801/SLPS-25801-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33210,7 +33210,7 @@ games_ntsc_j = {
     'SLPM65342': {
         'id': 'SLPM65342',
         'title': 'Kyoufu Shinbun Heisei-ban - Kaiki! Shinrei File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65342/SLPM-65342-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33218,7 +33218,7 @@ games_ntsc_j = {
     'SLPM65626': {
         'id': 'SLPM65626',
         'title': 'Kyoufu Shinbun Heisei-ban - Kaiki! Shinrei File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65626/SLPM-65626-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33226,7 +33226,7 @@ games_ntsc_j = {
     'SLPM66919': {
         'id': 'SLPM66919',
         'title': 'Kyuuketsu Kitan Moonties',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66919/SLPM-66919-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33234,7 +33234,7 @@ games_ntsc_j = {
     'SLPM65272': {
         'id': 'SLPM65272',
         'title': "Kyuuketsu-hime Yui - Sen'yashou",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65272/SLPM-65272-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33242,7 +33242,7 @@ games_ntsc_j = {
     'SLPM55009': {
         'id': 'SLPM55009',
         'title': 'L no Kisetsu 2 - Invisible Memories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55009/SLPM-55009-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33250,39 +33250,39 @@ games_ntsc_j = {
     'SLPS25908': {
         'id': 'SLPS25908',
         'title': 'LEGO Batman - The Videogame',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25908/SLPS-25908-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/7541460d-256f-4968-bd29-6e34d314b230.png',
+        'pic1': 'https://images.launchbox-app.com/706e8413-a851-4920-b97e-fb7362401e81.jpg',
         #'snd0':
     },
     'SLPM62204': {
         'id': 'SLPM62204',
         'title': 'LEGO Racers 2',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62204.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_38c57260-1c31-41ed-8588-72caae2de1cc.png',
         #'pic1':
         #'snd0':
     },
     'SLPS20423': {
         'id': 'SLPS20423',
         'title': 'LEGO Star Wars - The Video Game',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20423/SLPS-20423-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/14ad5f33-07b3-425f-9754-e5ede2754307.png',
+        'pic1': 'https://images.launchbox-app.com/58ec9d44-c0e9-4aa7-b165-b3e916abeb86.png',
         #'snd0':
     },
     'SLPM66572': {
         'id': 'SLPM66572',
         'title': 'LEGO Star Wars II - The Original Trilogy',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66572/SLPM-66572-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/17ef381c-cc47-435a-bce1-360aa3649e9e.png',
+        'pic1': 'https://images.launchbox-app.com/e5f748a0-7672-41ea-8aa3-fdd444fe4c3b.jpg',
         #'snd0':
     },
     'SLPM64522': {
         'id': 'SLPM64522',
         'title': 'La Pucelle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64522.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33290,7 +33290,7 @@ games_ntsc_j = {
     'SLPS20167': {
         'id': 'SLPS20167',
         'title': 'La Pucelle - Hikari no Seijo Densetsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20167.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33298,7 +33298,7 @@ games_ntsc_j = {
     'SLPS20165': {
         'id': 'SLPS20165',
         'title': 'La Pucelle - Hikari no Seijo Densetsu (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20165.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33306,7 +33306,7 @@ games_ntsc_j = {
     'SLPS20398': {
         'id': 'SLPS20398',
         'title': 'La Pucelle - Hikari no Seijo Densetsu - 2-shuume Hajimemashita.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20398.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33314,7 +33314,7 @@ games_ntsc_j = {
     'SLPS20103': {
         'id': 'SLPS20103',
         'title': 'Lake Masters EX Super',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20103/SLPS-20103-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33322,7 +33322,7 @@ games_ntsc_j = {
     'SLPS20180': {
         'id': 'SLPS20180',
         'title': 'Lake Masters EX Super',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20180/SLPS-20180-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33330,31 +33330,31 @@ games_ntsc_j = {
     'SLPS25856': {
         'id': 'SLPS25856',
         'title': 'Lara Croft Tomb Raider - Anniversary',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25856/SLPS-25856-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/0e208ddc-c3b0-4f3b-a5ad-41f3fcfa3308.png',
+        'pic1': 'https://images.launchbox-app.com/6c643582-0ab9-4ed7-a617-cf717b62b33d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=TPXC12k6Hlo&list=PL208D18D01BEFCF8C&index=1',
     },
     'SLPM66558': {
         'id': 'SLPM66558',
         'title': 'Lara Croft Tomb Raider - Legend',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66558/SLPM-66558-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/94eed26a-f5bd-4753-b419-e1aa07dc4bc6.png',
+        'pic1': 'https://images.launchbox-app.com/b5f44510-4784-4891-be75-5e6c89d1273e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=R-uyBViwAVw',
     },
     'SLPS25945': {
         'id': 'SLPS25945',
         'title': 'Lara Croft Tomb Raider - Legend',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25945/SLPS-25945-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/94eed26a-f5bd-4753-b419-e1aa07dc4bc6.png',
+        'pic1': 'https://images.launchbox-app.com/b5f44510-4784-4891-be75-5e6c89d1273e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=R-uyBViwAVw',
     },
     'SLPS25246': {
         'id': 'SLPS25246',
         'title': 'Lara Croft Tomb Raider - Utsukushiki Toubousha',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25246/SLPS-25246-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33370,7 +33370,7 @@ games_ntsc_j = {
     'SLPS25958': {
         'id': 'SLPS25958',
         'title': 'Last Escort - Club Katze',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25958/SLPS-25958-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33378,7 +33378,7 @@ games_ntsc_j = {
     'SLPS25673': {
         'id': 'SLPS25673',
         'title': 'Last Escort - Kokuchou Special Night',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25673/SLPS-25673-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33386,7 +33386,7 @@ games_ntsc_j = {
     'SLPS25591': {
         'id': 'SLPS25591',
         'title': "Last Escort - Shin'ya no Kokuchou Monogatari",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25591/SLPS-25591-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33394,7 +33394,7 @@ games_ntsc_j = {
     'SLPS25845': {
         'id': 'SLPS25845',
         'title': "Last Escort 2 - Shin'ya no Amai Toge",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25845/SLPS-25845-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33402,7 +33402,7 @@ games_ntsc_j = {
     'SLPS25844': {
         'id': 'SLPS25844',
         'title': "Last Escort 2 - Shin'ya no Amai Toge (Gorgeous-ban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25844/SLPS-25844-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33410,7 +33410,7 @@ games_ntsc_j = {
     'SLPM62128': {
         'id': 'SLPM62128',
         'title': 'Le Mans 24 Hours',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/b3cf5eaf-bc85-4265-acbc-f1f92b30a275.png',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33418,7 +33418,7 @@ games_ntsc_j = {
     'SLPM62465': {
         'id': 'SLPM62465',
         'title': 'Le Mans 24 Hours',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/b3cf5eaf-bc85-4265-acbc-f1f92b30a275.png',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33426,7 +33426,7 @@ games_ntsc_j = {
     'SCPS15020': {
         'id': 'SCPS15020',
         'title': 'Legaia - Duel Saga',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15020.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33434,7 +33434,7 @@ games_ntsc_j = {
     'SCPS19204': {
         'id': 'SCPS19204',
         'title': 'Legaia - Duel Saga',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19204.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33450,7 +33450,7 @@ games_ntsc_j = {
     'SLPM66830': {
         'id': 'SLPM66830',
         'title': 'Lewis to Mirai Dorobou - Wilbur no Kiken na Jikan Ryokou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66830/SLPM-66830-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33458,7 +33458,7 @@ games_ntsc_j = {
     'SLPM65887': {
         'id': 'SLPM65887',
         'title': 'Like Life an Hour',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65887/SLPM-65887-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33466,7 +33466,7 @@ games_ntsc_j = {
     'SLPM66500': {
         'id': 'SLPM66500',
         'title': 'Like Life an Hour',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66500/SLPM-66500-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33474,7 +33474,7 @@ games_ntsc_j = {
     'SLPS25045': {
         'id': 'SLPS25045',
         'title': 'Lilie no Atelier - Salburg no Renkinjutsushi 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25045/SLPS-25045-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33482,7 +33482,7 @@ games_ntsc_j = {
     'SLPM65116': {
         'id': 'SLPM65116',
         'title': 'Lilie no Atelier Plus - Salburg no Renkinjutsushi 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65116/SLPM-65116-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33490,7 +33490,7 @@ games_ntsc_j = {
     'SLPM65519': {
         'id': 'SLPM65519',
         'title': 'Lime-iro Senkitan Jun - Meiji Nihon, Otome Sakimorisu.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65519/SLPM-65519-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33498,7 +33498,7 @@ games_ntsc_j = {
     'SLPM65518': {
         'id': 'SLPM65518',
         'title': 'Lime-iro Senkitan Jun - Meiji Nihon, Otome Sakimorisu. (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65518.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33506,7 +33506,7 @@ games_ntsc_j = {
     'SLPS25579': {
         'id': 'SLPS25579',
         'title': 'Little Aid',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25579/SLPS-25579-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33514,7 +33514,7 @@ games_ntsc_j = {
     'SLPS25929': {
         'id': 'SLPS25929',
         'title': 'Little Anchor',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25929/SLPS-25929-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33522,7 +33522,7 @@ games_ntsc_j = {
     'SLPS25928': {
         'id': 'SLPS25928',
         'title': 'Little Anchor (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25928/SLPS-25928-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33530,7 +33530,7 @@ games_ntsc_j = {
     'SLPM55203': {
         'id': 'SLPM55203',
         'title': 'Little Busters! Converted Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55203/SLPM-55203-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33538,7 +33538,7 @@ games_ntsc_j = {
     'SLPM67005': {
         'id': 'SLPM67005',
         'title': 'Lord of the Rings - Futatsu no Tou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67005/SLPM-67005-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33546,7 +33546,7 @@ games_ntsc_j = {
     'SLPS29004': {
         'id': 'SLPS29004',
         'title': 'Lord of the Rings - Futatsu no Tou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-29004/SLPS-29004-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33554,7 +33554,7 @@ games_ntsc_j = {
     'SLPS29003': {
         'id': 'SLPS29003',
         'title': 'Lord of the Rings - Futatsu no Tou (Collectors Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-29003/SLPS-29003-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33562,7 +33562,7 @@ games_ntsc_j = {
     'SLPM65846': {
         'id': 'SLPM65846',
         'title': 'Lord of the Rings - Nakatsu Kuni Daisanki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65846/SLPM-65846-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33570,7 +33570,7 @@ games_ntsc_j = {
     'SLPM65503': {
         'id': 'SLPM65503',
         'title': 'Lord of the Rings - Ou no Kikan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65503/SLPM-65503-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33578,7 +33578,7 @@ games_ntsc_j = {
     'SLPM65592': {
         'id': 'SLPM65592',
         'title': 'Lost Aya Sophia',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65592/SLPM-65592-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33594,7 +33594,7 @@ games_ntsc_j = {
     'SLPM65388': {
         'id': 'SLPM65388',
         'title': 'Lost Passage - Ushinawareta Issetsu (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65388/SLPM-65388-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33602,7 +33602,7 @@ games_ntsc_j = {
     'SLPS20247': {
         'id': 'SLPS20247',
         'title': 'Lotus Challenge',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20247/SLPS-20247-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33610,7 +33610,7 @@ games_ntsc_j = {
     'SLPM66470': {
         'id': 'SLPM66470',
         'title': 'Love - Com - Punch de Conte',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66470/SLPM-66470-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33626,7 +33626,7 @@ games_ntsc_j = {
     'SLPM65292': {
         'id': 'SLPM65292',
         'title': 'Love Hina Gorgeous - Chiratto Happening!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65292/SLPM-65292-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33634,7 +33634,7 @@ games_ntsc_j = {
     'SLPM65879': {
         'id': 'SLPM65879',
         'title': 'Love Hina Gorgeous - Chiratto Happening!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65879/SLPM-65879-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33642,7 +33642,7 @@ games_ntsc_j = {
     'SLPM65698': {
         'id': 'SLPM65698',
         'title': 'Love Songs - ADV Futaba Riho 14-sai - Natsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65698/SLPM-65698-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33650,7 +33650,7 @@ games_ntsc_j = {
     'SLPM65738': {
         'id': 'SLPM65738',
         'title': 'Love Songs - ADV Futaba Riho 19-sai - Fuyu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65738/SLPM-65738-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33658,7 +33658,7 @@ games_ntsc_j = {
     'SLPM65017': {
         'id': 'SLPM65017',
         'title': 'Love Songs - Idol ga Classmate',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65017/SLPM-65017-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33666,7 +33666,7 @@ games_ntsc_j = {
     'SLPM65016': {
         'id': 'SLPM65016',
         'title': 'Love Songs - Idol ga Classmate (Shokai Gentei Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65016/SLPM-65016-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33674,7 +33674,7 @@ games_ntsc_j = {
     'SLPM55010': {
         'id': 'SLPM55010',
         'title': 'LoveDrops',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55010/SLPM-55010-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33682,7 +33682,7 @@ games_ntsc_j = {
     'SLPM66727': {
         'id': 'SLPM66727',
         'title': 'LoveDrops',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66727/SLPM-66727-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33690,7 +33690,7 @@ games_ntsc_j = {
     'SLPM65969': {
         'id': 'SLPM65969',
         'title': 'Lovedol - Lovely Idol',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65969/SLPM-65969-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33698,7 +33698,7 @@ games_ntsc_j = {
     'SLPM65968': {
         'id': 'SLPM65968',
         'title': 'Lovedol - Lovely Idol (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65968/SLPM-65968-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33706,7 +33706,7 @@ games_ntsc_j = {
     'SLPM55149': {
         'id': 'SLPM55149',
         'title': 'Loveroot Zero - Kiss Kiss Labyrinth',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55149/SLPM-55149-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33714,7 +33714,7 @@ games_ntsc_j = {
     'SLPM66874': {
         'id': 'SLPM66874',
         'title': 'Lucky Star - Ryouou Gakuen Outousai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66874/SLPM-66874-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33722,7 +33722,7 @@ games_ntsc_j = {
     'SLPM66873': {
         'id': 'SLPM66873',
         'title': 'Lucky Star - Ryouou Gakuen Outousai (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66873/SLPM-66873-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33730,7 +33730,7 @@ games_ntsc_j = {
     'SLPS25430': {
         'id': 'SLPS25430',
         'title': 'Lupin Sansei - Columbus no Isan wa Ake ni Somaru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25430/SLPS-25430-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33738,7 +33738,7 @@ games_ntsc_j = {
     'SLPS25740': {
         'id': 'SLPS25740',
         'title': 'Lupin Sansei - Lupin ni wa Shi o, Zenigata ni wa Koi o',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25740.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33746,7 +33746,7 @@ games_ntsc_j = {
     'SLPS25171': {
         'id': 'SLPS25171',
         'title': 'Lupin Sansei - Majutsu-ou no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25171.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33754,7 +33754,7 @@ games_ntsc_j = {
     'SLPS73419': {
         'id': 'SLPS73419',
         'title': 'Lupin Sansei - Majutsu-ou no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73419/SLPS-73419-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33762,7 +33762,7 @@ games_ntsc_j = {
     'SLPM55257': {
         'id': 'SLPM55257',
         'title': "Luxury & Beauty - Lucian Bee's - Evil Violet",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55257/SLPM-55257-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33770,7 +33770,7 @@ games_ntsc_j = {
     'SLPM55194': {
         'id': 'SLPM55194',
         'title': "Luxury & Beauty - Lucian Bee's - Resurrection Supernova",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55194/SLPM-55194-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33778,7 +33778,7 @@ games_ntsc_j = {
     'SLPM66156': {
         'id': 'SLPM66156',
         'title': 'MAR Heaven - ARM Fight Dream',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66156/SLPM-66156-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33786,7 +33786,7 @@ games_ntsc_j = {
     'SLPM66630': {
         'id': 'SLPM66630',
         'title': 'MAR Heaven - ARM Fight Dream',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66630/SLPM-66630-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33794,7 +33794,7 @@ games_ntsc_j = {
     'SLPM65941': {
         'id': 'SLPM65941',
         'title': 'Mabino x Style',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65941.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33802,7 +33802,7 @@ games_ntsc_j = {
     'SLPM65940': {
         'id': 'SLPM65940',
         'title': 'Mabino x Style (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65940/SLPM-65940-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33810,15 +33810,15 @@ games_ntsc_j = {
     'SLPM66837': {
         'id': 'SLPM66837',
         'title': 'Madden NFL 08',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66837/SLPM-66837-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/4d382820-94d5-4f83-b49c-0621deb402b2.png',
         #'snd0':
     },
     'SLPM62153': {
         'id': 'SLPM62153',
         'title': 'Mageru Tsukeru Hashiru - Ore - Dead Heat',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62153/SLPM-62153-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33834,7 +33834,7 @@ games_ntsc_j = {
     'SLPS20037': {
         'id': 'SLPS20037',
         'title': 'Magical Sports GoGoGolf',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20037/SLPS-20037-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33842,7 +33842,7 @@ games_ntsc_j = {
     'SLPS20243': {
         'id': 'SLPS20243',
         'title': 'Magical Sports GoGoGolf',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20243/SLPS-20243-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33850,7 +33850,7 @@ games_ntsc_j = {
     'SLPM65965': {
         'id': 'SLPM65965',
         'title': 'Magical Tale - Chitcha na Mahoutsukai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65965/SLPM-65965-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33858,7 +33858,7 @@ games_ntsc_j = {
     'SLPM65964': {
         'id': 'SLPM65964',
         'title': 'Magical Tale - Chitcha na Mahoutsukai (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65964/SLPM-65964-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33866,7 +33866,7 @@ games_ntsc_j = {
     'SLPS25401': {
         'id': 'SLPS25401',
         'title': 'Magna Carta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25401.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33874,7 +33874,7 @@ games_ntsc_j = {
     'SLPS73216': {
         'id': 'SLPS73216',
         'title': 'Magna Carta (PlayStation 2 the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73216/SLPS-73216-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33882,7 +33882,7 @@ games_ntsc_j = {
     'SCKA20043': {
         'id': 'SCKA20043',
         'title': 'Magna Carta - Jinhongui Seongheun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20043.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33890,7 +33890,7 @@ games_ntsc_j = {
     'SCAJ10010': {
         'id': 'SCAJ10010',
         'title': 'Mahjong Party - Gen Shuizhe Meinue Dajiquan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-10010.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33898,7 +33898,7 @@ games_ntsc_j = {
     'SLPS20349': {
         'id': 'SLPS20349',
         'title': 'Mahjong Party - Idol to Mahjong Shoubu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20349/SLPS-20349-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33906,7 +33906,7 @@ games_ntsc_j = {
     'SLPM62030': {
         'id': 'SLPM62030',
         'title': 'Mahjong Sengen - Saken de Ron!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62030/SLPM-62030-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33914,7 +33914,7 @@ games_ntsc_j = {
     'SLPM66751': {
         'id': 'SLPM66751',
         'title': 'Mahoroba Stories - Library of Fortune',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66751/SLPM-66751-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33922,7 +33922,7 @@ games_ntsc_j = {
     'SLPM65333': {
         'id': 'SLPM65333',
         'title': 'Mahoromatic - Moetto Kira Kira Maid-san.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65333/SLPM-65333-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33930,7 +33930,7 @@ games_ntsc_j = {
     'SLPM65871': {
         'id': 'SLPM65871',
         'title': 'Mahou Sensei Negima! 1-jikanme - Okochama Sensei wa Mahoutsukai! (Tokutaisei-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65871/SLPM-65871-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33938,7 +33938,7 @@ games_ntsc_j = {
     'SLPM65870': {
         'id': 'SLPM65870',
         'title': 'Mahou Sensei Negima! 1-jikanme - Okochama Sensei wa Mahoutsukai! (Yuutousei-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65870/SLPM-65870-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33954,7 +33954,7 @@ games_ntsc_j = {
     'SLPM66063': {
         'id': 'SLPM66063',
         'title': 'Mahou Sensei Negima! 2-jikanme - Tatakau Otometachi! Mahora Daiundoukai Special! (Gin-medal-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66063/SLPM-66063-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33962,7 +33962,7 @@ games_ntsc_j = {
     'SLPM66062': {
         'id': 'SLPM66062',
         'title': 'Mahou Sensei Negima! 2-jikanme - Tatakau Otometachi! Mahora Daiundoukai Special! (Kin-medal-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66062/SLPM-66062-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33970,7 +33970,7 @@ games_ntsc_j = {
     'SLPM66329': {
         'id': 'SLPM66329',
         'title': 'Mahou Sensei Negima! Kagai Jugyou - Otome no Doki Doki Beachside',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66329/SLPM-66329-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33978,7 +33978,7 @@ games_ntsc_j = {
     'SLPM66164': {
         'id': 'SLPM66164',
         'title': 'Mahoutsukai Kuro-hime',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66164.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33986,7 +33986,7 @@ games_ntsc_j = {
     'SLPS25508': {
         'id': 'SLPS25508',
         'title': 'Mai-HiME - Unmei no Keitouju',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25508/SLPS-25508-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -33994,7 +33994,7 @@ games_ntsc_j = {
     'SLPS25614': {
         'id': 'SLPS25614',
         'title': 'Mai-HiME - Unmei no Keitouju',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25614/SLPS-25614-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34002,7 +34002,7 @@ games_ntsc_j = {
     'SLPS25507': {
         'id': 'SLPS25507',
         'title': 'Mai-HiME - Unmei no Keitouju (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25507/SLPS-25507-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34010,7 +34010,7 @@ games_ntsc_j = {
     'SLPS25681': {
         'id': 'SLPS25681',
         'title': 'Mai-Otome HiME - Otome Butoushi!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25681/SLPS-25681-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34018,7 +34018,7 @@ games_ntsc_j = {
     'SLPS25680': {
         'id': 'SLPS25680',
         'title': 'Mai-Otome HiME - Otome Butoushi!! (Limited Edition)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25680/SLPS-25680-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34026,7 +34026,7 @@ games_ntsc_j = {
     'SLPM55031': {
         'id': 'SLPM55031',
         'title': 'Majin Tantei Nougami Neuro - Battle da yo! Hannin Shuugou!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55031/SLPM-55031-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34034,7 +34034,7 @@ games_ntsc_j = {
     'SLPS25432': {
         'id': 'SLPS25432',
         'title': 'Majokko A La Mode - Tonaete, Koi no Mahou! (Magical Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25432/SLPS-25432-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34042,7 +34042,7 @@ games_ntsc_j = {
     'SLPM66755': {
         'id': 'SLPM66755',
         'title': 'Majokko A La Mode II - Mahou to Ken no Struggle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66755/SLPM-66755-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34050,7 +34050,7 @@ games_ntsc_j = {
     'SLPM66990': {
         'id': 'SLPM66990',
         'title': 'Majokko A La Mode II - Mahou to Ken no Struggle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66990/SLPM-66990-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34058,7 +34058,7 @@ games_ntsc_j = {
     'SLPM65367': {
         'id': 'SLPM65367',
         'title': 'Makai Eiyuuki Maximo - Machine Monster no Yabou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65367/SLPM-65367-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34066,7 +34066,7 @@ games_ntsc_j = {
     'SLPM65329': {
         'id': 'SLPM65329',
         'title': 'Makai Tenshou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65329.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34074,7 +34074,7 @@ games_ntsc_j = {
     'SLPM65144': {
         'id': 'SLPM65144',
         'title': 'Maken Shao',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65144/SLPM-65144-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34082,7 +34082,7 @@ games_ntsc_j = {
     'SLPS25043': {
         'id': 'SLPS25043',
         'title': 'Maken Shao',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25043/SLPS-25043-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34090,7 +34090,7 @@ games_ntsc_j = {
     'SLPS25042': {
         'id': 'SLPS25042',
         'title': 'Maken Shao (Shokai Seisan Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25042/SLPS-25042-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34098,7 +34098,7 @@ games_ntsc_j = {
     'SLPM65934': {
         'id': 'SLPM65934',
         'title': 'Maple Colors - Kessen wa Gakuensai!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65934/SLPM-65934-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34106,7 +34106,7 @@ games_ntsc_j = {
     'SLKA25331': {
         'id': 'SLKA25331',
         'title': "Marc Ecko's Getting Up - Contents Under Pressure",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25331.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34114,7 +34114,7 @@ games_ntsc_j = {
     'SLPM65291': {
         'id': 'SLPM65291',
         'title': 'Margi - Marginal - Ano Toki no Tooi Yakusoku o',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65291/SLPM-65291-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34122,7 +34122,7 @@ games_ntsc_j = {
     'SLPM65290': {
         'id': 'SLPM65290',
         'title': 'Margi - Marginal - Ano Toki no Tooi Yakusoku o (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65290/SLPM-65290-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34130,7 +34130,7 @@ games_ntsc_j = {
     'SLPS20129': {
         'id': 'SLPS20129',
         'title': 'Marl de Jigsaw',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20129/SLPS-20129-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34138,7 +34138,7 @@ games_ntsc_j = {
     'SLPS20128': {
         'id': 'SLPS20128',
         'title': 'Marl de Jigsaw (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20128.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34146,7 +34146,7 @@ games_ntsc_j = {
     'SLPM62227': {
         'id': 'SLPM62227',
         'title': 'Marvel vs. Capcom 2 - New Age of Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62227/SLPM-62227-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34154,7 +34154,7 @@ games_ntsc_j = {
     'SLPM64523': {
         'id': 'SLPM64523',
         'title': 'Marvel vs. Capcom 2 - New Age of Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64523/SLPM-64523-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34162,7 +34162,7 @@ games_ntsc_j = {
     'SLPM65417': {
         'id': 'SLPM65417',
         'title': "Mat Hoffman's Pro BMX 2003",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65417/SLPM-65417-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34170,7 +34170,7 @@ games_ntsc_j = {
     'SLPM66141': {
         'id': 'SLPM66141',
         'title': 'Matantei Loki Ragnarok - Mayouga - Ushinawareta Bishou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66141/SLPM-66141-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34178,7 +34178,7 @@ games_ntsc_j = {
     'SLPM62066': {
         'id': 'SLPM62066',
         'title': 'Matching Maker',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62066/SLPM-62066-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34186,7 +34186,7 @@ games_ntsc_j = {
     'SCPS11027': {
         'id': 'SCPS11027',
         'title': 'Mawaza',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11027/SCPS-11027-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34194,15 +34194,15 @@ games_ntsc_j = {
     'SLPS25244': {
         'id': 'SLPS25244',
         'title': 'Max Payne',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25244.jpg',
+        'pic0': 'https://images.launchbox-app.com//4c680593-f680-4208-98fa-f3d7fe24f98e.png',
+        'pic1': 'https://images.launchbox-app.com//025a6666-8fab-48d4-a754-67fe1ca06ff3.png',
+        'snd0': 'https://www.youtube.com/watch?v=dRCQrwySZAA&list=PLE92A71C8D8BB1FFB&index=1',
     },
     'SLPM62127': {
         'id': 'SLPM62127',
         'title': 'Maximo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62127/SLPM-62127-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34210,7 +34210,7 @@ games_ntsc_j = {
     'SLPM74004': {
         'id': 'SLPM74004',
         'title': 'Maximo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74004/SLPM-74004-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34218,7 +34218,7 @@ games_ntsc_j = {
     'SLPM55037': {
         'id': 'SLPM55037',
         'title': 'Medal of Honor - Europe Kyoushuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55037/SLPM-55037-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34226,7 +34226,7 @@ games_ntsc_j = {
     'SLPM66079': {
         'id': 'SLPM66079',
         'title': 'Medal of Honor - Europe Kyoushuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66079/SLPM-66079-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34234,7 +34234,7 @@ games_ntsc_j = {
     'SLPM66514': {
         'id': 'SLPM66514',
         'title': 'Medal of Honor - Europe Kyoushuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66514/SLPM-66514-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34242,47 +34242,47 @@ games_ntsc_j = {
     'SLAJ25030': {
         'id': 'SLAJ25030',
         'title': 'Medal of Honor - Rising Sun',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25030.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b244837-0dd1-4cc7-b738-7848d63abbf8.png',
+        'pic1': 'https://images.launchbox-app.com/1bdbae87-52c2-4c0a-aaf4-df9647395c65.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sJLlPlKCIWo',
     },
     'SLKA25140': {
         'id': 'SLKA25140',
         'title': 'Medal of Honor - Rising Sun',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25140/SLKA-25140-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b244837-0dd1-4cc7-b738-7848d63abbf8.png',
+        'pic1': 'https://images.launchbox-app.com/1bdbae87-52c2-4c0a-aaf4-df9647395c65.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sJLlPlKCIWo',
     },
     'SLPM55002': {
         'id': 'SLPM55002',
         'title': 'Medal of Honor - Rising Sun',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55002/SLPM-55002-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b244837-0dd1-4cc7-b738-7848d63abbf8.png',
+        'pic1': 'https://images.launchbox-app.com/1bdbae87-52c2-4c0a-aaf4-df9647395c65.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sJLlPlKCIWo',
     },
     'SLPM65469': {
         'id': 'SLPM65469',
         'title': 'Medal of Honor - Rising Sun',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65469/SLPM-65469-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b244837-0dd1-4cc7-b738-7848d63abbf8.png',
+        'pic1': 'https://images.launchbox-app.com/1bdbae87-52c2-4c0a-aaf4-df9647395c65.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sJLlPlKCIWo',
     },
     'SLPM65757': {
         'id': 'SLPM65757',
         'title': 'Medal of Honor - Rising Sun',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65757/SLPM-65757-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/3b244837-0dd1-4cc7-b738-7848d63abbf8.png',
+        'pic1': 'https://images.launchbox-app.com/1bdbae87-52c2-4c0a-aaf4-df9647395c65.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sJLlPlKCIWo',
     },
     'SLPM65648': {
         'id': 'SLPM65648',
         'title': 'Medal of Honor - Shijou Saidai no Sakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65648.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34290,7 +34290,7 @@ games_ntsc_j = {
     'SLPM66963': {
         'id': 'SLPM66963',
         'title': 'Medal of Honor - Shijou Saidai no Sakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66963/SLPM-66963-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34298,7 +34298,7 @@ games_ntsc_j = {
     'SLPS25151': {
         'id': 'SLPS25151',
         'title': 'Medal of Honor - Shijou Saidai no Sakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25151/SLPS-25151-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34306,7 +34306,7 @@ games_ntsc_j = {
     'SLPS25526': {
         'id': 'SLPS25526',
         'title': 'Medical 91',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25526.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34314,7 +34314,7 @@ games_ntsc_j = {
     'SLPM65684': {
         'id': 'SLPM65684',
         'title': 'Meine Liebe - Yuubinaru Kioku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65684/SLPM-65684-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34322,7 +34322,7 @@ games_ntsc_j = {
     'SLPM66076': {
         'id': 'SLPM66076',
         'title': 'Meine Liebe - Yuubinaru Kioku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66076/SLPM-66076-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34330,7 +34330,7 @@ games_ntsc_j = {
     'SLPM66247': {
         'id': 'SLPM66247',
         'title': 'Meine Liebe Zwei - Hokori to Seigi to Ai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66247/SLPM-66247-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34338,7 +34338,7 @@ games_ntsc_j = {
     'SLPM66667': {
         'id': 'SLPM66667',
         'title': 'Meine Liebe Zwei - Hokori to Seigi to Ai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66667/SLPM-66667-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34346,7 +34346,7 @@ games_ntsc_j = {
     'SLPS25426': {
         'id': 'SLPS25426',
         'title': 'Meitantei Conan - Daiei Teikoku no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25426/SLPS-25426-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34354,7 +34354,7 @@ games_ntsc_j = {
     'SLPS25588': {
         'id': 'SLPS25588',
         'title': 'Meitantei Conan - Daiei Teikoku no Isan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25588/SLPS-25588-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34362,7 +34362,7 @@ games_ntsc_j = {
     'SLPM66438': {
         'id': 'SLPM66438',
         'title': 'Melty Blood - Act Cadenza',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66438/SLPM-66438-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34370,7 +34370,7 @@ games_ntsc_j = {
     'SLPM55183': {
         'id': 'SLPM55183',
         'title': 'Melty Blood - Actress Again',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55183/SLPM-55183-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34378,7 +34378,7 @@ games_ntsc_j = {
     'SLPS25144': {
         'id': 'SLPS25144',
         'title': 'Memorial Song',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25144/SLPS-25144-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34386,7 +34386,7 @@ games_ntsc_j = {
     'SCPS55041': {
         'id': 'SCPS55041',
         'title': 'Memories Off',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55041.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34394,7 +34394,7 @@ games_ntsc_j = {
     'SLPM67535': {
         'id': 'SLPM67535',
         'title': 'Memories Off',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67535.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34402,7 +34402,7 @@ games_ntsc_j = {
     'SLPM65858': {
         'id': 'SLPM65858',
         'title': 'Memories Off - After Rain Vol. 1 - Orizuru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65858.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34410,7 +34410,7 @@ games_ntsc_j = {
     'SLPM65857': {
         'id': 'SLPM65857',
         'title': 'Memories Off - After Rain Vol. 1 - Orizuru (Special Edition)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65857/SLPM-65857-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34418,7 +34418,7 @@ games_ntsc_j = {
     'SLPM65903': {
         'id': 'SLPM65903',
         'title': 'Memories Off - After Rain Vol. 2 - Souen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65903/SLPM-65903-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34426,7 +34426,7 @@ games_ntsc_j = {
     'SLPM65902': {
         'id': 'SLPM65902',
         'title': 'Memories Off - After Rain Vol. 2 - Souen (Special Edition)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65902/SLPM-65902-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34434,7 +34434,7 @@ games_ntsc_j = {
     'SLPM65939': {
         'id': 'SLPM65939',
         'title': 'Memories Off - After Rain Vol. 3 - Sotsugyou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65939/SLPM-65939-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34442,7 +34442,7 @@ games_ntsc_j = {
     'SLPM65938': {
         'id': 'SLPM65938',
         'title': 'Memories Off - After Rain Vol. 3 - Sotsugyou (Special Edition)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65938/SLPM-65938-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34450,7 +34450,7 @@ games_ntsc_j = {
     'SLPM65610': {
         'id': 'SLPM65610',
         'title': 'Memories Off - Sorekara',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65610/SLPM-65610-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34458,7 +34458,7 @@ games_ntsc_j = {
     'SLPM65609': {
         'id': 'SLPM65609',
         'title': 'Memories Off - Sorekara (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65609/SLPM-65609-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34466,7 +34466,7 @@ games_ntsc_j = {
     'SLPM66353': {
         'id': 'SLPM66353',
         'title': 'Memories Off - Sorekara Again',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66353/SLPM-66353-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34474,7 +34474,7 @@ games_ntsc_j = {
     'SLPM66352': {
         'id': 'SLPM66352',
         'title': 'Memories Off - Sorekara Again (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66352/SLPM-66352-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34482,7 +34482,7 @@ games_ntsc_j = {
     'SLPM66147': {
         'id': 'SLPM66147',
         'title': 'Memories Off 5 - Togireta Film',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66147/SLPM-66147-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34490,7 +34490,7 @@ games_ntsc_j = {
     'SLPM66146': {
         'id': 'SLPM66146',
         'title': 'Memories Off 5 - Togireta Film (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66146/SLPM-66146-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34498,7 +34498,7 @@ games_ntsc_j = {
     'SLPM66791': {
         'id': 'SLPM66791',
         'title': 'Memories Off 5 Encore',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66791/SLPM-66791-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34506,7 +34506,7 @@ games_ntsc_j = {
     'SLPM55197': {
         'id': 'SLPM55197',
         'title': 'Memories Off 6 - Next Relation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55197/SLPM-55197-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34514,7 +34514,7 @@ games_ntsc_j = {
     'SLPM66988': {
         'id': 'SLPM66988',
         'title': 'Memories Off 6 - T-Wave',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66988/SLPM-66988-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34522,7 +34522,7 @@ games_ntsc_j = {
     'SLPS25226': {
         'id': 'SLPS25226',
         'title': 'Memories Off Duet - 1st & 2nd Stories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25226/SLPS-25226-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34530,7 +34530,7 @@ games_ntsc_j = {
     'SLPM55101': {
         'id': 'SLPM55101',
         'title': "Memories Off Duet - 1st & 2nd Stories (Ren'ai Game Selection)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55101/SLPM-55101-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34538,7 +34538,7 @@ games_ntsc_j = {
     'SLPS25278': {
         'id': 'SLPS25278',
         'title': 'Memories Off Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25278/SLPS-25278-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34546,7 +34546,7 @@ games_ntsc_j = {
     'SLPM65764': {
         'id': 'SLPM65764',
         'title': 'Men at Work! 3 - Ai to Seishun no Hunter Gakuen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65764/SLPM-65764-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34554,7 +34554,7 @@ games_ntsc_j = {
     'SLPM65942': {
         'id': 'SLPM65942',
         'title': 'Mercenaries',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65942.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34562,7 +34562,7 @@ games_ntsc_j = {
     'SLPM66465': {
         'id': 'SLPM66465',
         'title': 'Mercenaries',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66465/SLPM-66465-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34570,7 +34570,7 @@ games_ntsc_j = {
     'SLPS25696': {
         'id': 'SLPS25696',
         'title': 'Mermaid Prism',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25696/SLPS-25696-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34578,7 +34578,7 @@ games_ntsc_j = {
     'SLPS25684': {
         'id': 'SLPS25684',
         'title': 'Mermaid Prism (Shokai Gentei Mermaid Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25684/SLPS-25684-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34586,7 +34586,7 @@ games_ntsc_j = {
     'SLPM55237': {
         'id': 'SLPM55237',
         'title': 'Metal Gear & Metal Gear 2 - Solid Snake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55236/SLPM-55236-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34594,7 +34594,7 @@ games_ntsc_j = {
     'SLPM66795': {
         'id': 'SLPM66795',
         'title': 'Metal Gear & Metal Gear 2 - Solid Snake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66794/SLPM-66794-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34610,7 +34610,7 @@ games_ntsc_j = {
     'SLPM74258': {
         'id': 'SLPM74258',
         'title': 'Metal Gear & Metal Gear 2 - Solid Snake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74257/SLPM-74257-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34626,7 +34626,7 @@ games_ntsc_j = {
     'SLPM68503': {
         'id': 'SLPM68503',
         'title': 'Metal Gear Solid 2 - Sons of Liberty (Daini-kai Metal Gear Solid-sai Hakkou Kinen)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-68503/SLPM-68503-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34642,23 +34642,23 @@ games_ntsc_j = {
     'SLKA25251': {
         'id': 'SLKA25251',
         'title': 'Metal Gear Solid 3 - Snake Eater',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25251.jpg',
+        'pic0': 'https://images.launchbox-app.com/f1cd6f8f-3b14-41fb-a48e-258b0349f500.png',
+        'pic1': 'https://images.launchbox-app.com/e635fc6b-433f-4c99-a42b-f0086ed1900b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM65790': {
         'id': 'SLPM65790',
         'title': 'Metal Gear Solid 3 - Snake Eater',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65790.jpg',
+        'pic0': 'https://images.launchbox-app.com/f1cd6f8f-3b14-41fb-a48e-258b0349f500.png',
+        'pic1': 'https://images.launchbox-app.com/e635fc6b-433f-4c99-a42b-f0086ed1900b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM68516': {
         'id': 'SLPM68516',
         'title': 'Metal Gear Solid 3 - Snake Eater (Kabunushi Goyuutai-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-68516/SLPM-68516-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34674,103 +34674,103 @@ games_ntsc_j = {
     'SLKA25355': {
         'id': 'SLKA25355',
         'title': 'Metal Gear Solid 3 - Subsistence (Existence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25353/SLKA-25353-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66222': {
         'id': 'SLPM66222',
         'title': 'Metal Gear Solid 3 - Subsistence (Existence) (Shokai Seisanban)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66220.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLKA25354': {
         'id': 'SLKA25354',
         'title': 'Metal Gear Solid 3 - Subsistence (Persistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25353/SLKA-25353-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66224': {
         'id': 'SLPM66224',
         'title': 'Metal Gear Solid 3 - Subsistence (Persistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66223/SLPM-66223-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66221': {
         'id': 'SLPM66221',
         'title': 'Metal Gear Solid 3 - Subsistence (Persistence) (Shokai Seisanban)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66220.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLKA25353': {
         'id': 'SLKA25353',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25353/SLKA-25353-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM55236': {
         'id': 'SLPM55236',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55236/SLPM-55236-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66223': {
         'id': 'SLPM66223',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66223/SLPM-66223-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66794': {
         'id': 'SLPM66794',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66794/SLPM-66794-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66798': {
         'id': 'SLPM66798',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence)',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM74257': {
         'id': 'SLPM74257',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74257/SLPM-74257-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM66220': {
         'id': 'SLPM66220',
         'title': 'Metal Gear Solid 3 - Subsistence (Subsistence) (Shokai Seisanban)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66220.jpg',
+        'pic0': 'https://images.launchbox-app.com/afc3a292-1e70-4b3b-aa3f-6af0adcd5c47.png',
+        'pic1': 'https://images.launchbox-app.com/3363cf77-f9e8-47f2-ae41-f7096e8a8470.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jaxJQ6CifHw&list=PL3-Zr0Ym0Fgzv5gOwlnBoRubRAH7CGjja&index=1',
     },
     'SLPM65868': {
         'id': 'SLPM65868',
         'title': 'Metal Saga - Sajin no Kusari',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65868/SLPM-65868-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34778,7 +34778,7 @@ games_ntsc_j = {
     'SLPM74226': {
         'id': 'SLPM74226',
         'title': 'Metal Saga - Sajin no Kusari (PlayStation 2 the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74226/SLPM-74226-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34786,7 +34786,7 @@ games_ntsc_j = {
     'SLPS25788': {
         'id': 'SLPS25788',
         'title': 'Metal Slug',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25788/SLPS-25788-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34794,7 +34794,7 @@ games_ntsc_j = {
     'SLKA25049': {
         'id': 'SLKA25049',
         'title': 'Metal Slug 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25049.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34802,7 +34802,7 @@ games_ntsc_j = {
     'SLPS25209': {
         'id': 'SLPS25209',
         'title': 'Metal Slug 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25209.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34810,7 +34810,7 @@ games_ntsc_j = {
     'SLPS25428': {
         'id': 'SLPS25428',
         'title': 'Metal Slug 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25428/SLPS-25428-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34826,7 +34826,7 @@ games_ntsc_j = {
     'SLPS25376': {
         'id': 'SLPS25376',
         'title': 'Metal Slug 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25376.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34834,7 +34834,7 @@ games_ntsc_j = {
     'SLPS25571': {
         'id': 'SLPS25571',
         'title': 'Metal Slug 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25571/SLPS-25571-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34850,7 +34850,7 @@ games_ntsc_j = {
     'SLPS25495': {
         'id': 'SLPS25495',
         'title': 'Metal Slug 5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25495/SLPS-25495-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34858,7 +34858,7 @@ games_ntsc_j = {
     'SLPS25634': {
         'id': 'SLPS25634',
         'title': 'Metal Slug 5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25634/SLPS-25634-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34866,7 +34866,7 @@ games_ntsc_j = {
     'SLKA25393': {
         'id': 'SLKA25393',
         'title': 'Metal Slug 6',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25393.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34874,7 +34874,7 @@ games_ntsc_j = {
     'SLPS25674': {
         'id': 'SLPS25674',
         'title': 'Metal Slug 6',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25674/SLPS-25674-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34882,7 +34882,7 @@ games_ntsc_j = {
     'SLKA25333': {
         'id': 'SLKA25333',
         'title': 'Metal Slug Complete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25333/SLKA-25333-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34890,7 +34890,7 @@ games_ntsc_j = {
     'SLPS25762': {
         'id': 'SLPS25762',
         'title': 'Metal Slug Complete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25762/SLPS-25762-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34898,7 +34898,7 @@ games_ntsc_j = {
     'SLPS25937': {
         'id': 'SLPS25937',
         'title': 'Metal Slug Complete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25937/SLPS-25937-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34906,7 +34906,7 @@ games_ntsc_j = {
     'SLPM65552': {
         'id': 'SLPM65552',
         'title': 'Metal Wolf REV (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65552/SLPM-65552-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34914,7 +34914,7 @@ games_ntsc_j = {
     'SLPM65480': {
         'id': 'SLPM65480',
         'title': 'Michigan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65480.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34922,15 +34922,15 @@ games_ntsc_j = {
     'SLPS20068': {
         'id': 'SLPS20068',
         'title': 'Midnight Club - Street Racing',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20068/SLPS-20068-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/0250beeb-3427-431a-b74d-4de013bda5fa.png',
+        'pic1': 'https://images.launchbox-app.com/95a20d6c-720e-4ff0-b426-c82284b2bd41.png',
         #'snd0':
     },
     'SLPM66052': {
         'id': 'SLPM66052',
         'title': 'Mikomai - Towa no Omoi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66052/SLPM-66052-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34938,7 +34938,7 @@ games_ntsc_j = {
     'SLPS20255': {
         'id': 'SLPS20255',
         'title': 'Million God',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20255/SLPS-20255-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34946,23 +34946,23 @@ games_ntsc_j = {
     'SLPS25467': {
         'id': 'SLPS25467',
         'title': 'Minna Daisuki Katamari Damacy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25467.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_a5a5c6dd-7651-4451-932d-97ee57ee0104.jpg',
         #'snd0':
     },
     'SLPS73241': {
         'id': 'SLPS73241',
         'title': 'Minna Daisuki Katamari Damacy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73241/SLPS-73241-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_a5a5c6dd-7651-4451-932d-97ee57ee0104.jpg',
         #'snd0':
     },
     'SCAJ20094': {
         'id': 'SCAJ20094',
         'title': 'Minna no Golf 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20094/SCAJ-20094-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34970,7 +34970,7 @@ games_ntsc_j = {
     'SCPS15059': {
         'id': 'SCPS15059',
         'title': 'Minna no Golf 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15059.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34978,7 +34978,7 @@ games_ntsc_j = {
     'SCPS19301': {
         'id': 'SCPS19301',
         'title': 'Minna no Golf 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19301.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34986,7 +34986,7 @@ games_ntsc_j = {
     'SCPS19319': {
         'id': 'SCPS19319',
         'title': 'Minna no Golf 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19319/SCPS-19319-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -34994,7 +34994,7 @@ games_ntsc_j = {
     'SCAJ20181': {
         'id': 'SCAJ20181',
         'title': 'Minna no Tennis',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20181/SCAJ-20181-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35002,7 +35002,7 @@ games_ntsc_j = {
     'SCPS15113': {
         'id': 'SCPS15113',
         'title': 'Minna no Tennis',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15113.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35010,7 +35010,7 @@ games_ntsc_j = {
     'SCPS19332': {
         'id': 'SCPS19332',
         'title': 'Minna no Tennis',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19332/SCPS-19332-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35018,7 +35018,7 @@ games_ntsc_j = {
     'SLPM65973': {
         'id': 'SLPM65973',
         'title': 'Mirai Shounen Conan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65973/SLPM-65973-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35026,7 +35026,7 @@ games_ntsc_j = {
     'SLPS25039': {
         'id': 'SLPS25039',
         'title': 'Missing Blue (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25039/SLPS-25039-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35042,7 +35042,7 @@ games_ntsc_j = {
     'SLPS25301': {
         'id': 'SLPS25301',
         'title': 'Missing Parts Side A - The Tantei Stories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25301/SLPS-25301-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35050,7 +35050,7 @@ games_ntsc_j = {
     'SLPM66769': {
         'id': 'SLPM66769',
         'title': 'Missing Parts Side B - The Tantei Stories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66769/SLPM-66769-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35058,7 +35058,7 @@ games_ntsc_j = {
     'SLPS25340': {
         'id': 'SLPS25340',
         'title': 'Missing Parts Side B - The Tantei Stories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25340/SLPS-25340-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35066,23 +35066,23 @@ games_ntsc_j = {
     'SLKA25028': {
         'id': 'SLKA25028',
         'title': 'Mission - Impossible - Operation Surma',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25028.jpg',
+        'pic0': 'https://images.launchbox-app.com/e157b7dd-ecb8-42ca-a297-710c3b617d79.png',
+        'pic1': 'https://images.launchbox-app.com/0422d4e0-8544-4ba2-887e-f3c2ba9ef00f.jpg',
         #'snd0':
     },
     'SLPM65529': {
         'id': 'SLPM65529',
         'title': 'Mission - Impossible - Operation Surma',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65529/SLPM-65529-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/e157b7dd-ecb8-42ca-a297-710c3b617d79.png',
+        'pic1': 'https://images.launchbox-app.com/0422d4e0-8544-4ba2-887e-f3c2ba9ef00f.jpg',
         #'snd0':
     },
     'SLPM66115': {
         'id': 'SLPM66115',
         'title': 'Mizu no Senritsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66115/SLPM-66115-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35090,7 +35090,7 @@ games_ntsc_j = {
     'SLPM66563': {
         'id': 'SLPM66563',
         'title': 'Mizu no Senritsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66563/SLPM-66563-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35098,7 +35098,7 @@ games_ntsc_j = {
     'SLPM66114': {
         'id': 'SLPM66114',
         'title': 'Mizu no Senritsu (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66114/SLPM-66114-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35106,7 +35106,7 @@ games_ntsc_j = {
     'SLPM66532': {
         'id': 'SLPM66532',
         'title': 'Mizu no Senritsu 2 - Hi no Kioku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66532/SLPM-66532-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35114,7 +35114,7 @@ games_ntsc_j = {
     'SLPM66840': {
         'id': 'SLPM66840',
         'title': 'Mizu no Senritsu 2 - Hi no Kioku (Best Hit Selection)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66840/SLPM-66840-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35122,7 +35122,7 @@ games_ntsc_j = {
     'SLPM66531': {
         'id': 'SLPM66531',
         'title': 'Mizu no Senritsu 2 - Hi no Kioku (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66531/SLPM-66531-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35130,7 +35130,7 @@ games_ntsc_j = {
     'SLPM65841': {
         'id': 'SLPM65841',
         'title': 'Mizuiro',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65841/SLPM-65841-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35138,7 +35138,7 @@ games_ntsc_j = {
     'SLPS25191': {
         'id': 'SLPS25191',
         'title': 'Mizuiro',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25191/SLPS-25191-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35146,7 +35146,7 @@ games_ntsc_j = {
     'SLPS25627': {
         'id': 'SLPS25627',
         'title': 'Mobile Suit Gundam - Climax U.C.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25627/SLPS-25627-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35154,7 +35154,7 @@ games_ntsc_j = {
     'SLPS25955': {
         'id': 'SLPS25955',
         'title': 'Moe Moe 2-ji Taisen 2 (Ryaku)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25955/SLPS-25955-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35170,7 +35170,7 @@ games_ntsc_j = {
     'SLPM65425': {
         'id': 'SLPM65425',
         'title': 'Moekan - Moekko-jima e Youkoso',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65425/SLPM-65425-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35178,7 +35178,7 @@ games_ntsc_j = {
     'SLPM62475': {
         'id': 'SLPM62475',
         'title': 'Momotarou Dentetsu 11 - Black Bonby Shutsugen! no Maki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62475/SLPM-62475-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35186,7 +35186,7 @@ games_ntsc_j = {
     'SLPM62416': {
         'id': 'SLPM62416',
         'title': 'Momotarou Dentetsu 12 - Nishi Nihon-hen mo Arimasse!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62416/SLPM-62416-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35194,7 +35194,7 @@ games_ntsc_j = {
     'SLPM74102': {
         'id': 'SLPM74102',
         'title': 'Momotarou Dentetsu 12 - Nishi Nihon-hen mo Arimasse!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74102/SLPM-74102-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35210,7 +35210,7 @@ games_ntsc_j = {
     'SLPS20381': {
         'id': 'SLPS20381',
         'title': 'Monkey Turn V',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20381/SLPS-20381-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35218,7 +35218,7 @@ games_ntsc_j = {
     'SLPS20428': {
         'id': 'SLPS20428',
         'title': 'Monkey Turn V',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20428/SLPS-20428-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35226,7 +35226,7 @@ games_ntsc_j = {
     'SLPM65682': {
         'id': 'SLPM65682',
         'title': 'Monochrome',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65682/SLPM-65682-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35234,7 +35234,7 @@ games_ntsc_j = {
     'SLPM65681': {
         'id': 'SLPM65681',
         'title': 'Monochrome (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65681/SLPM-65681-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35242,7 +35242,7 @@ games_ntsc_j = {
     'SLPM55103': {
         'id': 'SLPM55103',
         'title': 'Monochrome Factor - Cross Road',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55103/SLPM-55103-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35250,7 +35250,7 @@ games_ntsc_j = {
     'SLKA25123': {
         'id': 'SLKA25123',
         'title': 'Mononoke Imullok',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25123/SLKA-25123-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35258,7 +35258,7 @@ games_ntsc_j = {
     'SLPM62286': {
         'id': 'SLPM62286',
         'title': 'Monster Bass',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62286/SLPM-62286-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35266,7 +35266,7 @@ games_ntsc_j = {
     'SLPS25035': {
         'id': 'SLPS25035',
         'title': 'Monster Farm',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25035/SLPS-25035-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35274,23 +35274,23 @@ games_ntsc_j = {
     'SCKA20084': {
         'id': 'SCKA20084',
         'title': 'Monster House',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20084/SCKA-20084-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/b9cb7036-14b9-48f7-8cf5-7bd210fc204c.png',
+        'pic1': 'https://images.launchbox-app.com/27de1808-c62f-4318-993d-f667b7c8e7af.jpg',
         #'snd0':
     },
     'SLPM65495': {
         'id': 'SLPM65495',
         'title': 'Monster Hunter',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65495.jpg',
+        'pic0': 'https://images.launchbox-app.com/0a6112fe-65a6-441d-83a4-fa1b3a0cb2ca.png',
+        'pic1': 'https://images.launchbox-app.com/2c46a36a-53c3-456a-9b14-8261307c575e.jpg',
         #'snd0':
     },
     'SLPM65869': {
         'id': 'SLPM65869',
         'title': 'Monster Hunter G',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65869.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35298,7 +35298,7 @@ games_ntsc_j = {
     'SLPM74248': {
         'id': 'SLPM74248',
         'title': 'Monster Hunter G',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74248/SLPM-74248-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35314,23 +35314,23 @@ games_ntsc_j = {
     'SLPS20040': {
         'id': 'SLPS20040',
         'title': 'MotoGP',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/be3a230a-8405-414b-844a-00fbc93c0fe8.jpg',
+        'pic0': 'https://images.launchbox-app.com/526f5129-d9f6-4008-a53d-8a0ffdd1b6cc.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66867': {
         'id': 'SLPM66867',
         'title': 'MotoGP 07',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/ea9d0787-d3ef-498b-aa23-802c929aa371.jpg',
+        'pic0': 'https://images.launchbox-app.com/025f8289-e1a2-4273-9320-33463466b0ab.png',
         #'pic1':
         #'snd0':
     },
     'SLPS20155': {
         'id': 'SLPS20155',
         'title': 'MotoGP 2',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/7ec5826c-0a3d-413f-bf4b-36a581562dc2.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35338,15 +35338,15 @@ games_ntsc_j = {
     'SLPS25204': {
         'id': 'SLPS25204',
         'title': 'MotoGP 3',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25204/SLPS-25204-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/25d4cd5d-d542-4904-9dc8-a4564133a24f.png',
         #'pic1':
         #'snd0':
     },
     'SLPS20183': {
         'id': 'SLPS20183',
         'title': 'Motto Golful Golf',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20183/SLPS-20183-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35354,7 +35354,7 @@ games_ntsc_j = {
     'SLPM55264': {
         'id': 'SLPM55264',
         'title': 'Moujuutsukai to Oujisama',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55264/SLPM-55264-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35362,7 +35362,7 @@ games_ntsc_j = {
     'SLPM55286': {
         'id': 'SLPM55286',
         'title': 'Moujuutsukai to Oujisama - Snow Bride',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55286/SLPM-55286-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35370,7 +35370,7 @@ games_ntsc_j = {
     'SLPM55287': {
         'id': 'SLPM55287',
         'title': 'Moujuutsukai to Oujisama - Snow Bride',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55287/SLPM-55287-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35378,7 +35378,7 @@ games_ntsc_j = {
     'SLPM65759': {
         'id': 'SLPM65759',
         'title': 'Mr. Incredible',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65759/SLPM-65759-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35386,7 +35386,7 @@ games_ntsc_j = {
     'SLPM66359': {
         'id': 'SLPM66359',
         'title': 'Mutsu-boshi Kirari - Hoshifuru Miyako',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66359/SLPM-66359-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35394,7 +35394,7 @@ games_ntsc_j = {
     'SLPS25463': {
         'id': 'SLPS25463',
         'title': 'My Home o Tsukurou 2! Takumi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25463/SLPS-25463-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35402,7 +35402,7 @@ games_ntsc_j = {
     'SLPS25613': {
         'id': 'SLPS25613',
         'title': 'My Home o Tsukurou 2! Takumi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25613/SLPS-25613-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35410,7 +35410,7 @@ games_ntsc_j = {
     'SLPS20177': {
         'id': 'SLPS20177',
         'title': 'My Home o Tsukurou! Make Your Dream Home',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20177/SLPS-20177-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35418,7 +35418,7 @@ games_ntsc_j = {
     'SLPS25193': {
         'id': 'SLPS25193',
         'title': 'My Merry May',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25193/SLPS-25193-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35426,7 +35426,7 @@ games_ntsc_j = {
     'SLPS25192': {
         'id': 'SLPS25192',
         'title': 'My Merry May (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25192/SLPS-25192-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35434,7 +35434,7 @@ games_ntsc_j = {
     'SLPM66045': {
         'id': 'SLPM66045',
         'title': 'My Merry May with Be',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66045/SLPM-66045-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35442,7 +35442,7 @@ games_ntsc_j = {
     'SLPS25238': {
         'id': 'SLPS25238',
         'title': 'My Merry Maybe',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25238/SLPS-25238-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35450,7 +35450,7 @@ games_ntsc_j = {
     'SLPM55164': {
         'id': 'SLPM55164',
         'title': 'Myself; Yourself',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55164/SLPM-55164-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35458,7 +35458,7 @@ games_ntsc_j = {
     'SLPM66891': {
         'id': 'SLPM66891',
         'title': 'Myself; Yourself (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66891/SLPM-66891-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35466,7 +35466,7 @@ games_ntsc_j = {
     'SLPM55162': {
         'id': 'SLPM55162',
         'title': 'Myself; Yourself - Sorezore no Finale',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55162/SLPM-55162-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35474,7 +35474,7 @@ games_ntsc_j = {
     'SLPM55163': {
         'id': 'SLPM55163',
         'title': 'Myself; Yourself - Sorezore no Finale',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55163/SLPM-55163-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35482,7 +35482,7 @@ games_ntsc_j = {
     'SLPM66416': {
         'id': 'SLPM66416',
         'title': 'Mystereet - Yasogami Kaoru no Jiken File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66416/SLPM-66416-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35490,7 +35490,7 @@ games_ntsc_j = {
     'SLPM66415': {
         'id': 'SLPM66415',
         'title': 'Mystereet - Yasogami Kaoru no Jiken File (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66415/SLPM-66415-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35499,7 +35499,7 @@ games_ntsc_j = {
         'id': 'SLPS25924',
         'title': 'NBA 2K9',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/33dee8b1-639c-4610-be25-f7c58edf144a.png',
         #'pic1':
         #'snd0':
     },
@@ -35507,7 +35507,7 @@ games_ntsc_j = {
         'id': 'SLAJ25069',
         'title': 'NBA Live 06',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/9f606536-66fb-4447-8b7a-c2eaf1175136.png',
         #'pic1':
         #'snd0':
     },
@@ -35515,15 +35515,15 @@ games_ntsc_j = {
         'id': 'SLKA25404',
         'title': 'NBA Live 08',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/6d4a245a-0582-4085-b9cf-ed2056100a89.png',
         #'pic1':
         #'snd0':
     },
     'SLPS20107': {
         'id': 'SLPS20107',
         'title': 'NBA Street',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20107.jpg',
+        'pic0': 'https://images.launchbox-app.com/55f45d2a-44ff-44c0-be34-7a2f71fff27f.png',
         #'pic1':
         #'snd0':
     },
@@ -35532,21 +35532,21 @@ games_ntsc_j = {
         'title': 'NBA Street Vol. 2',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/ec467463-bff9-4e95-a29e-75baa0c5ae6f.jpg',
         #'snd0':
     },
     'SLPS25925': {
         'id': 'SLPS25925',
         'title': 'NHL 2K9',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/11f9d261-abf7-4702-aab4-09d2f966cd2c.jpg',
+        'pic0': 'https://images.launchbox-app.com/f919d1c2-ba5d-48fe-9422-0813a4e5e824.png',
         #'pic1':
         #'snd0':
     },
     'SLPM55223': {
         'id': 'SLPM55223',
         'title': 'NadePro!! Kisama mo Seiyuu Yatte Miro!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55223/SLPM-55223-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35554,7 +35554,7 @@ games_ntsc_j = {
     'SLPS25505': {
         'id': 'SLPS25505',
         'title': 'Namco x Capcom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25505.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35562,7 +35562,7 @@ games_ntsc_j = {
     'SLPM65914': {
         'id': 'SLPM65914',
         'title': 'Nana',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65914/SLPM-65914-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35570,7 +35570,7 @@ games_ntsc_j = {
     'SLPM66256': {
         'id': 'SLPM66256',
         'title': 'Nana',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66256/SLPM-66256-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35578,7 +35578,7 @@ games_ntsc_j = {
     'SLPS25758': {
         'id': 'SLPS25758',
         'title': 'Nanatsuiro Drops Pure!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25758/SLPS-25758-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35586,7 +35586,7 @@ games_ntsc_j = {
     'SLPS25757': {
         'id': 'SLPS25757',
         'title': 'Nanatsuiro Drops Pure!! (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25757/SLPS-25757-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35594,7 +35594,7 @@ games_ntsc_j = {
     'SLKA25263': {
         'id': 'SLKA25263',
         'title': 'Nanobreaker',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25263.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35602,7 +35602,7 @@ games_ntsc_j = {
     'SLPM65809': {
         'id': 'SLPM65809',
         'title': 'Nanobreaker',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65809/SLPM-65809-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35610,7 +35610,7 @@ games_ntsc_j = {
     'SLPS25848': {
         'id': 'SLPS25848',
         'title': 'Naraku no Shiro - Ichiyanagi Nagomu, 2-dome no Junan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25848/SLPS-25848-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35618,7 +35618,7 @@ games_ntsc_j = {
     'SLPS25626': {
         'id': 'SLPS25626',
         'title': 'Narnia-koku Monogatari - Dai-1-shou - Lion to Majo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25626/SLPS-25626-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35626,7 +35626,7 @@ games_ntsc_j = {
     'SLPS25293': {
         'id': 'SLPS25293',
         'title': 'Naruto - Narutimate Hero',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25293.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35634,7 +35634,7 @@ games_ntsc_j = {
     'SLPS73212': {
         'id': 'SLPS73212',
         'title': 'Naruto - Narutimate Hero (PlayStation 2 the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73212/SLPS-73212-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35642,7 +35642,7 @@ games_ntsc_j = {
     'SLPS25398': {
         'id': 'SLPS25398',
         'title': 'Naruto - Narutimate Hero 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25398/SLPS-25398-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35650,7 +35650,7 @@ games_ntsc_j = {
     'SLPS73221': {
         'id': 'SLPS73221',
         'title': 'Naruto - Narutimate Hero 2 (PlayStation 2 the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73221/SLPS-73221-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35658,15 +35658,15 @@ games_ntsc_j = {
     'SLKA25232': {
         'id': 'SLKA25232',
         'title': 'Naruto - Ultimate Ninja',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25232.jpg',
+        'pic0': 'https://images.launchbox-app.com/9e733e34-7fc1-43d9-8bde-b71590d10060.png',
+        'pic1': 'https://images.launchbox-app.com/r2_6ee249cc-db7e-479d-b54d-7f72cf4e4fb8.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=TODErKbck9A',
     },
     'SLPS25542': {
         'id': 'SLPS25542',
         'title': 'Naruto - Uzumaki Ninden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25542/SLPS-25542-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35674,7 +35674,7 @@ games_ntsc_j = {
     'SLPM65634': {
         'id': 'SLPM65634',
         'title': 'Natsu Shoujo - Promised Summer',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65634/SLPM-65634-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35682,7 +35682,7 @@ games_ntsc_j = {
     'SLPM66383': {
         'id': 'SLPM66383',
         'title': "Natsu Yume Ya Wa - The Tale of a Midsummer Night's Dream",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66383/SLPM-66383-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35690,7 +35690,7 @@ games_ntsc_j = {
     'SLPS25276': {
         'id': 'SLPS25276',
         'title': "Natsu Yume Ya Wa - The Tale of a Midsummer Night's Dream",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25276.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35698,7 +35698,7 @@ games_ntsc_j = {
     'SLPM65786': {
         'id': 'SLPM65786',
         'title': 'Natsuiro - Hoshikuzu no Memory',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65786/SLPM-65786-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35706,7 +35706,7 @@ games_ntsc_j = {
     'SLPM65785': {
         'id': 'SLPM65785',
         'title': 'Natsuiro - Hoshikuzu no Memory (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65785/SLPM-65785-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35714,7 +35714,7 @@ games_ntsc_j = {
     'SLPM65355': {
         'id': 'SLPM65355',
         'title': 'Natsuiro Komachi - Ichijitsu Senka (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65355/SLPM-65355-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35722,7 +35722,7 @@ games_ntsc_j = {
     'SLPM65136': {
         'id': 'SLPM65136',
         'title': 'Natsuiro no Sunadokei',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65136/SLPM-65136-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35730,7 +35730,7 @@ games_ntsc_j = {
     'SLPM55267': {
         'id': 'SLPM55267',
         'title': 'Natsuzora no Monologue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55267/SLPM-55267-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35746,7 +35746,7 @@ games_ntsc_j = {
     'SLPS25314': {
         'id': 'SLPS25314',
         'title': 'Nebula - Echo Night',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25314/SLPS-25314-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35754,31 +35754,31 @@ games_ntsc_j = {
     'SLPM55061': {
         'id': 'SLPM55061',
         'title': 'Need for Speed - Carbon',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55061/SLPM-55061-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9a7c6c08-2cfc-47e2-81d5-f04ac9c50750.png',
+        'pic1': 'https://images.launchbox-app.com/fbdd5693-b8f6-47e2-a8b0-4be39b2d977f.jpg',
         #'snd0':
     },
     'SLPM66617': {
         'id': 'SLPM66617',
         'title': 'Need for Speed - Carbon',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66617/SLPM-66617-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9a7c6c08-2cfc-47e2-81d5-f04ac9c50750.png',
+        'pic1': 'https://images.launchbox-app.com/fbdd5693-b8f6-47e2-a8b0-4be39b2d977f.jpg',
         #'snd0':
     },
     'SLPM66869': {
         'id': 'SLPM66869',
         'title': 'Need for Speed - Carbon',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66869/SLPM-66869-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/9a7c6c08-2cfc-47e2-81d5-f04ac9c50750.png',
+        'pic1': 'https://images.launchbox-app.com/fbdd5693-b8f6-47e2-a8b0-4be39b2d977f.jpg',
         #'snd0':
     },
     'SLAJ25091': {
         'id': 'SLAJ25091',
         'title': "Need for Speed - Carbon - Collector's Edition",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25091.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35786,7 +35786,7 @@ games_ntsc_j = {
     'SLKA25185': {
         'id': 'SLKA25185',
         'title': "Need for Speed - Carbon - Collector's Edition",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25185.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35795,46 +35795,46 @@ games_ntsc_j = {
         'id': 'SLKA25411',
         'title': 'Need for Speed - ProStreet',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/fef2a529-b77d-4584-a1f0-40287e7554ba.png',
+        'pic1': 'https://images.launchbox-app.com/efb2fd24-7070-40c0-a1c4-59236dc7399e.jpg',
         #'snd0':
     },
     'SLKA25446': {
         'id': 'SLKA25446',
         'title': 'Need for Speed - Undercover',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/6db37f1c-a8ae-40ff-8634-df4ae099a9b9.png',
+        'pic1': 'https://images.launchbox-app.com/ecdc9026-6949-4e74-9c8f-0f3a9f88c2e5.jpg',
         #'snd0':
     },
     'SLPM55127': {
         'id': 'SLPM55127',
         'title': 'Need for Speed - Undercover',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/6db37f1c-a8ae-40ff-8634-df4ae099a9b9.png',
+        'pic1': 'https://images.launchbox-app.com/ecdc9026-6949-4e74-9c8f-0f3a9f88c2e5.jpg',
         #'snd0':
     },
     'SLPM65471': {
         'id': 'SLPM65471',
         'title': 'Need for Speed - Underground',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65471/SLPM-65471-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/574a23d2-d382-459b-9ba5-9b653a2a9ee0.png',
+        'pic1': 'https://images.launchbox-app.com/5e52e176-ce9d-43f9-9417-be6a76caecfd.jpg',
         #'snd0':
     },
     'SLAJ25054': {
         'id': 'SLAJ25054',
         'title': 'Need for Speed - Underground 2',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/b60dfa15-7b90-4eb4-9067-fb8608a2b023.png',
+        'pic1': 'https://images.launchbox-app.com/r2_540549c7-2760-413b-94c0-31a2fe7e730a.jpg',
         #'snd0':
     },
     'SLPM65614': {
         'id': 'SLPM65614',
         'title': 'Need for Speed - Underground J',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65614.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35842,7 +35842,7 @@ games_ntsc_j = {
     'SLPM66592': {
         'id': 'SLPM66592',
         'title': 'Negima! 3-jikanme - Koi to Mahou to Sekaiju Densetsu! (Engeki-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66592/SLPM-66592-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35850,7 +35850,7 @@ games_ntsc_j = {
     'SLPM66593': {
         'id': 'SLPM66593',
         'title': 'Negima! 3-jikanme - Koi to Mahou to Sekaiju Densetsu! (Live-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66593/SLPM-66593-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35858,7 +35858,7 @@ games_ntsc_j = {
     'SLPM66705': {
         'id': 'SLPM66705',
         'title': 'Negima! Dream Tactic - Yume Miru Otome wa Princess (Diva-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66705/SLPM-66705-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35866,7 +35866,7 @@ games_ntsc_j = {
     'SLPM66704': {
         'id': 'SLPM66704',
         'title': 'Negima! Dream Tactic - Yume Miru Otome wa Princess (Prima-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66704/SLPM-66704-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35874,7 +35874,7 @@ games_ntsc_j = {
     'SLPM66340': {
         'id': 'SLPM66340',
         'title': 'Neo Angelique',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66340/SLPM-66340-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35882,7 +35882,7 @@ games_ntsc_j = {
     'SLPM66758': {
         'id': 'SLPM66758',
         'title': 'Neo Angelique',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66758/SLPM-66758-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35906,7 +35906,7 @@ games_ntsc_j = {
     'SLPM66956': {
         'id': 'SLPM66956',
         'title': 'Neo Angelique - Full Voice',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66956/SLPM-66956-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35914,7 +35914,7 @@ games_ntsc_j = {
     'SLPS25016': {
         'id': 'SLPS25016',
         'title': 'Neo Atlas III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25016/SLPS-25016-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35922,7 +35922,7 @@ games_ntsc_j = {
     'SLPS25176': {
         'id': 'SLPS25176',
         'title': 'Neo Atlas III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25176/SLPS-25176-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -35931,32 +35931,32 @@ games_ntsc_j = {
         'id': 'SLKA25227',
         'title': 'Neo Contra',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/ef38540a-1e69-4dd7-ba29-5994a84f811f.png',
+        'pic1': 'https://images.launchbox-app.com/02e31eaa-4a08-44ea-ab39-1d6b2b9c6d1e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iFdeXJF1We8',
     },
     'SLPM65752': {
         'id': 'SLPM65752',
         'title': 'Neo Contra',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65752/SLPM-65752-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ef38540a-1e69-4dd7-ba29-5994a84f811f.png',
+        'pic1': 'https://images.launchbox-app.com/02e31eaa-4a08-44ea-ab39-1d6b2b9c6d1e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iFdeXJF1We8',
     },
     'SLPM65990': {
         'id': 'SLPM65990',
         'title': 'Neo Contra',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65990/SLPM-65990-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/ef38540a-1e69-4dd7-ba29-5994a84f811f.png',
+        'pic1': 'https://images.launchbox-app.com/02e31eaa-4a08-44ea-ab39-1d6b2b9c6d1e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=iFdeXJF1We8',
     },
     'SLPS25737': {
         'id': 'SLPS25737',
         'title': 'NeoGeo Battle Coliseum',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25737/SLPS-25737-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/05551a16-18e0-4e79-8070-c8befd3d51a5.png',
+        'pic1': 'https://images.launchbox-app.com/30914e2b-40f8-43ad-9f73-e093e9cb0973.jpg',
         #'snd0':
     },
     'SLPS25936': {
@@ -35994,7 +35994,7 @@ games_ntsc_j = {
     'SLPS25610': {
         'id': 'SLPS25610',
         'title': 'NeoGeo Online Collection Vol. 4 - Ryuuko no Ken - Ten Chi Jin',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25610/SLPS-25610-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36026,7 +36026,7 @@ games_ntsc_j = {
     'SLPM66860': {
         'id': 'SLPM66860',
         'title': 'Nettai Teikiatsu Shoujo (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66860/SLPM-66860-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36034,7 +36034,7 @@ games_ntsc_j = {
     'SLPS25256': {
         'id': 'SLPS25256',
         'title': 'Never 7 - The End of Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25256/SLPS-25256-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36042,7 +36042,7 @@ games_ntsc_j = {
     'SLPM66552': {
         'id': 'SLPM66552',
         'title': 'Neverland Kenkyuushi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66552/SLPM-66552-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36050,7 +36050,7 @@ games_ntsc_j = {
     'SLPM66694': {
         'id': 'SLPM66694',
         'title': 'Nickelodeon SpongeBob SquarePants',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66694/SLPM-66694-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36058,7 +36058,7 @@ games_ntsc_j = {
     'SCKA20098': {
         'id': 'SCKA20098',
         'title': 'Nickelodeon SpongeBob SquarePants - Creature from the Krusty Krab',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20098.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36066,7 +36066,7 @@ games_ntsc_j = {
     'SLKA25272': {
         'id': 'SLKA25272',
         'title': 'Nickelodeon Tak 2 - The Staff of Dreams',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25272.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36074,7 +36074,7 @@ games_ntsc_j = {
     'SLPM66936': {
         'id': 'SLPM66936',
         'title': 'Night Wizard the Video Game - Denial of the World',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66936/SLPM-66936-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36082,7 +36082,7 @@ games_ntsc_j = {
     'SLPM66926': {
         'id': 'SLPM66926',
         'title': 'Nights into Dreams...',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66926.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36090,7 +36090,7 @@ games_ntsc_j = {
     'SLPM62099': {
         'id': 'SLPM62099',
         'title': 'Nihon Sumou Kyoukai Kounin - Nihon Oozumou - Kakutou-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62099/SLPM-62099-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36098,26 +36098,26 @@ games_ntsc_j = {
     'SCPS51014': {
         'id': 'SCPS51014',
         'title': 'Ninja Assault',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-51014.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f1a089d-e6b0-447a-8ee0-32e04b0dd228.png',
+        'pic1': 'https://images.launchbox-app.com/r2_7102056b-add3-4ea1-9046-ec117fd711fa.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tqpQ9XLtHZM',
     },
     'SCPS56015': {
         'id': 'SCPS56015',
         'title': 'Ninja Assault',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56015.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f1a089d-e6b0-447a-8ee0-32e04b0dd228.png',
+        'pic1': 'https://images.launchbox-app.com/r2_7102056b-add3-4ea1-9046-ec117fd711fa.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tqpQ9XLtHZM',
     },
     'SLPS20218': {
         'id': 'SLPS20218',
         'title': 'Ninja Assault',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20218/SLPS-20218-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/2f1a089d-e6b0-447a-8ee0-32e04b0dd228.png',
+        'pic1': 'https://images.launchbox-app.com/r2_7102056b-add3-4ea1-9046-ec117fd711fa.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tqpQ9XLtHZM',
     },
     'SLPM55268': {
         'id': 'SLPM55268',
@@ -36138,7 +36138,7 @@ games_ntsc_j = {
     'SLPM65961': {
         'id': 'SLPM65961',
         'title': 'North Wind - Eien no Yakusoku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65961/SLPM-65961-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36146,7 +36146,7 @@ games_ntsc_j = {
     'SLPM55192': {
         'id': 'SLPM55192',
         'title': 'Nuga-Cel! Nurture Garment Celebration',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55192.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36154,7 +36154,7 @@ games_ntsc_j = {
     'SLPM65457': {
         'id': 'SLPM65457',
         'title': 'Nurse Witch Komugi-chan - Maji-Karte',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65457/SLPM-65457-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36162,7 +36162,7 @@ games_ntsc_j = {
     'SCKA20114': {
         'id': 'SCKA20114',
         'title': 'Obscure II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20114.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36170,31 +36170,31 @@ games_ntsc_j = {
     'SCKA20107': {
         'id': 'SCKA20107',
         'title': 'Odin Sphere',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20107/SCKA-20107-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/52a8c99a-5cb8-4350-bd99-7906ab7f225c.png',
+        'pic1': 'https://images.launchbox-app.com/44966cfe-9c83-4647-8157-d5146f1e45ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VI3zDIpLVjk&list=PLWdUkdaN3GL21Pm3S_FoTTJvt_iMxP50A&index=1',
     },
     'SLPM66474': {
         'id': 'SLPM66474',
         'title': 'Odin Sphere',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66474/SLPM-66474-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/52a8c99a-5cb8-4350-bd99-7906ab7f225c.png',
+        'pic1': 'https://images.launchbox-app.com/44966cfe-9c83-4647-8157-d5146f1e45ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VI3zDIpLVjk&list=PLWdUkdaN3GL21Pm3S_FoTTJvt_iMxP50A&index=1',
     },
     'SLPM74259': {
         'id': 'SLPM74259',
         'title': 'Odin Sphere',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74259/SLPM-74259-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/52a8c99a-5cb8-4350-bd99-7906ab7f225c.png',
+        'pic1': 'https://images.launchbox-app.com/44966cfe-9c83-4647-8157-d5146f1e45ce.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=VI3zDIpLVjk&list=PLWdUkdaN3GL21Pm3S_FoTTJvt_iMxP50A&index=1',
     },
     'SLPM66726': {
         'id': 'SLPM66726',
         'title': 'Ojousama Kumikyoku - Sweet Concert',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66726/SLPM-66726-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36202,7 +36202,7 @@ games_ntsc_j = {
     'SLPM66385': {
         'id': 'SLPM66385',
         'title': 'Omoi no Kakera - Close to',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66385/SLPM-66385-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36210,7 +36210,7 @@ games_ntsc_j = {
     'SLPS25173': {
         'id': 'SLPS25173',
         'title': 'Omoide ni Kawaru Kimi - Memories Off',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25173/SLPS-25173-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36218,7 +36218,7 @@ games_ntsc_j = {
     'SLKA25299': {
         'id': 'SLKA25299',
         'title': 'One Piece - Grand Battle! Rush',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25299.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36226,7 +36226,7 @@ games_ntsc_j = {
     'SLPS25473': {
         'id': 'SLPS25473',
         'title': 'One Piece - Grand Battle! Rush',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25473/SLPS-25473-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36234,7 +36234,7 @@ games_ntsc_j = {
     'SLKA25351': {
         'id': 'SLKA25351',
         'title': 'One Piece - Pirates Carnival',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25351.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36242,7 +36242,7 @@ games_ntsc_j = {
     'SLPS25576': {
         'id': 'SLPS25576',
         'title': 'One Piece - Pirates Carnival',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25576/SLPS-25576-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36250,7 +36250,7 @@ games_ntsc_j = {
     'SLPS25583': {
         'id': 'SLPS25583',
         'title': 'One Piece - Pirates Carnival (Multi Tap Doukonban) (SCPH-10090)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25583/SLPS-25583-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36258,7 +36258,7 @@ games_ntsc_j = {
     'SLPS25584': {
         'id': 'SLPS25584',
         'title': 'One Piece - Pirates Carnival (Multi Tap Doukonban) (SCPH-70120)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25584/SLPS-25584-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36266,7 +36266,7 @@ games_ntsc_j = {
     'SLKA25208': {
         'id': 'SLKA25208',
         'title': 'One Piece - Round the Land!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25208.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36274,7 +36274,7 @@ games_ntsc_j = {
     'SLPS25382': {
         'id': 'SLPS25382',
         'title': 'One Piece - Round the Land!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25382.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36282,39 +36282,39 @@ games_ntsc_j = {
     'SLPM65010': {
         'id': 'SLPM65010',
         'title': 'Onimusha',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65010.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_0a10732f-cc64-4539-be6b-b95ebf11a78f.png',
+        'pic1': 'https://images.launchbox-app.com/432ead06-bd5b-4e78-89f3-55e325b089e6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uWdZ6rC0avU',
     },
     'SLPM66501': {
         'id': 'SLPM66501',
         'title': 'Onimusha',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66501/SLPM-66501-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_0a10732f-cc64-4539-be6b-b95ebf11a78f.png',
+        'pic1': 'https://images.launchbox-app.com/432ead06-bd5b-4e78-89f3-55e325b089e6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=uWdZ6rC0avU',
     },
     'SLPM65101': {
         'id': 'SLPM65101',
         'title': 'Onimusha 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65101.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_fd230ac1-af42-4ab9-a75b-399a936409e4.jpg',
         #'snd0':
     },
     'SLPM66504': {
         'id': 'SLPM66504',
         'title': 'Onimusha 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66504.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/r2_fd230ac1-af42-4ab9-a75b-399a936409e4.jpg',
         #'snd0':
     },
     'SLPM65100': {
         'id': 'SLPM65100',
         'title': 'Onimusha 2 (Shokai Press-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65100.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36322,7 +36322,7 @@ games_ntsc_j = {
     'SLPM65413': {
         'id': 'SLPM65413',
         'title': 'Onimusha 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65413.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36330,7 +36330,7 @@ games_ntsc_j = {
     'SLPM65411': {
         'id': 'SLPM65411',
         'title': 'Onimusha Buraiden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65411.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36338,7 +36338,7 @@ games_ntsc_j = {
     'SLPM62195': {
         'id': 'SLPM62195',
         'title': 'Online Games - Dai Guru Guru Onsen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62195/SLPM-62195-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36346,7 +36346,7 @@ games_ntsc_j = {
     'SLPS25150': {
         'id': 'SLPS25150',
         'title': 'Only You - Rebel Cross',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25150/SLPS-25150-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36354,7 +36354,7 @@ games_ntsc_j = {
     'SLPS25237': {
         'id': 'SLPS25237',
         'title': 'Only You - Rebel Cross',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25237/SLPS-25237-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36362,7 +36362,7 @@ games_ntsc_j = {
     'SLPS20417': {
         'id': 'SLPS20417',
         'title': 'Onmyou Taisenki - Byakko Enbu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20417/SLPS-20417-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36370,7 +36370,7 @@ games_ntsc_j = {
     'SLPS20416': {
         'id': 'SLPS20416',
         'title': 'Onmyou Taisenki - Byakko Enbu (EyeToy Camera Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20416/SLPS-20416-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36378,7 +36378,7 @@ games_ntsc_j = {
     'SLPS25501': {
         'id': 'SLPS25501',
         'title': 'Onmyou Taisenki - Hasha no In',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25501/SLPS-25501-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36386,7 +36386,7 @@ games_ntsc_j = {
     'SCKA20095': {
         'id': 'SCKA20095',
         'title': 'Ookami',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20095/SCKA-20095-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36394,7 +36394,7 @@ games_ntsc_j = {
     'SLPM66375': {
         'id': 'SLPM66375',
         'title': 'Ookami',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66375/SLPM-66375-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36402,7 +36402,7 @@ games_ntsc_j = {
     'SLPM74239': {
         'id': 'SLPM74239',
         'title': 'Ookami',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74239/SLPM-74239-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36410,7 +36410,7 @@ games_ntsc_j = {
     'SLPM66441': {
         'id': 'SLPM66441',
         'title': 'Oookuki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66441/SLPM-66441-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36418,7 +36418,7 @@ games_ntsc_j = {
     'SCPS15039': {
         'id': 'SCPS15039',
         'title': "Operator's Side",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15039/SCPS-15039-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36426,7 +36426,7 @@ games_ntsc_j = {
     'SCPS15038': {
         'id': 'SCPS15038',
         'title': "Operator's Side (Doukonban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15038/SCPS-15038-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36434,7 +36434,7 @@ games_ntsc_j = {
     'SCPS19213': {
         'id': 'SCPS19213',
         'title': "Operator's Side (Doukonban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19213/SCPS-19213-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36442,7 +36442,7 @@ games_ntsc_j = {
     'SLPS25767': {
         'id': 'SLPS25767',
         'title': 'Orange Honey - Boku wa Kimi ni Koi shiteru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25767/SLPS-25767-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36450,7 +36450,7 @@ games_ntsc_j = {
     'SLPS25859': {
         'id': 'SLPS25859',
         'title': 'Orange Honey - Boku wa Kimi ni Koi shiteru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25859/SLPS-25859-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36458,7 +36458,7 @@ games_ntsc_j = {
     'SLPS25766': {
         'id': 'SLPS25766',
         'title': 'Orange Honey - Boku wa Kimi ni Koi shiteru (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25766/SLPS-25766-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36466,7 +36466,7 @@ games_ntsc_j = {
     'SLPM65525': {
         'id': 'SLPM65525',
         'title': 'Orange Pocket - Root',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65525/SLPM-65525-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36474,7 +36474,7 @@ games_ntsc_j = {
     'SLPM65524': {
         'id': 'SLPM65524',
         'title': 'Orange Pocket - Root (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65524/SLPM-65524-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36482,7 +36482,7 @@ games_ntsc_j = {
     'SLPM65056': {
         'id': 'SLPM65056',
         'title': 'Ore ga Kantoku da! Volume 2 - Gekitou Pennant Race',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65056/SLPM-65056-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36490,7 +36490,7 @@ games_ntsc_j = {
     'SLPS25796': {
         'id': 'SLPS25796',
         'title': 'Ore no Shita de Agake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25796/SLPS-25796-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36498,7 +36498,7 @@ games_ntsc_j = {
     'SLPM62660': {
         'id': 'SLPM62660',
         'title': 'Oretachi Geesen Zoku - Super Volleyball',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62660/SLPM-62660-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36506,7 +36506,7 @@ games_ntsc_j = {
     'SLPM65535': {
         'id': 'SLPM65535',
         'title': 'Oshiete! Popotan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65535/SLPM-65535-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36514,7 +36514,7 @@ games_ntsc_j = {
     'SLPM55220': {
         'id': 'SLPM55220',
         'title': 'Osouji Sentai Clean Keeper H',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55220/SLPM-55220-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36522,7 +36522,7 @@ games_ntsc_j = {
     'SLPM66508': {
         'id': 'SLPM66508',
         'title': 'Otome no Jijou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66508/SLPM-66508-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36530,7 +36530,7 @@ games_ntsc_j = {
     'SLPM66165': {
         'id': 'SLPM66165',
         'title': 'Otome wa Boku ni Koishiteru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66165/SLPM-66165-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36538,7 +36538,7 @@ games_ntsc_j = {
     'SLPM66238': {
         'id': 'SLPM66238',
         'title': 'Otome-teki Koi Kakumei - Love Revo!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66238/SLPM-66238-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36554,7 +36554,7 @@ games_ntsc_j = {
     'SLPM66237': {
         'id': 'SLPM66237',
         'title': 'Otome-teki Koi Kakumei - Love Revo!! (Love Revo Box)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66237/SLPM-66237-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36562,7 +36562,7 @@ games_ntsc_j = {
     'SLPM62549': {
         'id': 'SLPM62549',
         'title': 'Otona no Gal-jong - Kimi ni Haneman!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62549/SLPM-62549-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36570,7 +36570,7 @@ games_ntsc_j = {
     'SLPM66194': {
         'id': 'SLPM66194',
         'title': 'Otona no Gal-jong 2 - Koishite Bai Man!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66194/SLPM-66194-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36578,7 +36578,7 @@ games_ntsc_j = {
     'SCPS11024': {
         'id': 'SCPS11024',
         'title': 'Otostaz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11024/SCPS-11024-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36586,7 +36586,7 @@ games_ntsc_j = {
     'SCPS55023': {
         'id': 'SCPS55023',
         'title': 'Otostaz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55023.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36594,7 +36594,7 @@ games_ntsc_j = {
     'SCPS56004': {
         'id': 'SCPS56004',
         'title': 'Otostaz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56004.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36602,7 +36602,7 @@ games_ntsc_j = {
     'SLPM66406': {
         'id': 'SLPM66406',
         'title': 'Ouka - Kokoro Kagayakaseru Sakura',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66406/SLPM-66406-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36610,7 +36610,7 @@ games_ntsc_j = {
     'SLPM66628': {
         'id': 'SLPM66628',
         'title': 'OutRun 2 SP',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66628.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36618,23 +36618,23 @@ games_ntsc_j = {
     'SCPS15017': {
         'id': 'SCPS15017',
         'title': 'PaRappa the Rapper 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15017/SCPS-15017-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//4361b828-9246-4aba-836a-e44634f90e53.png',
+        'pic1': 'https://images.launchbox-app.com//2b1a7898-3231-4867-b18f-2af3ce4c116e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1orOSFIcyq4',
     },
     'SCPS19201': {
         'id': 'SCPS19201',
         'title': 'PaRappa the Rapper 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19201/SCPS-19201-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//4361b828-9246-4aba-836a-e44634f90e53.png',
+        'pic1': 'https://images.launchbox-app.com//2b1a7898-3231-4867-b18f-2af3ce4c116e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1orOSFIcyq4',
     },
     'SLPM62739': {
         'id': 'SLPM62739',
         'title': 'Pachi-Slot Kanzen Kouryaku - Slot Genjin, Onihama Bakusou Gurentai - Gekitou-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62739/SLPM-62739-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36642,7 +36642,7 @@ games_ntsc_j = {
     'SLPM62620': {
         'id': 'SLPM62620',
         'title': 'Pachi-Slot Winning Post',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62620/SLPM-62620-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36650,7 +36650,7 @@ games_ntsc_j = {
     'SLPM55280': {
         'id': 'SLPM55280',
         'title': 'Palais de Reine',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55280/SLPM-55280-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36658,7 +36658,7 @@ games_ntsc_j = {
     'SLPM66817': {
         'id': 'SLPM66817',
         'title': 'Palais de Reine',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66817/SLPM-66817-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36666,7 +36666,7 @@ games_ntsc_j = {
     'SLPM55269': {
         'id': 'SLPM55269',
         'title': 'Pandora - Kimi no Namae o Boku wa Shiru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55269/SLPM-55269-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36674,7 +36674,7 @@ games_ntsc_j = {
     'SLPS25148': {
         'id': 'SLPS25148',
         'title': 'Panel Quiz Attack 25',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25148/SLPS-25148-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36682,7 +36682,7 @@ games_ntsc_j = {
     'SLPS25187': {
         'id': 'SLPS25187',
         'title': 'Panel Quiz Attack 25',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25187/SLPS-25187-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36690,7 +36690,7 @@ games_ntsc_j = {
     'SLPM66762': {
         'id': 'SLPM66762',
         'title': 'Panic Palette',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66762/SLPM-66762-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36698,7 +36698,7 @@ games_ntsc_j = {
     'SLPM66761': {
         'id': 'SLPM66761',
         'title': 'Panic Palette (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66761/SLPM-66761-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36706,7 +36706,7 @@ games_ntsc_j = {
     'SLPM66398': {
         'id': 'SLPM66398',
         'title': 'Parfait - Chocolat Second Style',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66398/SLPM-66398-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36714,7 +36714,7 @@ games_ntsc_j = {
     'SLPM65640': {
         'id': 'SLPM65640',
         'title': 'Patissier na Nyanko - Hatsukoi wa Ichigo Aji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65640/SLPM-65640-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36722,7 +36722,7 @@ games_ntsc_j = {
     'SLPM65639': {
         'id': 'SLPM65639',
         'title': 'Patissier na Nyanko - Hatsukoi wa Ichigo Aji (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65639/SLPM-65639-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36730,7 +36730,7 @@ games_ntsc_j = {
     'SLPM66445': {
         'id': 'SLPM66445',
         'title': 'Persona 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66445/SLPM-66445-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36738,7 +36738,7 @@ games_ntsc_j = {
     'SLPM66690': {
         'id': 'SLPM66690',
         'title': 'Persona 3 FES',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66690/SLPM-66690-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36746,7 +36746,7 @@ games_ntsc_j = {
     'SLPM74277': {
         'id': 'SLPM74277',
         'title': 'Persona 3 FES',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74277/SLPM-74277-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36754,23 +36754,23 @@ games_ntsc_j = {
     'SLKA25337': {
         'id': 'SLKA25337',
         'title': "Peter Jackson's King Kong - The Official Game of the Movie",
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25337.jpg',
+        'pic0': 'https://images.launchbox-app.com/2a491de5-bffe-410f-a3fd-1bb8ae1de23d.png',
+        'pic1': 'https://images.launchbox-app.com/d69f8561-0ded-4887-b001-2220207bc67b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mN7EEy2GZxk',
     },
     'SLPM66211': {
         'id': 'SLPM66211',
         'title': "Peter Jackson's King Kong - The Official Game of the Movie",
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66211/SLPM-66211-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/2a491de5-bffe-410f-a3fd-1bb8ae1de23d.png',
+        'pic1': 'https://images.launchbox-app.com/d69f8561-0ded-4887-b001-2220207bc67b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=mN7EEy2GZxk',
     },
     'SLPM62298': {
         'id': 'SLPM62298',
         'title': 'Petit Copter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62298/SLPM-62298-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36778,7 +36778,7 @@ games_ntsc_j = {
     'SLPM62315': {
         'id': 'SLPM62315',
         'title': 'Petit Copter (Controller Set)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62315/SLPM-62315-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36786,7 +36786,7 @@ games_ntsc_j = {
     'SLPM66945': {
         'id': 'SLPM66945',
         'title': 'Petit Four',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66945/SLPM-66945-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36794,7 +36794,7 @@ games_ntsc_j = {
     'SLPM66944': {
         'id': 'SLPM66944',
         'title': 'Petit Four (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66944.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36802,23 +36802,23 @@ games_ntsc_j = {
     'SLPM66031': {
         'id': 'SLPM66031',
         'title': 'Phantasy Star Universe',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66031/SLPM-66031-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/de7e7f86-5f9b-4cf3-b369-36d31c4dbd61.png',
+        'pic1': 'https://images.launchbox-app.com/41663712-4df0-41f1-b84f-c694fb7d2d00.jpg',
         #'snd0':
     },
     'SLPM74244': {
         'id': 'SLPM74244',
         'title': 'Phantasy Star Universe',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74244/SLPM-74244-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/de7e7f86-5f9b-4cf3-b369-36d31c4dbd61.png',
+        'pic1': 'https://images.launchbox-app.com/41663712-4df0-41f1-b84f-c694fb7d2d00.jpg',
         #'snd0':
     },
     'SLPM65204': {
         'id': 'SLPM65204',
         'title': 'Phantom - Phantom of Inferno',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65204/SLPM-65204-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36826,7 +36826,7 @@ games_ntsc_j = {
     'SLPM65203': {
         'id': 'SLPM65203',
         'title': 'Phantom - Phantom of Inferno (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65203/SLPM-65203-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36842,7 +36842,7 @@ games_ntsc_j = {
     'SLPS20410': {
         'id': 'SLPS20410',
         'title': 'Phantom Kingdom',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20410/SLPS-20410-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36850,7 +36850,7 @@ games_ntsc_j = {
     'SLPS20409': {
         'id': 'SLPS20409',
         'title': 'Phantom Kingdom (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20409/SLPS-20409-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36858,7 +36858,7 @@ games_ntsc_j = {
     'SCPS15005': {
         'id': 'SCPS15005',
         'title': 'Phase Paradox',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15005/SCPS-15005-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36866,7 +36866,7 @@ games_ntsc_j = {
     'SLPM66896': {
         'id': 'SLPM66896',
         'title': 'Pia Carrot e Youkoso!! G.O. Summer Fair',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66896/SLPM-66896-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36874,7 +36874,7 @@ games_ntsc_j = {
     'SLPM55102': {
         'id': 'SLPM55102',
         'title': 'Pia Carrot e Youkoso!! G.P. Gakuen Princess',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55102/SLPM-55102-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36882,7 +36882,7 @@ games_ntsc_j = {
     'SLPM55032': {
         'id': 'SLPM55032',
         'title': 'Piyo-tan - Oyashiki Sennyuu Daisakusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55032/SLPM-55032-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36890,7 +36890,7 @@ games_ntsc_j = {
     'SLPM66412': {
         'id': 'SLPM66412',
         'title': "Pizzicato Polka - Ensa Gen'ya",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66412/SLPM-66412-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36898,7 +36898,7 @@ games_ntsc_j = {
     'SLPM66472': {
         'id': 'SLPM66472',
         'title': 'Planetarian - Chiisa na Hoshi no Yume',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66472/SLPM-66472-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36906,7 +36906,7 @@ games_ntsc_j = {
     'SLPS25639': {
         'id': 'SLPS25639',
         'title': 'Plus Plumb 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25639/SLPS-25639-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36914,7 +36914,7 @@ games_ntsc_j = {
     'SCPS15013': {
         'id': 'SCPS15013',
         'title': "Poinie's Poin",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15013/SCPS-15013-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36922,7 +36922,7 @@ games_ntsc_j = {
     'SCPS55045': {
         'id': 'SCPS55045',
         'title': "Poinie's Poin",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55045.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36930,7 +36930,7 @@ games_ntsc_j = {
     'SLPS25854': {
         'id': 'SLPS25854',
         'title': 'Poison Pink',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25854/SLPS-25854-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36938,7 +36938,7 @@ games_ntsc_j = {
     'SLPS25457': {
         'id': 'SLPS25457',
         'title': 'Ponkotsu Roman Daikatsugeki - Bumpy Trot',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25457/SLPS-25457-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36946,7 +36946,7 @@ games_ntsc_j = {
     'SLPS25683': {
         'id': 'SLPS25683',
         'title': 'Ponkotsu Roman Daikatsugeki - Bumpy Trot',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25683/SLPS-25683-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36954,7 +36954,7 @@ games_ntsc_j = {
     'SLPM66314': {
         'id': 'SLPM66314',
         'title': "Pop'n Music 12 - Iroha",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66314/SLPM-66314-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36962,7 +36962,7 @@ games_ntsc_j = {
     'SLPM62288': {
         'id': 'SLPM62288',
         'title': "Pop'n Music Best Hits!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62288/SLPM-62288-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36970,7 +36970,7 @@ games_ntsc_j = {
     'SLPM62464': {
         'id': 'SLPM62464',
         'title': "Pop'n Taisen Puzzle-dama Online",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62464/SLPM-62464-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36978,7 +36978,7 @@ games_ntsc_j = {
     'SLPM55012': {
         'id': 'SLPM55012',
         'title': 'Ppoi! Hito Natsu no Keiken!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55012/SLPM-55012-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36986,7 +36986,7 @@ games_ntsc_j = {
     'SLPM55011': {
         'id': 'SLPM55011',
         'title': 'Ppoi! Hito Natsu no Keiken! (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55011/SLPM-55011-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -36994,7 +36994,7 @@ games_ntsc_j = {
     'SLPM66890': {
         'id': 'SLPM66890',
         'title': 'Pri-Saga! Princess o Sagase!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66890/SLPM-66890-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37002,7 +37002,7 @@ games_ntsc_j = {
     'SLPM66391': {
         'id': 'SLPM66391',
         'title': 'Prince of Persia - Futatsu no Tamashii',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66391/SLPM-66391-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37010,7 +37010,7 @@ games_ntsc_j = {
     'SCPS15066': {
         'id': 'SCPS15066',
         'title': 'Prince of Persia - Jikan no Suna',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15066/SCPS-15066-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37018,31 +37018,31 @@ games_ntsc_j = {
     'SLKA25247': {
         'id': 'SLKA25247',
         'title': 'Prince of Persia - Warrior Within',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25247.jpg',
+        'pic0': 'https://images.launchbox-app.com/cac7b0b3-12fa-4700-a69f-13c46635c95c.png',
+        'pic1': 'https://images.launchbox-app.com/f4589ebe-1d49-48db-a88a-85c4473591ef.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tezcBWAT0nU&list=PL39A80E0ABBF9D3B8&index=2',
     },
     'SLPM66002': {
         'id': 'SLPM66002',
         'title': 'Prince of Persia - Warrior Within',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66002/SLPM-66002-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/cac7b0b3-12fa-4700-a69f-13c46635c95c.png',
+        'pic1': 'https://images.launchbox-app.com/f4589ebe-1d49-48db-a88a-85c4473591ef.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tezcBWAT0nU&list=PL39A80E0ABBF9D3B8&index=2',
     },
     'SLPM66673': {
         'id': 'SLPM66673',
         'title': 'Prince of Persia - Warrior Within',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66673/SLPM-66673-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/cac7b0b3-12fa-4700-a69f-13c46635c95c.png',
+        'pic1': 'https://images.launchbox-app.com/f4589ebe-1d49-48db-a88a-85c4473591ef.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=tezcBWAT0nU&list=PL39A80E0ABBF9D3B8&index=2',
     },
     'SLPM66285': {
         'id': 'SLPM66285',
         'title': 'Princess Concerto',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66285/SLPM-66285-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37050,7 +37050,7 @@ games_ntsc_j = {
     'SLPM65585': {
         'id': 'SLPM65585',
         'title': "Princess Holiday - Korogaru Ringo Tei Sen'ya Ichiya",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65585/SLPM-65585-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37058,7 +37058,7 @@ games_ntsc_j = {
     'SLPM55195': {
         'id': 'SLPM55195',
         'title': 'Princess Lover! Eternal Love for My Lady (Shokai Gentei Tokubetsu Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55195/SLPM-55195-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37066,7 +37066,7 @@ games_ntsc_j = {
     'SLKA15031': {
         'id': 'SLKA15031',
         'title': 'Princess Maker',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15031/SLKA-15031-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37074,7 +37074,7 @@ games_ntsc_j = {
     'SLPS20361': {
         'id': 'SLPS20361',
         'title': 'Princess Maker',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20361/SLPS-20361-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37082,7 +37082,7 @@ games_ntsc_j = {
     'SLKA15033': {
         'id': 'SLKA15033',
         'title': 'Princess Maker 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15033.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37090,7 +37090,7 @@ games_ntsc_j = {
     'SLPS20393': {
         'id': 'SLPS20393',
         'title': 'Princess Maker 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20393/SLPS-20393-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37098,7 +37098,7 @@ games_ntsc_j = {
     'SLPM65936': {
         'id': 'SLPM65936',
         'title': 'Princess Maker 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65936/SLPM-65936-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37106,7 +37106,7 @@ games_ntsc_j = {
     'SLPM65935': {
         'id': 'SLPM65935',
         'title': "Princess Maker 4 (Collector's Edition)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65935/SLPM-65935-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37114,7 +37114,7 @@ games_ntsc_j = {
     'SLPM66918': {
         'id': 'SLPM66918',
         'title': 'Princess Maker 5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66918/SLPM-66918-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37122,7 +37122,7 @@ games_ntsc_j = {
     'SLPM66973': {
         'id': 'SLPM66973',
         'title': 'Princess Nightmare',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66973/SLPM-66973-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37130,7 +37130,7 @@ games_ntsc_j = {
     'SLPS25694': {
         'id': 'SLPS25694',
         'title': 'Princess Princess - Himetachi no Abunai Houkago',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25694/SLPS-25694-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37138,7 +37138,7 @@ games_ntsc_j = {
     'SLPS25693': {
         'id': 'SLPS25693',
         'title': 'Princess Princess - Himetachi no Abunai Houkago (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25693/SLPS-25693-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37146,7 +37146,7 @@ games_ntsc_j = {
     'SLPM66846': {
         'id': 'SLPM66846',
         'title': 'Prism Ark - Awake',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66846/SLPM-66846-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37154,7 +37154,7 @@ games_ntsc_j = {
     'SLPS25262': {
         'id': 'SLPS25262',
         'title': 'Private Nurse - Maria',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25262/SLPS-25262-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37162,7 +37162,7 @@ games_ntsc_j = {
     'SLPM66316': {
         'id': 'SLPM66316',
         'title': 'Pro Soccer Club o Tsukurou! Europe Championship',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66316.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37178,7 +37178,7 @@ games_ntsc_j = {
     'SLPM65863': {
         'id': 'SLPM65863',
         'title': 'Professional Drift - D1 Grand Prix Series',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65863/SLPM-65863-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37186,7 +37186,7 @@ games_ntsc_j = {
     'SLPM66144': {
         'id': 'SLPM66144',
         'title': 'Professional Drift - D1 Grand Prix Series 2005',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66144/SLPM-66144-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37194,7 +37194,7 @@ games_ntsc_j = {
     'SLPM66020': {
         'id': 'SLPM66020',
         'title': 'Psi-Ops - Psychic Operation',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66020/SLPM-66020-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37202,7 +37202,7 @@ games_ntsc_j = {
     'SLPM62686': {
         'id': 'SLPM62686',
         'title': 'Psikyo Shooting Collection Vol. 2 - Sengoku Ace & Sengoku Blade',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62686/SLPM-62686-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37210,7 +37210,7 @@ games_ntsc_j = {
     'SLPM66235': {
         'id': 'SLPM66235',
         'title': 'Psychic Force Complete',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66235/SLPM-66235-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37218,7 +37218,7 @@ games_ntsc_j = {
     'SLPM65862': {
         'id': 'SLPM65862',
         'title': 'Pure Pure - Mimi to Shippo no Monogatari',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65862/SLPM-65862-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37226,7 +37226,7 @@ games_ntsc_j = {
     'SLPM66814': {
         'id': 'SLPM66814',
         'title': 'Pure x Cure Recovery',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66814/SLPM-66814-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37234,7 +37234,7 @@ games_ntsc_j = {
     'SLPM65532': {
         'id': 'SLPM65532',
         'title': 'Puyo Puyo Fever',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65532.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37242,7 +37242,7 @@ games_ntsc_j = {
     'SLPM74210': {
         'id': 'SLPM74210',
         'title': 'Puyo Puyo Fever',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74210.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37250,7 +37250,7 @@ games_ntsc_j = {
     'SLPM62754': {
         'id': 'SLPM62754',
         'title': 'Puyo Puyo!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62754/SLPM-62754-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37258,7 +37258,7 @@ games_ntsc_j = {
     'SLPM62779': {
         'id': 'SLPM62779',
         'title': 'Puyo Puyo!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62779.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37266,7 +37266,7 @@ games_ntsc_j = {
     'SLPM65986': {
         'id': 'SLPM65986',
         'title': 'Quartett! The Stage of Love (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65986/SLPM-65986-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37274,7 +37274,7 @@ games_ntsc_j = {
     'SLPM66757': {
         'id': 'SLPM66757',
         'title': 'Que - Ancient Leaf no Yousei',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66757/SLPM-66757-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37282,7 +37282,7 @@ games_ntsc_j = {
     'SLPM66756': {
         'id': 'SLPM66756',
         'title': 'Que - Ancient Leaf no Yousei (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66756/SLPM-66756-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37290,7 +37290,7 @@ games_ntsc_j = {
     'SLPM66735': {
         'id': 'SLPM66735',
         'title': 'Quilt - Anata to Tsumugu Yume to Koi no Dress',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66735/SLPM-66735-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37298,7 +37298,7 @@ games_ntsc_j = {
     'SLPM66734': {
         'id': 'SLPM66734',
         'title': 'Quilt - Anata to Tsumugu Yume to Koi no Dress (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66734/SLPM-66734-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37314,7 +37314,7 @@ games_ntsc_j = {
     'SLPS25300': {
         'id': 'SLPS25300',
         'title': 'R-Racing Evolution - Life in the Fast Lane',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25300.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37322,39 +37322,39 @@ games_ntsc_j = {
     'SCKA20009': {
         'id': 'SCKA20009',
         'title': 'R-Type Final',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20009.jpg',
+        'pic0': 'https://images.launchbox-app.com//c65fd915-fbb0-49fa-9ca8-0d37b6caa0ef.png',
+        'pic1': 'https://images.launchbox-app.com//e59c7e8b-d979-4cf4-a140-abc7142bbbff.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=n-IoVZMzlAk&list=PLTmomcjY1VRye3aVPpRL9zSTFzvBgXDxD&index=1',
     },
     'SLPS25247': {
         'id': 'SLPS25247',
         'title': 'R-Type Final',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25247/SLPS-25247-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//c65fd915-fbb0-49fa-9ca8-0d37b6caa0ef.png',
+        'pic1': 'https://images.launchbox-app.com//e59c7e8b-d979-4cf4-a140-abc7142bbbff.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=n-IoVZMzlAk&list=PLTmomcjY1VRye3aVPpRL9zSTFzvBgXDxD&index=1',
     },
     'SLPS73244': {
         'id': 'SLPS73244',
         'title': 'R-Type Final',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73244/SLPS-73244-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//c65fd915-fbb0-49fa-9ca8-0d37b6caa0ef.png',
+        'pic1': 'https://images.launchbox-app.com//e59c7e8b-d979-4cf4-a140-abc7142bbbff.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=n-IoVZMzlAk&list=PLTmomcjY1VRye3aVPpRL9zSTFzvBgXDxD&index=1',
     },
     'SLPM62044': {
         'id': 'SLPM62044',
         'title': 'RC Revenge Pro',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_4d81647c-5ee9-4dc5-a343-1c8e4701d6b3.jpg',
+        'pic0': 'https://images.launchbox-app.com/1d240cfa-1f4d-4bc5-8845-f2d5778b8dbe.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66043': {
         'id': 'SLPM66043',
         'title': 'Racing Game - Chuui!!!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66043/SLPM-66043-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37362,7 +37362,7 @@ games_ntsc_j = {
     'SLPM66703': {
         'id': 'SLPM66703',
         'title': 'Racing Game - Chuui!!!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66703/SLPM-66703-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37370,15 +37370,15 @@ games_ntsc_j = {
     'SLPM65800': {
         'id': 'SLPM65800',
         'title': 'Radiata Stories',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65800.jpg',
+        'pic0': 'https://images.launchbox-app.com//c7c33778-147b-479e-b644-f0e50dce046e.png',
+        'pic1': 'https://images.launchbox-app.com//b1be1e3b-dfb0-41e6-9039-1a15847e4b2d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=XKdRJ4Hoosc&list=PLlGnorbnEvSn-WRjYB3-o0ikljgkyoRhm&index=1',
     },
     'SLPM65637': {
         'id': 'SLPM65637',
         'title': 'Rakugaki Oukoku 2 - Maou-jou no Tatakai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65637/SLPM-65637-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37386,7 +37386,7 @@ games_ntsc_j = {
     'SLPM66355': {
         'id': 'SLPM66355',
         'title': 'Rakugaki Oukoku 2 - Maou-jou no Tatakai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66355/SLPM-66355-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37394,7 +37394,7 @@ games_ntsc_j = {
     'SLPM66084': {
         'id': 'SLPM66084',
         'title': 'Ramune - Garasu-bin ni Utsuru Umi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66084/SLPM-66084-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37403,41 +37403,41 @@ games_ntsc_j = {
         'id': 'PBPX95516',
         'title': 'Ratchet & Clank',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//e31b92fe-d693-4beb-aa0b-a15e0a8fabc2.png',
+        'pic1': 'https://images.launchbox-app.com//5f23971d-d991-43c3-bee9-2aabf9cfbc19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ti-jrTI0tpM&list=PLwxLlSv5mvIa1WGSK3wH3o2Y9I4D-rqFi&index=1',
     },
     'SCPS15037': {
         'id': 'SCPS15037',
         'title': 'Ratchet & Clank',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15037/SCPS-15037-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//e31b92fe-d693-4beb-aa0b-a15e0a8fabc2.png',
+        'pic1': 'https://images.launchbox-app.com//5f23971d-d991-43c3-bee9-2aabf9cfbc19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ti-jrTI0tpM&list=PLwxLlSv5mvIa1WGSK3wH3o2Y9I4D-rqFi&index=1',
     },
     'SCPS19211': {
         'id': 'SCPS19211',
         'title': 'Ratchet & Clank',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19211/SCPS-19211-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//e31b92fe-d693-4beb-aa0b-a15e0a8fabc2.png',
+        'pic1': 'https://images.launchbox-app.com//5f23971d-d991-43c3-bee9-2aabf9cfbc19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ti-jrTI0tpM&list=PLwxLlSv5mvIa1WGSK3wH3o2Y9I4D-rqFi&index=1',
     },
     'SCPS19316': {
         'id': 'SCPS19316',
         'title': 'Ratchet & Clank',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19316/SCPS-19316-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//e31b92fe-d693-4beb-aa0b-a15e0a8fabc2.png',
+        'pic1': 'https://images.launchbox-app.com//5f23971d-d991-43c3-bee9-2aabf9cfbc19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Ti-jrTI0tpM&list=PLwxLlSv5mvIa1WGSK3wH3o2Y9I4D-rqFi&index=1',
     },
     'SLKA25078': {
         'id': 'SLKA25078',
         'title': 'Rayman 3 - Hoodlum Havoc',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25078.jpg',
+        'pic0': 'https://images.launchbox-app.com//37e0826d-90ba-4d86-b457-24286039b4be.png',
+        'pic1': 'https://images.launchbox-app.com//dd5d464e-e40b-4558-9348-9d89f4b0672f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=QRfs9K2GDBk&list=PLH834K1pkcjKh6Kj486a-AEE-GwahwJoR&index=1',
     },
     'SLPS25029': {
         'id': 'SLPS25029',
@@ -37450,7 +37450,7 @@ games_ntsc_j = {
     'SLPM55104': {
         'id': 'SLPM55104',
         'title': 'Real Rode',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55104/SLPM-55104-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37458,7 +37458,7 @@ games_ntsc_j = {
     'SLPM66029': {
         'id': 'SLPM66029',
         'title': 'Realize - Panorama Luminary',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66029/SLPM-66029-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37466,7 +37466,7 @@ games_ntsc_j = {
     'SLPS25094': {
         'id': 'SLPS25094',
         'title': 'Reavel Fantasia - Mariel to Yousei Monogatari',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25094/SLPS-25094-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37474,7 +37474,7 @@ games_ntsc_j = {
     'SLPS25201': {
         'id': 'SLPS25201',
         'title': 'Reavel Fantasia - Mariel to Yousei Monogatari',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25201/SLPS-25201-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37482,10 +37482,10 @@ games_ntsc_j = {
     'SLPM65854': {
         'id': 'SLPM65854',
         'title': 'Red Dead Revolver',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65854/SLPM-65854-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//aee89c14-8c77-45a8-8f94-f962958565cb.png',
+        'pic1': 'https://images.launchbox-app.com//b1da7709-9f0a-4ae5-8e2c-0acc2564aed6.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=7kjbGwyMr2k&list=PL661B491F8CB94F2D&index=1',
     },
     'SLPM65945': {
         'id': 'SLPM65945',
@@ -37498,15 +37498,15 @@ games_ntsc_j = {
     'SLKA25011': {
         'id': 'SLKA25011',
         'title': 'Reign of Fire',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25011.jpg',
+        'pic0': 'https://images.launchbox-app.com/b9f425e2-b4bf-40bd-af1b-12a79a2d0a30.png',
+        'pic1': 'https://images.launchbox-app.com/045c28a4-33ab-49ed-b19a-4bbced226a89.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=GZG7kcYLcFY',
     },
     'SLPM65004': {
         'id': 'SLPM65004',
         'title': 'Reiselied - Ephemeral Fantasia',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65004/SLPM-65004-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37514,7 +37514,7 @@ games_ntsc_j = {
     'SLPM65550': {
         'id': 'SLPM65550',
         'title': 'Remember 11 - The Age of Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65550/SLPM-65550-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37522,7 +37522,7 @@ games_ntsc_j = {
     'SLPM55087': {
         'id': 'SLPM55087',
         'title': 'Remember 11 - The Age of Infinity (Infinity Plus)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55087/SLPM-55087-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37530,7 +37530,7 @@ games_ntsc_j = {
     'SLPM65549': {
         'id': 'SLPM65549',
         'title': 'Remember 11 - The Age of Infinity (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65549/SLPM-65549-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37538,15 +37538,15 @@ games_ntsc_j = {
     'SLAJ25073': {
         'id': 'SLAJ25073',
         'title': 'Resident Evil 4',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25073.jpg',
+        'pic0': 'https://images.launchbox-app.com/b3e0c1ca-e287-40cd-bc15-2ec1d6f8774d.png',
+        'pic1': 'https://images.launchbox-app.com/29040f35-0540-4998-8196-64ac72191507.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=hNQ7Li2vfis&list=PLAs1Kha_R9dIvc0eE-BYV765HqlUTLni6&index=1',
     },
     'SLPM62680': {
         'id': 'SLPM62680',
         'title': 'Rilakkuma - Ojama shite masu 2-shuukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62680/SLPM-62680-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37554,7 +37554,7 @@ games_ntsc_j = {
     'SLPM62764': {
         'id': 'SLPM62764',
         'title': 'Rilakkuma - Ojama shite masu 2-shuukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62764/SLPM-62764-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37562,7 +37562,7 @@ games_ntsc_j = {
     'SLPM62679': {
         'id': 'SLPM62679',
         'title': 'Rilakkuma - Ojama shite masu 2-shuukan (Shokai Gentei Nuigurumi Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62679/SLPM-62679-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37570,7 +37570,7 @@ games_ntsc_j = {
     'SLPS25393': {
         'id': 'SLPS25393',
         'title': 'Rim Runners',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25393.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37578,7 +37578,7 @@ games_ntsc_j = {
     'SLPM62340': {
         'id': 'SLPM62340',
         'title': 'Ripuru no Tamago - Apprentice Magician',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62340/SLPM-62340-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37586,7 +37586,7 @@ games_ntsc_j = {
     'SLPM62321': {
         'id': 'SLPM62321',
         'title': 'RoboCop - Aratanaru Kiki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62321.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37594,15 +37594,15 @@ games_ntsc_j = {
     'SLPM66059': {
         'id': 'SLPM66059',
         'title': 'Robots',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66059/SLPM-66059-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/c5c3faeb-b2bc-4f28-b640-1cc0c06dee87.png',
+        'pic1': 'https://images.launchbox-app.com/42f96455-7aa4-4386-8a49-68a77cc67aa7.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=1jcEz8KU-ts',
     },
     'SLPM62491': {
         'id': 'SLPM62491',
         'title': 'Rockman - Power Battle Fighters',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62491/SLPM-62491-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37610,7 +37610,7 @@ games_ntsc_j = {
     'SLPM65643': {
         'id': 'SLPM65643',
         'title': 'Rockman X - Command Mission',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65643/SLPM-65643-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37618,7 +37618,7 @@ games_ntsc_j = {
     'SLKA25115': {
         'id': 'SLKA25115',
         'title': 'Rockman X7',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25115/SLKA-25115-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37626,7 +37626,7 @@ games_ntsc_j = {
     'SLPM65331': {
         'id': 'SLPM65331',
         'title': 'Rockman X7',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65331.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37634,7 +37634,7 @@ games_ntsc_j = {
     'SLPM65730': {
         'id': 'SLPM65730',
         'title': 'Rockman X8',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65730/SLPM-65730-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37642,23 +37642,23 @@ games_ntsc_j = {
     'SLPM65463': {
         'id': 'SLPM65463',
         'title': 'Rocky',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65463/SLPM-65463-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/093c87d8-94c3-4886-89a6-22420b5686c0.png',
+        'pic1': 'https://images.launchbox-app.com/8bb9dd0b-8ec9-4bb0-a348-e02d93736478.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=jJLNAckVPZM',
     },
     'SCPS15102': {
         'id': 'SCPS15102',
         'title': 'Rogue Galaxy',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//cf7f8d25-cd4e-46cf-83bf-103ad3b8f530.png',
+        'pic1': 'https://images.launchbox-app.com//065d3a5c-d304-442c-a3ca-6cdf96abe937.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2u__o9-znQU&list=PLFBFF38BB8995B23A&index=1',
     },
     'SCPS17013': {
         'id': 'SCPS17013',
         'title': "Rogue Galaxy - Director's Cut",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-17013/SCPS-17013-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37666,7 +37666,7 @@ games_ntsc_j = {
     'SCPS19254': {
         'id': 'SCPS19254',
         'title': "Rogue Galaxy - Director's Cut",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19254/SCPS-19254-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37674,15 +37674,15 @@ games_ntsc_j = {
     'SLPM65534': {
         'id': 'SLPM65534',
         'title': 'Rogue Ops',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_8aedb2d9-fb95-437e-bf05-1e62e64f422c.png',
+        'pic0': 'https://images.launchbox-app.com/r2_c95890c4-8b83-41cb-b4c8-e5650fa1b08c.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65920': {
         'id': 'SLPM65920',
         'title': 'Romancing SaGa - Minstrel Song',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65920/SLPM-65920-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37690,7 +37690,7 @@ games_ntsc_j = {
     'SLPM66422': {
         'id': 'SLPM66422',
         'title': 'Romancing SaGa - Minstrel Song',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66422/SLPM-66422-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37698,7 +37698,7 @@ games_ntsc_j = {
     'SLPM65110': {
         'id': 'SLPM65110',
         'title': 'Roommania 203',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65110.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37706,7 +37706,7 @@ games_ntsc_j = {
     'SLPS25130': {
         'id': 'SLPS25130',
         'title': 'Roommate Asami - Okusama wa Joshikousei',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25130.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37714,7 +37714,7 @@ games_ntsc_j = {
     'SLPM55188': {
         'id': 'SLPM55188',
         'title': 'Rosario to Vampire Capu 2 - Koi to Yume no Rhapsodia',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55188/SLPM-55188-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37722,7 +37722,7 @@ games_ntsc_j = {
     'SLPS25727': {
         'id': 'SLPS25727',
         'title': 'Routes PE',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25727.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37730,7 +37730,7 @@ games_ntsc_j = {
     'SLPS25722': {
         'id': 'SLPS25722',
         'title': 'Routes PE (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25722/SLPS-25722-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37738,7 +37738,7 @@ games_ntsc_j = {
     'SLPM66357': {
         'id': 'SLPM66357',
         'title': 'Rozen Maiden - Duellwalzer',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66357/SLPM-66357-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37746,47 +37746,47 @@ games_ntsc_j = {
     'SCAJ20168': {
         'id': 'SCAJ20168',
         'title': 'Rule of Rose',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20168.jpg',
+        'pic0': 'https://images.launchbox-app.com//24f6ba6f-c43f-4a34-8c76-2cbee30401da.png',
+        'pic1': 'https://images.launchbox-app.com//b40407ca-5538-47c4-8de1-094793897bc1.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=cxijYc-IvbE&list=PL4UXm8TvjOPJtZ5d0iJg-fsJFOc5fCOhT&index=1',
     },
     'SCPS15093': {
         'id': 'SCPS15093',
         'title': 'Rule of Rose',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15093.jpg',
+        'pic0': 'https://images.launchbox-app.com//24f6ba6f-c43f-4a34-8c76-2cbee30401da.png',
+        'pic1': 'https://images.launchbox-app.com//b40407ca-5538-47c4-8de1-094793897bc1.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=cxijYc-IvbE&list=PL4UXm8TvjOPJtZ5d0iJg-fsJFOc5fCOhT&index=1',
     },
     'SLKA25234': {
         'id': 'SLKA25234',
         'title': 'Rumble Roses',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25234/SLKA-25234-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/1a01a924-31a5-4687-9254-05ee2ce3960d.jpg',
         #'snd0':
     },
     'SLPM65885': {
         'id': 'SLPM65885',
         'title': 'Rumble Roses',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65885.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/1a01a924-31a5-4687-9254-05ee2ce3960d.jpg',
         #'snd0':
     },
     'SLPM66085': {
         'id': 'SLPM66085',
         'title': 'Rumble Roses',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66085/SLPM-66085-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/1a01a924-31a5-4687-9254-05ee2ce3960d.jpg',
         #'snd0':
     },
     'SLPM65603': {
         'id': 'SLPM65603',
         'title': 'Run Like Hell',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65603/SLPM-65603-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37794,7 +37794,7 @@ games_ntsc_j = {
     'SLPS25108': {
         'id': 'SLPS25108',
         'title': 'Runabout 3 - Neo Age',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25108/SLPS-25108-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37802,7 +37802,7 @@ games_ntsc_j = {
     'SLPM66157': {
         'id': 'SLPM66157',
         'title': 'Rune Princess',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66157/SLPM-66157-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37810,7 +37810,7 @@ games_ntsc_j = {
     'SLPS25685': {
         'id': 'SLPS25685',
         'title': 'Rurouni Kenshin - Meiji Kenkaku Romantan - Enjou! Kyoto Rinne',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25685/SLPS-25685-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37818,7 +37818,7 @@ games_ntsc_j = {
     'SLPS73253': {
         'id': 'SLPS73253',
         'title': 'Rurouni Kenshin - Meiji Kenkaku Romantan - Enjou! Kyoto Rinne',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73253/SLPS-73253-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37826,7 +37826,7 @@ games_ntsc_j = {
     'SLPM66535': {
         'id': 'SLPM66535',
         'title': 'Ryu-Koku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66535/SLPM-66535-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37834,7 +37834,7 @@ games_ntsc_j = {
     'SLPM66534': {
         'id': 'SLPM66534',
         'title': 'Ryu-Koku (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66534/SLPM-66534-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37842,39 +37842,39 @@ games_ntsc_j = {
     'SLPM66168': {
         'id': 'SLPM66168',
         'title': 'Ryuu ga Gotoku',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66168.jpg',
+        'pic0': 'https://images.launchbox-app.com/1067c941-cac8-493d-a839-2aa0c0fba2ec.png',
+        'pic1': 'https://images.launchbox-app.com/8d4ff8fe-3c0d-4977-b0a3-cbf3e6556961.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=lEtkXhAklfI&list=PLU_iZ-e4vsqzpu5vfvc6DyxlzLDmY9pKZ&index=1',
     },
     'SLPM74234': {
         'id': 'SLPM74234',
         'title': 'Ryuu ga Gotoku',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74234.jpg',
+        'pic0': 'https://images.launchbox-app.com/1067c941-cac8-493d-a839-2aa0c0fba2ec.png',
+        'pic1': 'https://images.launchbox-app.com/8d4ff8fe-3c0d-4977-b0a3-cbf3e6556961.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=lEtkXhAklfI&list=PLU_iZ-e4vsqzpu5vfvc6DyxlzLDmY9pKZ&index=1',
     },
     'SLPM74253': {
         'id': 'SLPM74253',
         'title': 'Ryuu ga Gotoku',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74253/SLPM-74253-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/1067c941-cac8-493d-a839-2aa0c0fba2ec.png',
+        'pic1': 'https://images.launchbox-app.com/8d4ff8fe-3c0d-4977-b0a3-cbf3e6556961.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=lEtkXhAklfI&list=PLU_iZ-e4vsqzpu5vfvc6DyxlzLDmY9pKZ&index=1',
     },
     'SLPM74269': {
         'id': 'SLPM74269',
         'title': 'Ryuu ga Gotoku',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74269/SLPM-74269-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/1067c941-cac8-493d-a839-2aa0c0fba2ec.png',
+        'pic1': 'https://images.launchbox-app.com/8d4ff8fe-3c0d-4977-b0a3-cbf3e6556961.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=lEtkXhAklfI&list=PLU_iZ-e4vsqzpu5vfvc6DyxlzLDmY9pKZ&index=1',
     },
     'SLPM55247': {
         'id': 'SLPM55247',
         'title': 'S.Y.K - Renshouden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55247/SLPM-55247-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37882,7 +37882,7 @@ games_ntsc_j = {
     'SLPM55205': {
         'id': 'SLPM55205',
         'title': 'S.Y.K - Shinsetsu Saiyuuki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55205/SLPM-55205-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37890,7 +37890,7 @@ games_ntsc_j = {
     'SLPM55206': {
         'id': 'SLPM55206',
         'title': 'S.Y.K - Shinsetsu Saiyuuki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55206/SLPM-55206-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37898,7 +37898,7 @@ games_ntsc_j = {
     'SLPS25425': {
         'id': 'SLPS25425',
         'title': 'SD Gundam Force - Daikessen! Jigen Kaizoku De Scar!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25425/SLPS-25425-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37914,7 +37914,7 @@ games_ntsc_j = {
     'SLPS25316': {
         'id': 'SLPS25316',
         'title': 'SNK vs. Capcom - SVC Chaos',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25316.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37922,7 +37922,7 @@ games_ntsc_j = {
     'SLPS25484': {
         'id': 'SLPS25484',
         'title': 'SNK vs. Capcom - SVC Chaos',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25484/SLPS-25484-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37930,15 +37930,15 @@ games_ntsc_j = {
     'SCPS15044': {
         'id': 'SCPS15044',
         'title': 'SOCOM - U.S. Navy SEALs',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15044/SCPS-15044-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/aae3e156-9b56-4df5-838a-818e603bbf12.png',
         #'pic1':
         #'snd0':
     },
     'SLPM55077': {
         'id': 'SLPM55077',
         'title': 'SSX 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55077/SLPM-55077-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37946,7 +37946,7 @@ games_ntsc_j = {
     'SLPM65449': {
         'id': 'SLPM65449',
         'title': 'SSX 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65449/SLPM-65449-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37954,7 +37954,7 @@ games_ntsc_j = {
     'SLPM65793': {
         'id': 'SLPM65793',
         'title': 'SSX 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65793/SLPM-65793-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37962,7 +37962,7 @@ games_ntsc_j = {
     'SLPS25917': {
         'id': 'SLPS25917',
         'title': 'Sacred Blaze',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25917/SLPS-25917-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37978,7 +37978,7 @@ games_ntsc_j = {
     'SLPS25808': {
         'id': 'SLPS25808',
         'title': 'Saint Beast - Rasen no Shou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25808/SLPS-25808-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37986,7 +37986,7 @@ games_ntsc_j = {
     'SLPS25807': {
         'id': 'SLPS25807',
         'title': 'Saint Beast - Rasen no Shou (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25807/SLPS-25807-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -37994,7 +37994,7 @@ games_ntsc_j = {
     'SLPS25744': {
         'id': 'SLPS25744',
         'title': 'Saint Seiya - Meiou Hades Juunikyuu-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25744/SLPS-25744-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38002,7 +38002,7 @@ games_ntsc_j = {
     'SLPS25476': {
         'id': 'SLPS25476',
         'title': 'Saint Seiya - Sanctuary Juunikyuu-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25476.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38010,7 +38010,7 @@ games_ntsc_j = {
     'SLPM65275': {
         'id': 'SLPM65275',
         'title': 'Saishuu Heiki Kanojo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65275/SLPM-65275-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38018,7 +38018,7 @@ games_ntsc_j = {
     'SLPM66312': {
         'id': 'SLPM66312',
         'title': 'Saishuu Heiki Kanojo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66312/SLPM-66312-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38026,7 +38026,7 @@ games_ntsc_j = {
     'SLPM66809': {
         'id': 'SLPM66809',
         'title': 'Saishuu Shiken Kujira - Alive',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66809/SLPM-66809-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38034,7 +38034,7 @@ games_ntsc_j = {
     'SLPS20260': {
         'id': 'SLPS20260',
         'title': 'Sakigake!! Cromartie Koukou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20260/SLPS-20260-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38042,7 +38042,7 @@ games_ntsc_j = {
     'SLPM62417': {
         'id': 'SLPM62417',
         'title': 'Sakigake!! Cromartie Koukou - Kore wa Hyotto Shite Game Nano ka! Hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62417/SLPM-62417-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38050,7 +38050,7 @@ games_ntsc_j = {
     'SLPS20436': {
         'id': 'SLPS20436',
         'title': 'Sakigake!! Otokojuku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20436/SLPS-20436-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38058,7 +38058,7 @@ games_ntsc_j = {
     'SLPM65307': {
         'id': 'SLPM65307',
         'title': 'Sakura - Setsu Gekka',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65307/SLPM-65307-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38066,7 +38066,7 @@ games_ntsc_j = {
     'SLPM65306': {
         'id': 'SLPM65306',
         'title': 'Sakura - Setsu Gekka (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65306/SLPM-65306-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38074,7 +38074,7 @@ games_ntsc_j = {
     'SLKA35003': {
         'id': 'SLKA35003',
         'title': 'Sakura Daejeon - Tteugeoun Yeoljeongeuro',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-35003/SLKA-35003-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38082,7 +38082,7 @@ games_ntsc_j = {
     'SLPM67003': {
         'id': 'SLPM67003',
         'title': 'Sakura Taisen - Atsuki Chishio ni',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67003.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38098,7 +38098,7 @@ games_ntsc_j = {
     'SLPM65515': {
         'id': 'SLPM65515',
         'title': 'Sakura Taisen Monogatari - Mysterious Paris',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65515.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38107,14 +38107,14 @@ games_ntsc_j = {
         'id': 'SLPS25089',
         'title': 'Salt Lake 2002',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/d6793330-c901-4151-b8a7-17604d7168d6.png',
+        'pic1': 'https://images.launchbox-app.com/5f404497-154b-4e6b-b3b0-dd4470868d81.jpg',
         #'snd0':
     },
     'SCPS51005': {
         'id': 'SCPS51005',
         'title': 'Samurai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-51005.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38122,7 +38122,7 @@ games_ntsc_j = {
     'SLPS20178': {
         'id': 'SLPS20178',
         'title': 'Samurai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20178/SLPS-20178-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38130,7 +38130,7 @@ games_ntsc_j = {
     'SLKA25360': {
         'id': 'SLKA25360',
         'title': 'Samurai Champloo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25360/SLKA-25360-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38138,7 +38138,7 @@ games_ntsc_j = {
     'SLPS25600': {
         'id': 'SLPS25600',
         'title': 'Samurai Champloo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25600/SLPS-25600-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38146,7 +38146,7 @@ games_ntsc_j = {
     'SLPM74405': {
         'id': 'SLPM74405',
         'title': 'Samurai Kanzenban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74405/SLPM-74405-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38154,7 +38154,7 @@ games_ntsc_j = {
     'SCAJ20092': {
         'id': 'SCAJ20092',
         'title': 'Samurai Spirits Zero',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20092.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38162,7 +38162,7 @@ games_ntsc_j = {
     'SLPS25346': {
         'id': 'SLPS25346',
         'title': 'Samurai Spirits Zero',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25346.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38170,7 +38170,7 @@ games_ntsc_j = {
     'SLPS25572': {
         'id': 'SLPS25572',
         'title': 'Samurai Spirits Zero',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25572/SLPS-25572-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38178,7 +38178,7 @@ games_ntsc_j = {
     'SLPM65755': {
         'id': 'SLPM65755',
         'title': 'Samurai Western - Katsugeki Samurai-dou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65755/SLPM-65755-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38186,7 +38186,7 @@ games_ntsc_j = {
     'SLPM55289': {
         'id': 'SLPM55289',
         'title': 'Sangoku Rensenki - Otome no Heihou!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55289/SLPM-55289-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38202,7 +38202,7 @@ games_ntsc_j = {
     'SLPS20102': {
         'id': 'SLPS20102',
         'title': 'Sanyo Pachinko Paradise 6 - Ginpani Daisuizokukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20102/SLPS-20102-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38218,7 +38218,7 @@ games_ntsc_j = {
     'SCAJ20138': {
         'id': 'SCAJ20138',
         'title': 'Saru! Get You! 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20138.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38226,7 +38226,7 @@ games_ntsc_j = {
     'SCPS15096': {
         'id': 'SCPS15096',
         'title': 'Saru! Get You! 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15096/SCPS-15096-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38234,7 +38234,7 @@ games_ntsc_j = {
     'SCPS19311': {
         'id': 'SCPS19311',
         'title': 'Saru! Get You! 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19311/SCPS-19311-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38242,7 +38242,7 @@ games_ntsc_j = {
     'SCPS19327': {
         'id': 'SCPS19327',
         'title': 'Saru! Get You! 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19327/SCPS-19327-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38266,7 +38266,7 @@ games_ntsc_j = {
     'SLPM55266': {
         'id': 'SLPM55266',
         'title': 'Scared Rider Xechs',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55266/SLPM-55266-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38282,7 +38282,7 @@ games_ntsc_j = {
     'SLPM55079': {
         'id': 'SLPM55079',
         'title': 'Scarlet - Nichijou no Kyoukaisen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55079.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38290,7 +38290,7 @@ games_ntsc_j = {
     'SLPM67015': {
         'id': 'SLPM67015',
         'title': 'School Days LxH',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67015/SLPM-67015-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38298,7 +38298,7 @@ games_ntsc_j = {
     'SLPM66641': {
         'id': 'SLPM66641',
         'title': 'School Love! Koi to Kibou no Metronome',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66641/SLPM-66641-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38306,7 +38306,7 @@ games_ntsc_j = {
     'SLPM66612': {
         'id': 'SLPM66612',
         'title': 'School Love! Koi to Kibou no Metronome (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66612/SLPM-66612-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38314,7 +38314,7 @@ games_ntsc_j = {
     'SLPS25540': {
         'id': 'SLPS25540',
         'title': 'School Rumble - Neru Musume wa Sodatsu.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25540/SLPS-25540-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38322,7 +38322,7 @@ games_ntsc_j = {
     'SLPS25671': {
         'id': 'SLPS25671',
         'title': 'School Rumble - Neru Musume wa Sodatsu.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25671/SLPS-25671-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38330,7 +38330,7 @@ games_ntsc_j = {
     'SLPS25539': {
         'id': 'SLPS25539',
         'title': 'School Rumble - Neru Musume wa Sodatsu. (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25539/SLPS-25539-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38338,7 +38338,7 @@ games_ntsc_j = {
     'SLPS25795': {
         'id': 'SLPS25795',
         'title': 'School Rumble Nigakki - Kyoufu no Natsu Gasshuku! Youkan ni Yuurei Arawaru! Otakara o Megutte Makkou Shoubu!!! no Maki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25795/SLPS-25795-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38346,7 +38346,7 @@ games_ntsc_j = {
     'SLPM55028': {
         'id': 'SLPM55028',
         'title': 'Secret Game - Killer Queen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55028/SLPM-55028-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38354,15 +38354,15 @@ games_ntsc_j = {
     'SLPM65483': {
         'id': 'SLPM65483',
         'title': 'Secret Weapons over Normandy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65483/SLPM-65483-F-ALL.jpg',
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/r2_242d9d5b-7809-4ffa-8e76-9459f725e7bb.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=916j08TN8dc',
     },
     'SLPM55084': {
         'id': 'SLPM55084',
         'title': 'Secret of Evangelion',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55084/SLPM-55084-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38370,7 +38370,7 @@ games_ntsc_j = {
     'SLPM66569': {
         'id': 'SLPM66569',
         'title': 'Secret of Evangelion',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66569/SLPM-66569-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38378,7 +38378,7 @@ games_ntsc_j = {
     'SLPM62446': {
         'id': 'SLPM62446',
         'title': 'Sega Ages 2500 Series Vol. 10 - After Burner II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62446.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38386,7 +38386,7 @@ games_ntsc_j = {
     'SLPM62432': {
         'id': 'SLPM62432',
         'title': 'Sega Ages 2500 Series Vol. 11 - Hokuto no Ken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62432.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38394,7 +38394,7 @@ games_ntsc_j = {
     'SLPM62655': {
         'id': 'SLPM62655',
         'title': 'Sega Ages 2500 Series Vol. 11 - Hokuto no Ken',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62655/SLPM-62655-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38402,7 +38402,7 @@ games_ntsc_j = {
     'SLPM62447': {
         'id': 'SLPM62447',
         'title': 'Sega Ages 2500 Series Vol. 13 - OutRun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62447/SLPM-62447-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38410,7 +38410,7 @@ games_ntsc_j = {
     'SLPM62675': {
         'id': 'SLPM62675',
         'title': 'Sega Ages 2500 Series Vol. 13 - OutRun',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62675.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38418,7 +38418,7 @@ games_ntsc_j = {
     'SLPM62500': {
         'id': 'SLPM62500',
         'title': 'Sega Ages 2500 Series Vol. 14 - Alien Syndrome',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62500.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38426,7 +38426,7 @@ games_ntsc_j = {
     'SLPM62364': {
         'id': 'SLPM62364',
         'title': 'Sega Ages 2500 Series Vol. 2 - Monaco GP',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62364/SLPM-62364-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38434,7 +38434,7 @@ games_ntsc_j = {
     'SLPM62709': {
         'id': 'SLPM62709',
         'title': 'Sega Ages 2500 Series Vol. 23 - Sega Memorial Selection',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62709/SLPM-62709-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38450,7 +38450,7 @@ games_ntsc_j = {
     'SLPM62718': {
         'id': 'SLPM62718',
         'title': 'Sega Ages 2500 Series Vol. 27 - Panzer Dragoon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62718.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38458,7 +38458,7 @@ games_ntsc_j = {
     'SLPM62366': {
         'id': 'SLPM62366',
         'title': 'Sega Ages 2500 Series Vol. 3 - Fantasy Zone',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62366.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38466,7 +38466,7 @@ games_ntsc_j = {
     'SLPM62766': {
         'id': 'SLPM62766',
         'title': 'Sega Ages 2500 Series Vol. 30 - Galaxy Force II - Special Extended Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62766/SLPM-62766-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38474,7 +38474,7 @@ games_ntsc_j = {
     'SLPM62780': {
         'id': 'SLPM62780',
         'title': 'Sega Ages 2500 Series Vol. 33 - Fantasy Zone Complete Collection',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62780.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38482,7 +38482,7 @@ games_ntsc_j = {
     'SLPM62384': {
         'id': 'SLPM62384',
         'title': 'Sega Ages 2500 Series Vol. 4 - Space Harrier',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62384.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38498,7 +38498,7 @@ games_ntsc_j = {
     'SLPM62385': {
         'id': 'SLPM62385',
         'title': 'Sega Ages 2500 Series Vol. 5 - Golden Axe',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62385.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38506,7 +38506,7 @@ games_ntsc_j = {
     'SLPM62671': {
         'id': 'SLPM62671',
         'title': 'Sega Ages 2500 Series Vol. 6 - Ichini no Tant-R to Bonanza Bros.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62671/SLPM-62671-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38514,7 +38514,7 @@ games_ntsc_j = {
     'SLPM62425': {
         'id': 'SLPM62425',
         'title': 'Sega Ages 2500 Series Vol. 7 - Columns',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62425.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38522,7 +38522,7 @@ games_ntsc_j = {
     'SLPM62672': {
         'id': 'SLPM62672',
         'title': 'Sega Ages 2500 Series Vol. 7 - Columns',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62672.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38530,7 +38530,7 @@ games_ntsc_j = {
     'SLPM62443': {
         'id': 'SLPM62443',
         'title': 'Sega Ages 2500 Series Vol. 8 - Virtua Racing - FlatOut',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62443/SLPM-62443-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38538,7 +38538,7 @@ games_ntsc_j = {
     'SLKA25362': {
         'id': 'SLKA25362',
         'title': 'Sega Rally 2006',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25362/SLKA-25362-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38546,7 +38546,7 @@ games_ntsc_j = {
     'SLPM66212': {
         'id': 'SLPM66212',
         'title': 'Sega Rally 2006',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66212.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38562,7 +38562,7 @@ games_ntsc_j = {
     'SLPM62703': {
         'id': 'SLPM62703',
         'title': 'Sega Rally Championship',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62703.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38570,7 +38570,7 @@ games_ntsc_j = {
     'SCPS11016': {
         'id': 'SCPS11016',
         'title': 'Seigi no Mikata',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11016/SCPS-11016-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38578,7 +38578,7 @@ games_ntsc_j = {
     'SLPM66692': {
         'id': 'SLPM66692',
         'title': 'Seikai no Senki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66692/SLPM-66692-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38586,7 +38586,7 @@ games_ntsc_j = {
     'SCKA20101': {
         'id': 'SCKA20101',
         'title': 'Seiken Densetsu 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20101.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38594,7 +38594,7 @@ games_ntsc_j = {
     'SLPM66576': {
         'id': 'SLPM66576',
         'title': 'Seiken Densetsu 4',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66576.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38602,7 +38602,7 @@ games_ntsc_j = {
     'SLPM66544': {
         'id': 'SLPM66544',
         'title': 'Sekai no Subete - Two of Us',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66544/SLPM-66544-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38610,7 +38610,7 @@ games_ntsc_j = {
     'SLPM55227': {
         'id': 'SLPM55227',
         'title': 'Sekirei - Mirai kara no Okurimono',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55227/SLPM-55227-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38618,7 +38618,7 @@ games_ntsc_j = {
     'SLPM66058': {
         'id': 'SLPM66058',
         'title': 'Sengoku Basara',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66058/SLPM-66058-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38626,7 +38626,7 @@ games_ntsc_j = {
     'SLPM66287': {
         'id': 'SLPM66287',
         'title': 'Sengoku Basara',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66287.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38634,7 +38634,7 @@ games_ntsc_j = {
     'SLPM66859': {
         'id': 'SLPM66859',
         'title': 'Sengoku Basara',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66859/SLPM-66859-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38642,7 +38642,7 @@ games_ntsc_j = {
     'SLKA25435': {
         'id': 'SLKA25435',
         'title': 'Sengoku Basara X',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25435/SLKA-25435-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38650,7 +38650,7 @@ games_ntsc_j = {
     'SLPM55008': {
         'id': 'SLPM55008',
         'title': 'Sengoku Basara X',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55008.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38658,7 +38658,7 @@ games_ntsc_j = {
     'SLPM55218': {
         'id': 'SLPM55218',
         'title': 'Sengoku Hime - Senran ni Mau Otometachi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55218/SLPM-55218-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38666,7 +38666,7 @@ games_ntsc_j = {
     'SLPM55225': {
         'id': 'SLPM55225',
         'title': 'Sengoku Hime - Senran ni Mau Otometachi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55225/SLPM-55225-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38674,7 +38674,7 @@ games_ntsc_j = {
     'SLPM55277': {
         'id': 'SLPM55277',
         'title': 'Sengoku Hime 2 - En - Hyakka, Senran Tatsukaze no Gotoku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55277/SLPM-55277-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38690,7 +38690,7 @@ games_ntsc_j = {
     'SLPM66196': {
         'id': 'SLPM66196',
         'title': 'Sentimental Prelude',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66196/SLPM-66196-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38698,7 +38698,7 @@ games_ntsc_j = {
     'SLPM66298': {
         'id': 'SLPM66298',
         'title': 'Separate Hearts',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66298/SLPM-66298-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38706,39 +38706,39 @@ games_ntsc_j = {
     'SLKA25154': {
         'id': 'SLKA25154',
         'title': 'Seven Samurai 20XX',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_3b8482ca-2bab-425d-8a2e-88978c3d1107.png',
+        'pic0': 'https://images.launchbox-app.com/r2_4017e833-46d0-4492-a4d0-8d001d91143e.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25313': {
         'id': 'SLPS25313',
         'title': 'Seven Samurai 20XX',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_525a2324-a650-4f45-967a-92f7b8402cb8.png',
+        'pic0': 'https://images.launchbox-app.com/r2_4017e833-46d0-4492-a4d0-8d001d91143e.png',
         #'pic1':
         #'snd0':
     },
     'SLPS25041': {
         'id': 'SLPS25041',
         'title': 'Shadow Hearts',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25041/SLPS-25041-F-ALL.jpg',
+        'pic0': 'https://gamesdb-images.launchbox.gg/r2_e8b2c00c-3922-4ca5-a0f6-963bd8270ab5.png',
+        'pic1': 'https://images.launchbox-app.com//5b8ab9ff-abdb-420b-883d-9206bc37028b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4z6hOVx33fE&list=PL7wKx1YpR-lzDJWbsAZadAy_KNVo7GM5q&index=63',
     },
     'SLPS73418': {
         'id': 'SLPS73418',
         'title': 'Shadow Hearts (PlayStation 2 the Best)',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73418/SLPS-73418-F-ALL.jpg',
+        'pic0': 'https://gamesdb-images.launchbox.gg/r2_e8b2c00c-3922-4ca5-a0f6-963bd8270ab5.png',
+        'pic1': 'https://images.launchbox-app.com//5b8ab9ff-abdb-420b-883d-9206bc37028b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4z6hOVx33fE&list=PL7wKx1YpR-lzDJWbsAZadAy_KNVo7GM5q&index=63',
     },
     'SLPS25334': {
         'id': 'SLPS25334',
         'title': 'Shadow Hearts II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25334/SLPS-25334-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38746,7 +38746,7 @@ games_ntsc_j = {
     'SLPS25335': {
         'id': 'SLPS25335',
         'title': 'Shadow Hearts II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25334/SLPS-25334-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38754,7 +38754,7 @@ games_ntsc_j = {
     'SLPS25317': {
         'id': 'SLPS25317',
         'title': 'Shadow Hearts II (Gentei DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25317/SLPS-25317-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38762,7 +38762,7 @@ games_ntsc_j = {
     'SLPS25318': {
         'id': 'SLPS25318',
         'title': 'Shadow Hearts II (Gentei DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25317/SLPS-25317-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38786,7 +38786,7 @@ games_ntsc_j = {
     'SLPM65013': {
         'id': 'SLPM65013',
         'title': 'Shadow of Memories',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65013.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38794,39 +38794,39 @@ games_ntsc_j = {
     'SLPM65883': {
         'id': 'SLPM65883',
         'title': 'Shadow of Rome',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/61e941d9-7605-475d-afe7-7ff00fcfb5dd.png',
+        'pic0': 'https://images.launchbox-app.com/5fcfe0c1-d08f-42ed-8c34-f993f67d9299.png',
+        'pic1': 'https://images.launchbox-app.com/4a121e5e-3562-45de-8014-b74b9c2a4193.jpg',
         #'snd0':
     },
     'SLPM66745': {
         'id': 'SLPM66745',
         'title': 'Shadow of Rome',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/61e941d9-7605-475d-afe7-7ff00fcfb5dd.png',
+        'pic0': 'https://images.launchbox-app.com/5fcfe0c1-d08f-42ed-8c34-f993f67d9299.png',
+        'pic1': 'https://images.launchbox-app.com/4a121e5e-3562-45de-8014-b74b9c2a4193.jpg',
         #'snd0':
     },
     'SLKA25335': {
         'id': 'SLKA25335',
         'title': 'Shadow the Hedgehog',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25335/SLKA-25335-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/9e63ab1d-7275-4882-a1de-b6bbf3c7f8e0.jpg',
         #'snd0':
     },
     'SLPM66166': {
         'id': 'SLPM66166',
         'title': 'Shadow the Hedgehog',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66166/SLPM-66166-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/9e63ab1d-7275-4882-a1de-b6bbf3c7f8e0.jpg',
         #'snd0':
     },
     'SLPS25599': {
         'id': 'SLPS25599',
         'title': 'Shakugan no Shana',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25599/SLPS-25599-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38834,7 +38834,7 @@ games_ntsc_j = {
     'SLPS25858': {
         'id': 'SLPS25858',
         'title': 'Shakugan no Shana',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25858/SLPS-25858-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38842,7 +38842,7 @@ games_ntsc_j = {
     'SLPS25359': {
         'id': 'SLPS25359',
         'title': 'Shaman King - Funbari Spirits',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25359/SLPS-25359-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38858,7 +38858,7 @@ games_ntsc_j = {
     'SLPM55053': {
         'id': 'SLPM55053',
         'title': 'Shi no Homura',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55053/SLPM-55053-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38866,7 +38866,7 @@ games_ntsc_j = {
     'SLPM55111': {
         'id': 'SLPM55111',
         'title': 'Shi no Homura',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55111/SLPM-55111-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38874,7 +38874,7 @@ games_ntsc_j = {
     'SLPM66698': {
         'id': 'SLPM66698',
         'title': "Shijou Saikyou no Deshi Ken'ichi - Gekitou! Ragnarok Hachikengou",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66698/SLPM-66698-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38882,7 +38882,7 @@ games_ntsc_j = {
     'SLPM66803': {
         'id': 'SLPM66803',
         'title': 'Shikaku Tantei Sora no Sekai - Thousand Dreams',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66803/SLPM-66803-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38890,7 +38890,7 @@ games_ntsc_j = {
     'SLPM65816': {
         'id': 'SLPM65816',
         'title': 'Shin Bakusou Dekotora Densetsu - Tenka Touitsu Choujou Kessen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65816/SLPM-65816-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38898,7 +38898,7 @@ games_ntsc_j = {
     'SLPM66387': {
         'id': 'SLPM66387',
         'title': 'Shin Bakusou Dekotora Densetsu - Tenka Touitsu Choujou Kessen (Spike the Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66387/SLPM-66387-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38906,7 +38906,7 @@ games_ntsc_j = {
     'SLPM65105': {
         'id': 'SLPM65105',
         'title': 'Shin Combat Choro Q',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65105/SLPM-65105-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38914,7 +38914,7 @@ games_ntsc_j = {
     'SLPM66319': {
         'id': 'SLPM66319',
         'title': 'Shin Combat Choro Q',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66319/SLPM-66319-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38922,7 +38922,7 @@ games_ntsc_j = {
     'SLPM62247': {
         'id': 'SLPM62247',
         'title': 'Shin Contra',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62247/SLPM-62247-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38930,7 +38930,7 @@ games_ntsc_j = {
     'SLPM62264': {
         'id': 'SLPM62264',
         'title': 'Shin Contra',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62264.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38938,7 +38938,7 @@ games_ntsc_j = {
     'SLPM62361': {
         'id': 'SLPM62361',
         'title': 'Shin Contra',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62361.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38946,7 +38946,7 @@ games_ntsc_j = {
     'SLPM66278': {
         'id': 'SLPM66278',
         'title': 'Shin Gouketsuji Ichizoku - Bonnou Kaihou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66278/SLPM-66278-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38954,7 +38954,7 @@ games_ntsc_j = {
     'SCAJ20015': {
         'id': 'SCAJ20015',
         'title': 'Shin Megami Tensei III - Nocturne',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20015.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38962,7 +38962,7 @@ games_ntsc_j = {
     'SLPM65242': {
         'id': 'SLPM65242',
         'title': 'Shin Megami Tensei III - Nocturne',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65242/SLPM-65242-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38970,7 +38970,7 @@ games_ntsc_j = {
     'SLPM74205': {
         'id': 'SLPM74205',
         'title': 'Shin Megami Tensei III - Nocturne',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74205/SLPM-74205-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38986,7 +38986,7 @@ games_ntsc_j = {
     'SLPM65259': {
         'id': 'SLPM65259',
         'title': 'Shin Megami Tensei III - Nocturne (Tsutaya Original Version)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65259/SLPM-65259-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -38994,7 +38994,7 @@ games_ntsc_j = {
     'SLPM65462': {
         'id': 'SLPM65462',
         'title': 'Shin Megami Tensei III - Nocturne Maniax',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65462/SLPM-65462-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39010,7 +39010,7 @@ games_ntsc_j = {
     'SLPM65334': {
         'id': 'SLPM65334',
         'title': 'Shin Seiki Evangelion - Ayanami Ikusei Keikaku with Asuka Hokan Keikaku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65334/SLPM-65334-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39018,7 +39018,7 @@ games_ntsc_j = {
     'SLPM66097': {
         'id': 'SLPM66097',
         'title': 'Shin Seiki Evangelion - Ayanami Ikusei Keikaku with Asuka Hokan Keikaku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66097/SLPM-66097-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39026,7 +39026,7 @@ games_ntsc_j = {
     'SLPM65867': {
         'id': 'SLPM65867',
         'title': 'Shin Seiki Evangelion - Koutetsu no Girlfriend 2nd',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65867/SLPM-65867-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39034,7 +39034,7 @@ games_ntsc_j = {
     'SLPM66315': {
         'id': 'SLPM66315',
         'title': 'Shin Seiki Evangelion - Koutetsu no Girlfriend 2nd',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66315/SLPM-66315-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39042,7 +39042,7 @@ games_ntsc_j = {
     'SLPM66336': {
         'id': 'SLPM66336',
         'title': 'Shin Seiki Evangelion - Koutetsu no Girlfriend Tokubetsu-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66336/SLPM-66336-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39050,7 +39050,7 @@ games_ntsc_j = {
     'SLPS25299': {
         'id': 'SLPS25299',
         'title': 'Shin Seiki Evangelion 2 - Evangelions',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25299/SLPS-25299-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39058,7 +39058,7 @@ games_ntsc_j = {
     'SLPM65120': {
         'id': 'SLPM65120',
         'title': 'Shine - Kotoba o Tsumui de',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65120.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39066,7 +39066,7 @@ games_ntsc_j = {
     'SLPM65119': {
         'id': 'SLPM65119',
         'title': 'Shine - Kotoba o Tsumui de (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65119/SLPM-65119-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39074,47 +39074,47 @@ games_ntsc_j = {
     'SLPM66646': {
         'id': 'SLPM66646',
         'title': 'Shining Force EXA',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66646.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/0dcb909c-63fb-4003-aeae-a47baf7695fd.jpg',
         #'snd0':
     },
     'SLPM74260': {
         'id': 'SLPM74260',
         'title': 'Shining Force EXA',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74260.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/0dcb909c-63fb-4003-aeae-a47baf7695fd.jpg',
         #'snd0':
     },
     'SLPM65908': {
         'id': 'SLPM65908',
         'title': 'Shining Force Neo',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65908/SLPM-65908-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/c7f8f29c-c6b0-4e0c-b84d-b0802895735e.png',
+        'pic1': 'https://images.launchbox-app.com/da9b3a9e-190a-4966-b41f-5647a488eb7d.jpg',
         #'snd0':
     },
     'SLPM65773': {
         'id': 'SLPM65773',
         'title': 'Shining Tears',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65773.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/6cd13950-80ef-43f7-a5a3-079622cb967b.jpg',
         #'snd0':
     },
     'SLPM74218': {
         'id': 'SLPM74218',
         'title': 'Shining Tears',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74218.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/6cd13950-80ef-43f7-a5a3-079622cb967b.jpg',
         #'snd0':
     },
     'SLPM66671': {
         'id': 'SLPM66671',
         'title': 'Shining Wind',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66671/SLPM-66671-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39122,7 +39122,7 @@ games_ntsc_j = {
     'SLPM74261': {
         'id': 'SLPM74261',
         'title': 'Shining Wind',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74261/SLPM-74261-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39130,7 +39130,7 @@ games_ntsc_j = {
     'SLPS25916': {
         'id': 'SLPS25916',
         'title': 'Shinjuku no Ookami',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25916/SLPS-25916-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39138,7 +39138,7 @@ games_ntsc_j = {
     'SLPM66743': {
         'id': 'SLPM66743',
         'title': 'Shinkyoku Soukai Polyphonica',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66743.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39146,7 +39146,7 @@ games_ntsc_j = {
     'SLPM66977': {
         'id': 'SLPM66977',
         'title': 'Shinkyoku Soukai Polyphonica - 0~4-wa Full Pack',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66977/SLPM-66977-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39154,7 +39154,7 @@ games_ntsc_j = {
     'SLPM66909': {
         'id': 'SLPM66909',
         'title': 'Shinkyoku Soukai Polyphonica - 3 & 4-wa Kanketsu-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66909.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39162,7 +39162,7 @@ games_ntsc_j = {
     'SLPM55270': {
         'id': 'SLPM55270',
         'title': 'Shinkyoku Soukai Polyphonica - After School',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55270/SLPM-55270-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39170,7 +39170,7 @@ games_ntsc_j = {
     'SLPM55095': {
         'id': 'SLPM55095',
         'title': 'Shinkyoku Soukai Polyphonica - The Black - Episode 1 & 2 CS Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55095/SLPM-55095-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39178,31 +39178,31 @@ games_ntsc_j = {
     'SLKA25021': {
         'id': 'SLKA25021',
         'title': 'Shinobi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25021.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/15b8d0d7-268a-4eca-b30e-5c4deb55342f.jpg',
         #'snd0':
     },
     'SLPM65200': {
         'id': 'SLPM65200',
         'title': 'Shinobi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65200/SLPM-65200-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/15b8d0d7-268a-4eca-b30e-5c4deb55342f.jpg',
         #'snd0':
     },
     'SLPM74415': {
         'id': 'SLPM74415',
         'title': 'Shinobi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74415/SLPM-74415-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/15b8d0d7-268a-4eca-b30e-5c4deb55342f.jpg',
         #'snd0':
     },
     'SLPM66091': {
         'id': 'SLPM66091',
         'title': 'Shinobido - Imashime',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66091/SLPM-66091-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39210,7 +39210,7 @@ games_ntsc_j = {
     'SLPM66556': {
         'id': 'SLPM66556',
         'title': 'Shinobido - Imashime',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66556/SLPM-66556-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39218,7 +39218,7 @@ games_ntsc_j = {
     'SLPM65328': {
         'id': 'SLPM65328',
         'title': 'Shirachuu Tankenbu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65328/SLPM-65328-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39226,7 +39226,7 @@ games_ntsc_j = {
     'SLPM65660': {
         'id': 'SLPM65660',
         'title': 'Shirachuu Tankenbu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65660/SLPM-65660-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39234,7 +39234,7 @@ games_ntsc_j = {
     'SLPM55026': {
         'id': 'SLPM55026',
         'title': 'Shirogane no Soleil - Contract to the Future - Mirai e no Keiyaku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55026.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39242,7 +39242,7 @@ games_ntsc_j = {
     'SLPM55201': {
         'id': 'SLPM55201',
         'title': 'Shirogane no Soleil - Contract to the Future - Mirai e no Keiyaku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55201/SLPM-55201-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39250,7 +39250,7 @@ games_ntsc_j = {
     'SLPM66150': {
         'id': 'SLPM66150',
         'title': 'Shirogane no Torikago - The Angels with Strange Wings',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66150.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39258,7 +39258,7 @@ games_ntsc_j = {
     'SLPM66149': {
         'id': 'SLPM66149',
         'title': 'Shirogane no Torikago - The Angels with Strange Wings (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66149/SLPM-66149-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39266,7 +39266,7 @@ games_ntsc_j = {
     'SLPM62726': {
         'id': 'SLPM62726',
         'title': 'Shooting Love - Trizeal',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62726/SLPM-62726-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39274,7 +39274,7 @@ games_ntsc_j = {
     'SLPM66633': {
         'id': 'SLPM66633',
         'title': 'Shoujo Mahou Gaku Littlewitch Romanesque - Aria to Kaya to Kuro no Tou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66633/SLPM-66633-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39282,7 +39282,7 @@ games_ntsc_j = {
     'SLPM65364': {
         'id': 'SLPM65364',
         'title': 'Shoujo Yoshitsune-den',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65364/SLPM-65364-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39290,7 +39290,7 @@ games_ntsc_j = {
     'SLPM66041': {
         'id': 'SLPM66041',
         'title': 'Shoujo Yoshitsune-den',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66041/SLPM-66041-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39298,7 +39298,7 @@ games_ntsc_j = {
     'SLPM65363': {
         'id': 'SLPM65363',
         'title': 'Shoujo Yoshitsune-den (Tokubetsuban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65363/SLPM-65363-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39306,7 +39306,7 @@ games_ntsc_j = {
     'SLPM65989': {
         'id': 'SLPM65989',
         'title': 'Shoujo Yoshitsune-den Ni - Toki o Koeru Chigiri',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65989/SLPM-65989-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39314,7 +39314,7 @@ games_ntsc_j = {
     'SLPM65988': {
         'id': 'SLPM65988',
         'title': 'Shoujo Yoshitsune-den Ni - Toki o Koeru Chigiri (Tokubetsuban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65988/SLPM-65988-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39322,7 +39322,7 @@ games_ntsc_j = {
     'SLPM66872': {
         'id': 'SLPM66872',
         'title': 'Shoukan Shoujo - Elemental Girl Calling',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66872/SLPM-66872-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39330,7 +39330,7 @@ games_ntsc_j = {
     'SLPM66730': {
         'id': 'SLPM66730',
         'title': 'Shounen Onmyouji - Tsubasa yo Ima, Sora e Kaere',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66730/SLPM-66730-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39338,7 +39338,7 @@ games_ntsc_j = {
     'SLPM66729': {
         'id': 'SLPM66729',
         'title': 'Shounen Onmyouji - Tsubasa yo Ima, Sora e Kaere (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66729/SLPM-66729-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39346,7 +39346,7 @@ games_ntsc_j = {
     'SLAJ25060': {
         'id': 'SLAJ25060',
         'title': 'Shouwangji - Project Altered Beast',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25060.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39354,7 +39354,7 @@ games_ntsc_j = {
     'SLPM66134': {
         'id': 'SLPM66134',
         'title': 'Shuffle! On the Stage',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66134/SLPM-66134-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39362,7 +39362,7 @@ games_ntsc_j = {
     'SLPM66806': {
         'id': 'SLPM66806',
         'title': 'Shuffle! On the Stage',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66806/SLPM-66806-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39370,7 +39370,7 @@ games_ntsc_j = {
     'SLPM66133': {
         'id': 'SLPM66133',
         'title': 'Shuffle! On the Stage (DX Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66133/SLPM-66133-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39378,7 +39378,7 @@ games_ntsc_j = {
     'SLPM66996': {
         'id': 'SLPM66996',
         'title': 'Shuumatsu Shoujo Gensou Alicematic - Apocalypse (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66996/SLPM-66996-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39386,31 +39386,31 @@ games_ntsc_j = {
     'SLPM55231': {
         'id': 'SLPM55231',
         'title': 'Silent Hill - Shattered Memories',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55231/SLPM-55231-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/8e55c9f2-dd89-48ba-9e7b-c24e4464e729.png',
+        'pic1': 'https://images.launchbox-app.com/a394f82b-4e4c-429b-a327-c6ddd3e09799.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2Sl7lkKWI_M&list=PLkC1g1Ei7UgRkmJrih1HtwIlPe3cLYCVE&index=1',
     },
     'SLKA25001': {
         'id': 'SLKA25001',
         'title': 'Silent Hill 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25001/SLKA-25001-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/5c6fcd7c-7726-4c41-824d-c5e63300160f.png',
+        'pic1': 'https://images.launchbox-app.com/bafebfb0-faf4-4b11-aa9b-6653e06d03ac.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=BMkLwDBY0e0&list=PLOEAs04auvietkxFG-8hjc80IIVBItX2r&index=2',
     },
     'SLPM65051': {
         'id': 'SLPM65051',
         'title': 'Silent Hill 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65051.jpg',
+        'pic0': 'https://images.launchbox-app.com/5c6fcd7c-7726-4c41-824d-c5e63300160f.png',
+        'pic1': 'https://images.launchbox-app.com/bafebfb0-faf4-4b11-aa9b-6653e06d03ac.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=BMkLwDBY0e0&list=PLOEAs04auvietkxFG-8hjc80IIVBItX2r&index=2',
     },
     'SLPM65098': {
         'id': 'SLPM65098',
         'title': 'Silent Hill 2 - Saigo no Uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65098/SLPM-65098-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39418,7 +39418,7 @@ games_ntsc_j = {
     'SLPM65341': {
         'id': 'SLPM65341',
         'title': 'Silent Hill 2 - Saigo no Uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65341/SLPM-65341-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39426,7 +39426,7 @@ games_ntsc_j = {
     'SLPM65631': {
         'id': 'SLPM65631',
         'title': 'Silent Hill 2 - Saigo no Uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65631.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39434,87 +39434,87 @@ games_ntsc_j = {
     'SLKA25065': {
         'id': 'SLKA25065',
         'title': 'Silent Hill 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25065/SLKA-25065-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/35ee76bd-24f8-491c-a7eb-b38106e63e16.png',
+        'pic1': 'https://images.launchbox-app.com/5bda82af-e135-4710-a076-63c971c1297f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5fO1e2MT2pk&list=PL5SMXYhIcZ5JYW6LyQ20XIcX8Vyn0pABb&index=1',
     },
     'SLPM65257': {
         'id': 'SLPM65257',
         'title': 'Silent Hill 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65257.jpg',
+        'pic0': 'https://images.launchbox-app.com/35ee76bd-24f8-491c-a7eb-b38106e63e16.png',
+        'pic1': 'https://images.launchbox-app.com/5bda82af-e135-4710-a076-63c971c1297f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5fO1e2MT2pk&list=PL5SMXYhIcZ5JYW6LyQ20XIcX8Vyn0pABb&index=1',
     },
     'SLPM65622': {
         'id': 'SLPM65622',
         'title': 'Silent Hill 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65622/SLPM-65622-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/35ee76bd-24f8-491c-a7eb-b38106e63e16.png',
+        'pic1': 'https://images.launchbox-app.com/5bda82af-e135-4710-a076-63c971c1297f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5fO1e2MT2pk&list=PL5SMXYhIcZ5JYW6LyQ20XIcX8Vyn0pABb&index=1',
     },
     'SLPM66018': {
         'id': 'SLPM66018',
         'title': 'Silent Hill 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66018/SLPM-66018-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/35ee76bd-24f8-491c-a7eb-b38106e63e16.png',
+        'pic1': 'https://images.launchbox-app.com/5bda82af-e135-4710-a076-63c971c1297f.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5fO1e2MT2pk&list=PL5SMXYhIcZ5JYW6LyQ20XIcX8Vyn0pABb&index=1',
     },
     'SLKA25149': {
         'id': 'SLKA25149',
         'title': 'Silent Hill 4 - The Room',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25149/SLKA-25149-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f2f930ba-c33c-456c-b40a-86014794d78d.png',
+        'pic1': 'https://images.launchbox-app.com/24f2caa7-b5ba-42e0-a639-11e2dcd60a51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-KNqndgBG5o&list=PL5SMXYhIcZ5KdXzfrqqpjO0QzuZB65_cd&index=1',
     },
     'SLPM55140': {
         'id': 'SLPM55140',
         'title': 'Silent Hill 4 - The Room',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55140/SLPM-55140-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f2f930ba-c33c-456c-b40a-86014794d78d.png',
+        'pic1': 'https://images.launchbox-app.com/24f2caa7-b5ba-42e0-a639-11e2dcd60a51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-KNqndgBG5o&list=PL5SMXYhIcZ5KdXzfrqqpjO0QzuZB65_cd&index=1',
     },
     'SLPM65574': {
         'id': 'SLPM65574',
         'title': 'Silent Hill 4 - The Room',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65574.jpg',
+        'pic0': 'https://images.launchbox-app.com/f2f930ba-c33c-456c-b40a-86014794d78d.png',
+        'pic1': 'https://images.launchbox-app.com/24f2caa7-b5ba-42e0-a639-11e2dcd60a51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-KNqndgBG5o&list=PL5SMXYhIcZ5KdXzfrqqpjO0QzuZB65_cd&index=1',
     },
     'SLPM66032': {
         'id': 'SLPM66032',
         'title': 'Silent Hill 4 - The Room',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66032/SLPM-66032-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f2f930ba-c33c-456c-b40a-86014794d78d.png',
+        'pic1': 'https://images.launchbox-app.com/24f2caa7-b5ba-42e0-a639-11e2dcd60a51.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-KNqndgBG5o&list=PL5SMXYhIcZ5KdXzfrqqpjO0QzuZB65_cd&index=1',
     },
     'SLKA25422': {
         'id': 'SLKA25422',
         'title': 'Silent Hill Origins',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25422/SLKA-25422-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/545e82f0-4d6b-4c13-94d0-10d33bddbea7.png',
+        'pic1': 'https://images.launchbox-app.com/061b07e7-b8d5-4449-a02c-29f78552458a.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=5XwpsKl7TZ4&list=PLOEAs04auvicnFmMWlbfCnk8s_ovb9EPV&index=1',
     },
     'SLPM62026': {
         'id': 'SLPM62026',
         'title': 'Silent Scope',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/96160d08-2f67-43d4-aa68-517581d74254.jpg',
+        'pic0': 'https://images.launchbox-app.com/bb08e1d9-7b4b-43cc-be60-368cc25a37e2.png',
         #'pic1':
         #'snd0':
     },
     'SLPM62085': {
         'id': 'SLPM62085',
         'title': 'Silent Scope 2 - Innocent Sweeper',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62085/SLPM-62085-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39523,30 +39523,30 @@ games_ntsc_j = {
         'id': 'SLPM62246',
         'title': 'Silent Scope 3',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/4bf28f8f-7f01-47b5-814c-6c70915c5a07.png',
         #'pic1':
         #'snd0':
     },
     'SLPM62015': {
         'id': 'SLPM62015',
         'title': 'Silpheed - The Lost Planet',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/7015376d-a205-4baf-80b4-f461fc6a4919.jpg',
+        'pic0': 'https://images.launchbox-app.com/9c96da5c-fb05-4046-ad78-4d5df21fca98.png',
+        'pic1': 'https://images.launchbox-app.com/ee15ef7c-2391-42b1-9721-eadc21952f39.jpg',
         #'snd0':
     },
     'SLPM62228': {
         'id': 'SLPM62228',
         'title': 'Silpheed - The Lost Planet',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/7015376d-a205-4baf-80b4-f461fc6a4919.jpg',
+        'pic0': 'https://images.launchbox-app.com/9c96da5c-fb05-4046-ad78-4d5df21fca98.png',
+        'pic1': 'https://images.launchbox-app.com/ee15ef7c-2391-42b1-9721-eadc21952f39.jpg',
         #'snd0':
     },
     'SLPS25689': {
         'id': 'SLPS25689',
         'title': 'Simoun - Ibara Sensou - Fuuin no Ri Maajon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25689/SLPS-25689-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39554,7 +39554,7 @@ games_ntsc_j = {
     'SLPS25688': {
         'id': 'SLPS25688',
         'title': 'Simoun - Ibara Sensou - Fuuin no Ri Maajon (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25688/SLPS-25688-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39562,7 +39562,7 @@ games_ntsc_j = {
     'SLPM62180': {
         'id': 'SLPM62180',
         'title': 'Simple 2000 Honkaku Shikou Series Vol. 1 - The Shougi - Morita Kazurou no Shougi Shinan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62180/SLPM-62180-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39570,7 +39570,7 @@ games_ntsc_j = {
     'SLPM62179': {
         'id': 'SLPM62179',
         'title': 'Simple 2000 Honkaku Shikou Series Vol. 2 - The Igo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62179/SLPM-62179-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39578,7 +39578,7 @@ games_ntsc_j = {
     'SLPM62174': {
         'id': 'SLPM62174',
         'title': 'Simple 2000 Honkaku Shikou Series Vol. 3 - The Chess',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62174/SLPM-62174-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39586,7 +39586,7 @@ games_ntsc_j = {
     'SLPM62198': {
         'id': 'SLPM62198',
         'title': 'Simple 2000 Honkaku Shikou Series Vol. 4 - The Mahjong',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62198/SLPM-62198-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39594,7 +39594,7 @@ games_ntsc_j = {
     'SLPM62397': {
         'id': 'SLPM62397',
         'title': 'Simple 2000 Honkaku Shikou Series Vol. 5 - The Kiryoku Kentei - Tanoshiku Manaberu Igo Nyuumon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62397/SLPM-62397-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39602,7 +39602,7 @@ games_ntsc_j = {
     'SLPM62249': {
         'id': 'SLPM62249',
         'title': 'Simple 2000 Series - Hello Kitty Vol. 1 - Starlight Puzzle - Isogashi Cube Dossun Fuwawa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62249/SLPM-62249-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39610,7 +39610,7 @@ games_ntsc_j = {
     'SLPM62250': {
         'id': 'SLPM62250',
         'title': 'Simple 2000 Series - Hello Kitty Vol. 2 - Minna de Sugoroku - Fushigi na Sekai no Nakayoshi Sugoroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62250/SLPM-62250-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39618,7 +39618,7 @@ games_ntsc_j = {
     'SLKA15028': {
         'id': 'SLKA15028',
         'title': 'Simple 2000 Series - Love - Upper!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15028/SLKA-15028-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39626,7 +39626,7 @@ games_ntsc_j = {
     'SLKA15030': {
         'id': 'SLKA15030',
         'title': 'Simple 2000 Series - The Block - Hyper',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15030.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39634,7 +39634,7 @@ games_ntsc_j = {
     'SLPM62093': {
         'id': 'SLPM62093',
         'title': 'Simple 2000 Series Ultimate Vol. 1 - Love - Smash!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62093.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39642,7 +39642,7 @@ games_ntsc_j = {
     'SLPM65352': {
         'id': 'SLPM65352',
         'title': 'Simple 2000 Series Ultimate Vol. 10 - Love - Songs - Idol ga Classmate',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65352/SLPM-65352-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39650,7 +39650,7 @@ games_ntsc_j = {
     'SLPM65350': {
         'id': 'SLPM65350',
         'title': 'Simple 2000 Series Ultimate Vol. 11 - Wandaba Style - Totsugeki! Mix Live Juice',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65350/SLPM-65350-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39658,7 +39658,7 @@ games_ntsc_j = {
     'SLPM62399': {
         'id': 'SLPM62399',
         'title': 'Simple 2000 Series Ultimate Vol. 13 - Kyousou! Tansha King - Kattobi! Bari Bari Densetsu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62399/SLPM-62399-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39666,7 +39666,7 @@ games_ntsc_j = {
     'SLPM62431': {
         'id': 'SLPM62431',
         'title': 'Simple 2000 Series Ultimate Vol. 14 - Touhai! Dramatic Mahjong - Ten - Tenhoo Doori no Kaidanji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62431/SLPM-62431-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39674,7 +39674,7 @@ games_ntsc_j = {
     'SLPM62468': {
         'id': 'SLPM62468',
         'title': 'Simple 2000 Series Ultimate Vol. 17 - Taisen! Bakudan Poi Poi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62468/SLPM-62468-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39682,7 +39682,7 @@ games_ntsc_j = {
     'SLPM62467': {
         'id': 'SLPM62467',
         'title': 'Simple 2000 Series Ultimate Vol. 18 - Love - Aerobi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62467/SLPM-62467-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39690,7 +39690,7 @@ games_ntsc_j = {
     'SLPM62544': {
         'id': 'SLPM62544',
         'title': 'Simple 2000 Series Ultimate Vol. 19 - Akagi - Yami ni Oritatta Tensai',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62544/SLPM-62544-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39698,7 +39698,7 @@ games_ntsc_j = {
     'SLPM65107': {
         'id': 'SLPM65107',
         'title': 'Simple 2000 Series Ultimate Vol. 2 - Edit Racing',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65107/SLPM-65107-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39706,7 +39706,7 @@ games_ntsc_j = {
     'SLPM62542': {
         'id': 'SLPM62542',
         'title': 'Simple 2000 Series Ultimate Vol. 20 - Love - Mahjong! 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62542/SLPM-62542-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39714,7 +39714,7 @@ games_ntsc_j = {
     'SLPM62571': {
         'id': 'SLPM62571',
         'title': 'Simple 2000 Series Ultimate Vol. 22 - Stylish Mahjong - Usagi - Yasei no Touhai & Usagi - Yasei no Touhai - The Arcade Double Pack',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62571/SLPM-62571-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39722,7 +39722,7 @@ games_ntsc_j = {
     'SLPM65579': {
         'id': 'SLPM65579',
         'title': 'Simple 2000 Series Ultimate Vol. 27 - Houkago no Love Beat',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65579/SLPM-65579-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39730,7 +39730,7 @@ games_ntsc_j = {
     'SLPS25566': {
         'id': 'SLPS25566',
         'title': 'Simple 2000 Series Ultimate Vol. 27 - Houkago no Love Beat',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25566/SLPS-25566-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39738,7 +39738,7 @@ games_ntsc_j = {
     'SLPS20445': {
         'id': 'SLPS20445',
         'title': 'Simple 2000 Series Ultimate Vol. 28 - Tousou! Kenka Grand Prix - Drive to Survive',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20445/SLPS-20445-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39746,7 +39746,7 @@ games_ntsc_j = {
     'SLPM66028': {
         'id': 'SLPM66028',
         'title': 'Simple 2000 Series Ultimate Vol. 33 - Ururun Quest - Koiyuuki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66028/SLPM-66028-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39754,7 +39754,7 @@ games_ntsc_j = {
     'SLPS25717': {
         'id': 'SLPS25717',
         'title': 'Simple 2000 Series Ultimate Vol. 33 - Ururun Quest - Koiyuuki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25717/SLPS-25717-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39762,7 +39762,7 @@ games_ntsc_j = {
     'SLPM62233': {
         'id': 'SLPM62233',
         'title': 'Simple 2000 Series Ultimate Vol. 4 - Urawaza Ikasa Mahjonggai - Nii-san, Tsukanjimatta You da ne',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62233/SLPM-62233-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39770,7 +39770,7 @@ games_ntsc_j = {
     'SLPM62296': {
         'id': 'SLPM62296',
         'title': 'Simple 2000 Series Ultimate Vol. 6 - Love - Upper!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62296/SLPM-62296-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39778,7 +39778,7 @@ games_ntsc_j = {
     'SLPM65345': {
         'id': 'SLPM65345',
         'title': 'Simple 2000 Series Ultimate Vol. 9 - Bakusou! Manhattan - Runabout 3 - Neo Age',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65345/SLPM-65345-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39786,7 +39786,7 @@ games_ntsc_j = {
     'SLPM62065': {
         'id': 'SLPM62065',
         'title': 'Simple 2000 Series Vol. 1 - The Table Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62065/SLPM-62065-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39794,7 +39794,7 @@ games_ntsc_j = {
     'SLPM62231': {
         'id': 'SLPM62231',
         'title': 'Simple 2000 Series Vol. 12 - The Quiz 20,000-mon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62231/SLPM-62231-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39802,7 +39802,7 @@ games_ntsc_j = {
     'SLPS25833': {
         'id': 'SLPS25833',
         'title': "Simple 2000 Series Vol. 122 - Onna no Ko Sen'you - The Ningyo-hime Monogatari - Mermaid Prism",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25833/SLPS-25833-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39810,7 +39810,7 @@ games_ntsc_j = {
     'SLPS25723': {
         'id': 'SLPS25723',
         'title': 'Simple 2000 Series Vol. 123 - The Office Love Jikenbo - Reijou Tantei',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25723/SLPS-25723-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39818,7 +39818,7 @@ games_ntsc_j = {
     'SLPS25874': {
         'id': 'SLPS25874',
         'title': 'Simple 2000 Series Vol. 123 - The Office Love Jikenbo - Reijou Tantei',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25874/SLPS-25874-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39826,7 +39826,7 @@ games_ntsc_j = {
     'SLPM62234': {
         'id': 'SLPM62234',
         'title': "Simple 2000 Series Vol. 13 - Onna no Ko no Tame no - The Ren'ai Adventure - Garasu no Mori",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62234/SLPM-62234-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39834,7 +39834,7 @@ games_ntsc_j = {
     'SLPM62232': {
         'id': 'SLPM62232',
         'title': 'Simple 2000 Series Vol. 15 - The Rugby',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62232/SLPM-62232-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39842,7 +39842,7 @@ games_ntsc_j = {
     'SLPM62252': {
         'id': 'SLPM62252',
         'title': 'Simple 2000 Series Vol. 17 - The Suiri - Arata naru 20 no Jikenbo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62252/SLPM-62252-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39850,7 +39850,7 @@ games_ntsc_j = {
     'SLPM62272': {
         'id': 'SLPM62272',
         'title': 'Simple 2000 Series Vol. 18 - The Party Sugoroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62272/SLPM-62272-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39858,7 +39858,7 @@ games_ntsc_j = {
     'SLPM62270': {
         'id': 'SLPM62270',
         'title': "Simple 2000 Series Vol. 19 - The Ren'ai Simulation - Watashi ni Oma-Cafe",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62270/SLPM-62270-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39866,7 +39866,7 @@ games_ntsc_j = {
     'SLPM62094': {
         'id': 'SLPM62094',
         'title': 'Simple 2000 Series Vol. 2 - The Party Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62094/SLPM-62094-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39874,7 +39874,7 @@ games_ntsc_j = {
     'SLPM62295': {
         'id': 'SLPM62295',
         'title': 'Simple 2000 Series Vol. 22 - The Tsuukin Densha Untenshi - Densha de Go! 3 - Tsuukin-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62295/SLPM-62295-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39882,7 +39882,7 @@ games_ntsc_j = {
     'SLPM62334': {
         'id': 'SLPM62334',
         'title': "Simple 2000 Series Vol. 29 - The Ren'ai Board Game - Seishun 18 Radio",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62334/SLPM-62334-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39890,7 +39890,7 @@ games_ntsc_j = {
     'SLPM62343': {
         'id': 'SLPM62343',
         'title': "Simple 2000 Series Vol. 34 - The Ren'ai Horror Adventure - Hyouryuu Shoujo",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62343/SLPM-62343-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39898,7 +39898,7 @@ games_ntsc_j = {
     'SLPM62398': {
         'id': 'SLPM62398',
         'title': 'Simple 2000 Series Vol. 39 - The Boku no Machi-zukuri - Matching Maker++',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62398/SLPM-62398-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39906,7 +39906,7 @@ games_ntsc_j = {
     'SLPM62160': {
         'id': 'SLPM62160',
         'title': 'Simple 2000 Series Vol. 4 - The Double Mahjong Puzzle',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62160/SLPM-62160-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39914,7 +39914,7 @@ games_ntsc_j = {
     'SLPM62430': {
         'id': 'SLPM62430',
         'title': 'Simple 2000 Series Vol. 43 - The Saiban - Shinmai Shihoukan Momota Tsukasa no 10 no Saiban File',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62430/SLPM-62430-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39922,7 +39922,7 @@ games_ntsc_j = {
     'SLPM65414': {
         'id': 'SLPM65414',
         'title': 'Simple 2000 Series Vol. 45 - The Koi to Namida to, Tsuioku to... Thread Colors - Sayonara no Mukougawa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65414/SLPM-65414-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39930,7 +39930,7 @@ games_ntsc_j = {
     'SLPM62171': {
         'id': 'SLPM62171',
         'title': 'Simple 2000 Series Vol. 5 - The Block Kuzushi Hyper',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62171/SLPM-62171-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39938,7 +39938,7 @@ games_ntsc_j = {
     'SLPM62496': {
         'id': 'SLPM62496',
         'title': 'Simple 2000 Series Vol. 52 - The Chikyuu Shinryakugun - Space Raiders',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62496/SLPM-62496-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39946,7 +39946,7 @@ games_ntsc_j = {
     'SLPM62556': {
         'id': 'SLPM62556',
         'title': 'Simple 2000 Series Vol. 66 - The Party Unou Quiz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62556/SLPM-62556-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39954,7 +39954,7 @@ games_ntsc_j = {
     'SLPM62557': {
         'id': 'SLPM62557',
         'title': 'Simple 2000 Series Vol. 67 - The Suiri - Soshite Dare mo Inaku Natta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62557/SLPM-62557-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39962,7 +39962,7 @@ games_ntsc_j = {
     'SLPM62580': {
         'id': 'SLPM62580',
         'title': 'Simple 2000 Series Vol. 69 - The Board Game Collection',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62580/SLPM-62580-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39970,7 +39970,7 @@ games_ntsc_j = {
     'SLPM62586': {
         'id': 'SLPM62586',
         'title': 'Simple 2000 Series Vol. 70 - The Kanshikikan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62586/SLPM-62586-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39978,7 +39978,7 @@ games_ntsc_j = {
     'SLPM65874': {
         'id': 'SLPM65874',
         'title': "Simple 2000 Series Vol. 71 - The Fantasy Ren'ai Adventure - Kanojo no Densetsu, Boku no Sekiban",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65874/SLPM-65874-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39986,7 +39986,7 @@ games_ntsc_j = {
     'SLPM62588': {
         'id': 'SLPM62588',
         'title': 'Simple 2000 Series Vol. 73 - The Saiyuu Touenden',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62588/SLPM-62588-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -39994,7 +39994,7 @@ games_ntsc_j = {
     'SLPM62579': {
         'id': 'SLPM62579',
         'title': "Simple 2000 Series Vol. 74 - Onna no Ko Sen'you - The Oujisama to Romance - Ripuru no Tamago",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62579/SLPM-62579-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40002,7 +40002,7 @@ games_ntsc_j = {
     'SLPM62604': {
         'id': 'SLPM62604',
         'title': 'Simple 2000 Series Vol. 76 - The Hanasou Eigo no Tabi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62604.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40010,7 +40010,7 @@ games_ntsc_j = {
     'SLPS20439': {
         'id': 'SLPS20439',
         'title': 'Simple 2000 Series Vol. 79 - Akko ni Omakase! The Party Quiz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20439/SLPS-20439-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40018,7 +40018,7 @@ games_ntsc_j = {
     'SLPM62651': {
         'id': 'SLPM62651',
         'title': 'Simple 2000 Series Vol. 83 - The Konchuu Saishuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62651/SLPM-62651-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40026,7 +40026,7 @@ games_ntsc_j = {
     'SLPM65381': {
         'id': 'SLPM65381',
         'title': 'Simple 2000 Series Vol. 84 - The Boku ni Oma-Cafe - Kimagure Strawberry Cafe',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65381/SLPM-65381-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40034,7 +40034,7 @@ games_ntsc_j = {
     'SLPM66088': {
         'id': 'SLPM66088',
         'title': 'Simple 2000 Series Vol. 84 - The Boku ni Oma-Cafe - Kimagure Strawberry Cafe',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66088/SLPM-66088-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40042,7 +40042,7 @@ games_ntsc_j = {
     'SLPM62649': {
         'id': 'SLPM62649',
         'title': 'Simple 2000 Series Vol. 85 - The Sekai Meisaku Gekijou Quiz',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62649/SLPM-62649-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40050,7 +40050,7 @@ games_ntsc_j = {
     'SLPS20431': {
         'id': 'SLPS20431',
         'title': 'Simple 2000 Series Vol. 86 - The Menkyo Shutoku Simulation - Kaisei Douro Koutsuuhou Taiou-ban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20431/SLPS-20431-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40058,7 +40058,7 @@ games_ntsc_j = {
     'SLPS20446': {
         'id': 'SLPS20446',
         'title': 'Simple 2000 Series Vol. 89 - The Party Game 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20446/SLPS-20446-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40066,7 +40066,7 @@ games_ntsc_j = {
     'SLPM62207': {
         'id': 'SLPM62207',
         'title': "Simple 2000 Series Vol. 9 - The Ren'ai Adventure - Bittersweet Fools",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62207/SLPM-62207-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40074,7 +40074,7 @@ games_ntsc_j = {
     'SLPS25581': {
         'id': 'SLPS25581',
         'title': 'Simple 2000 Series Vol. 92 - The Noroi no Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25581/SLPS-25581-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40082,7 +40082,7 @@ games_ntsc_j = {
     'SLPS20454': {
         'id': 'SLPS20454',
         'title': 'Simple 2000 Series Vol. 93 - The Unou Drill - Kodama Mitsuo Sensei Kanshuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20454/SLPS-20454-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40090,7 +40090,7 @@ games_ntsc_j = {
     'SLPS20455': {
         'id': 'SLPS20455',
         'title': 'Simple 2000 Series Vol. 94 - The Aka-Champion - Come on Baby',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20455/SLPS-20455-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40098,7 +40098,7 @@ games_ntsc_j = {
     'SLPM65653': {
         'id': 'SLPM65653',
         'title': 'Simple 2000 Series Vol. 97 - The Koi no Engine - Darling Special Backlash - Koi no Exhaust Heat',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65653/SLPM-65653-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40106,7 +40106,7 @@ games_ntsc_j = {
     'SLPS25632': {
         'id': 'SLPS25632',
         'title': 'Simple 2000 Series Vol. 97 - The Koi no Engine - Darling Special Backlash - Koi no Exhaust Heat',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25632/SLPS-25632-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40114,7 +40114,7 @@ games_ntsc_j = {
     'SLPM65737': {
         'id': 'SLPM65737',
         'title': 'Simple 2000 Series Vol. 98 - The Roman Sabou - Meshimase Roman Sabou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65737/SLPM-65737-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40122,7 +40122,7 @@ games_ntsc_j = {
     'SLPS25631': {
         'id': 'SLPS25631',
         'title': 'Simple 2000 Series Vol. 98 - The Roman Sabou - Meshimase Roman Sabou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25631/SLPS-25631-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40130,7 +40130,7 @@ games_ntsc_j = {
     'SLKA25047': {
         'id': 'SLKA25047',
         'title': 'Sin Combat Choro Q',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25047.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40138,39 +40138,39 @@ games_ntsc_j = {
     'SCAJ30003': {
         'id': 'SCAJ30003',
         'title': 'Siren',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-30003.jpg',
+        'pic0': 'https://images.launchbox-app.com//fa5d9702-d3b2-40e1-ab95-cf3ba549e604.png',
+        'pic1': 'https://images.launchbox-app.com//e3a6c9fa-5c47-4bfd-9479-9b41338eabee.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0rEyCVRelds&list=PLEE2727EDFDE65968&index=1',
     },
     'SCPS15053': {
         'id': 'SCPS15053',
         'title': 'Siren',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com//fa5d9702-d3b2-40e1-ab95-cf3ba549e604.png',
+        'pic1': 'https://images.launchbox-app.com//e3a6c9fa-5c47-4bfd-9479-9b41338eabee.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0rEyCVRelds&list=PLEE2727EDFDE65968&index=1',
     },
     'SCPS19305': {
         'id': 'SCPS19305',
         'title': 'Siren',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19305/SCPS-19305-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//fa5d9702-d3b2-40e1-ab95-cf3ba549e604.png',
+        'pic1': 'https://images.launchbox-app.com//e3a6c9fa-5c47-4bfd-9479-9b41338eabee.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0rEyCVRelds&list=PLEE2727EDFDE65968&index=1',
     },
     'SCPS19312': {
         'id': 'SCPS19312',
         'title': 'Siren',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19312/SCPS-19312-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//fa5d9702-d3b2-40e1-ab95-cf3ba549e604.png',
+        'pic1': 'https://images.launchbox-app.com//e3a6c9fa-5c47-4bfd-9479-9b41338eabee.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=0rEyCVRelds&list=PLEE2727EDFDE65968&index=1',
     },
     'SLPS25616': {
         'id': 'SLPS25616',
         'title': 'Ski Jumping Pairs - Reloaded',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25616.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40178,7 +40178,7 @@ games_ntsc_j = {
     'SLPM55170': {
         'id': 'SLPM55170',
         'title': 'Skip Beat!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55170.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40186,7 +40186,7 @@ games_ntsc_j = {
     'SLPS20286': {
         'id': 'SLPS20286',
         'title': 'Slotter Up Core 2 - Gouda! Minami no Teiou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20286/SLPS-20286-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40194,7 +40194,7 @@ games_ntsc_j = {
     'SLPM62622': {
         'id': 'SLPM62622',
         'title': 'Slotter Up Core 7 - Gekitouda! Street Fighter II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62622/SLPM-62622-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40202,7 +40202,7 @@ games_ntsc_j = {
     'SLPM62682': {
         'id': 'SLPM62682',
         'title': 'Slotter Up Core 8 - Gokuenda! Kyojin no Hoshi III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62682/SLPM-62682-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40210,7 +40210,7 @@ games_ntsc_j = {
     'SLPS20278': {
         'id': 'SLPS20278',
         'title': 'Slotter Up Mania - Chou Oki-Slot! Pioneer Special',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20278/SLPS-20278-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40218,7 +40218,7 @@ games_ntsc_j = {
     'SLPM62778': {
         'id': 'SLPM62778',
         'title': 'Slotter Up Mania 10 - Pioneer Special III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62778/SLPM-62778-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40226,7 +40226,7 @@ games_ntsc_j = {
     'SLPM55228': {
         'id': 'SLPM55228',
         'title': 'Slotter Up Mania 11 - 2027 vs. 2027 II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55228/SLPM-55228-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40234,7 +40234,7 @@ games_ntsc_j = {
     'SLPS20306': {
         'id': 'SLPS20306',
         'title': 'Slotter Up Mania 2 - Kokuchi no Kyoku! Juggler Special',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20306/SLPS-20306-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40242,7 +40242,7 @@ games_ntsc_j = {
     'SLPS20338': {
         'id': 'SLPS20338',
         'title': 'Slotter Up Mania 3 - Densetsu Fukkatsu! New Pegasus Special',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20338/SLPS-20338-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40250,7 +40250,7 @@ games_ntsc_j = {
     'SLPS20351': {
         'id': 'SLPS20351',
         'title': 'Slotter Up Mania 4 - Nangoku no Kou! Super Hana Hana & Shiomahal & Oase',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20351/SLPS-20351-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40258,7 +40258,7 @@ games_ntsc_j = {
     'SLPS20396': {
         'id': 'SLPS20396',
         'title': 'Slotter Up Mania 5 - Soukai Gekida! Mach GoGoGo & Daruma Neko',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20396/SLPS-20396-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40266,7 +40266,7 @@ games_ntsc_j = {
     'SLPM62615': {
         'id': 'SLPM62615',
         'title': 'Slotter Up Mania 6 - Oki no Neppuu! Pioneer Special II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62615/SLPM-62615-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40274,7 +40274,7 @@ games_ntsc_j = {
     'SLPM62693': {
         'id': 'SLPM62693',
         'title': 'Slotter Up Mania 7 - Saishin Saikyou! Pioneer MAX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62693/SLPM-62693-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40282,7 +40282,7 @@ games_ntsc_j = {
     'SLPM62694': {
         'id': 'SLPM62694',
         'title': 'Slotter Up Mania 8 - Senkou Kokuchi! Juggler Special II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62694/SLPM-62694-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40290,7 +40290,7 @@ games_ntsc_j = {
     'SLPM62773': {
         'id': 'SLPM62773',
         'title': 'Slotter Up Mania 9 - Atsu Oki da ze! Mensoore-30 & Mensoore 2-30',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62773/SLPM-62773-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40298,7 +40298,7 @@ games_ntsc_j = {
     'SCKA20044': {
         'id': 'SCKA20044',
         'title': 'Sly Cooper 2 - Goedo Brothers Daejakjeon!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20044.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40314,7 +40314,7 @@ games_ntsc_j = {
     'SCKA20063': {
         'id': 'SCKA20063',
         'title': 'Sly Cooper 3 - Choehu-ui Daedo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20063.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40330,7 +40330,7 @@ games_ntsc_j = {
     'SLPS20171': {
         'id': 'SLPS20171',
         'title': 'Smash Court Pro Tournament',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20171/SLPS-20171-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40338,7 +40338,7 @@ games_ntsc_j = {
     'SCKA20033': {
         'id': 'SCKA20033',
         'title': 'Smash Court Pro Tournament 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20033.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40346,7 +40346,7 @@ games_ntsc_j = {
     'SLPS25361': {
         'id': 'SLPS25361',
         'title': 'Smash Court Pro Tournament 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25361/SLPS-25361-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40362,31 +40362,31 @@ games_ntsc_j = {
     'SLAJ25027': {
         'id': 'SLAJ25027',
         'title': 'Sonic Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25027.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/195976e2-a0ff-4f94-be4a-74ec4a0dac13.jpg',
         #'snd0':
     },
     'SLKA25122': {
         'id': 'SLKA25122',
         'title': 'Sonic Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25122.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/195976e2-a0ff-4f94-be4a-74ec4a0dac13.jpg',
         #'snd0':
     },
     'SLPM65431': {
         'id': 'SLPM65431',
         'title': 'Sonic Heroes',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65431/SLPM-65431-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/195976e2-a0ff-4f94-be4a-74ec4a0dac13.jpg',
         #'snd0':
     },
     'SLPM66281': {
         'id': 'SLPM66281',
         'title': 'Sonic Riders',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66281.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40394,7 +40394,7 @@ games_ntsc_j = {
     'SLPM65848': {
         'id': 'SLPM65848',
         'title': 'Sorairo no Organ Remix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65848/SLPM-65848-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40402,7 +40402,7 @@ games_ntsc_j = {
     'SLPM55013': {
         'id': 'SLPM55013',
         'title': 'Sorayume',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55013/SLPM-55013-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40410,7 +40410,7 @@ games_ntsc_j = {
     'SLPM65065': {
         'id': 'SLPM65065',
         'title': 'Sorcerous Stabber Orphen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65065/SLPM-65065-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40418,7 +40418,7 @@ games_ntsc_j = {
     'SLPS25008': {
         'id': 'SLPS25008',
         'title': 'Sorcerous Stabber Orphen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25008/SLPS-25008-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40426,7 +40426,7 @@ games_ntsc_j = {
     'SLPM65971': {
         'id': 'SLPM65971',
         'title': 'Soshite Bokura wa, ... and He Said',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65971/SLPM-65971-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40434,7 +40434,7 @@ games_ntsc_j = {
     'SLPM66351': {
         'id': 'SLPM66351',
         'title': 'Soshite Kono Sora ni Kirameku Kimi no Uta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66351/SLPM-66351-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40442,7 +40442,7 @@ games_ntsc_j = {
     'SLPM66659': {
         'id': 'SLPM66659',
         'title': 'Soshite Kono Sora ni Kirameku Kimi no Uta XXX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66659/SLPM-66659-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40450,7 +40450,7 @@ games_ntsc_j = {
     'SLPM55040': {
         'id': 'SLPM55040',
         'title': 'Soukoku no Kusabi - Hiiro no Kakera 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55040/SLPM-55040-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40458,7 +40458,7 @@ games_ntsc_j = {
     'SLPM55039': {
         'id': 'SLPM55039',
         'title': 'Soukoku no Kusabi - Hiiro no Kakera 3 (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55039/SLPM-55039-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40466,7 +40466,7 @@ games_ntsc_j = {
     'SLPS25739': {
         'id': 'SLPS25739',
         'title': 'Soul Cradle - Sekai o Kurau Mono',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25739/SLPS-25739-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40474,7 +40474,7 @@ games_ntsc_j = {
     'SLPS25738': {
         'id': 'SLPS25738',
         'title': 'Soul Cradle - Sekai o Kurau Mono (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25738/SLPS-25738-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40482,7 +40482,7 @@ games_ntsc_j = {
     'SLPS25912': {
         'id': 'SLPS25912',
         'title': 'Soul Eater - Battle Resonance',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25912/SLPS-25912-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40490,7 +40490,7 @@ games_ntsc_j = {
     'SLPM66437': {
         'id': 'SLPM66437',
         'title': 'Soul Link Extension',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66437/SLPM-66437-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40506,7 +40506,7 @@ games_ntsc_j = {
     'SLPM67516': {
         'id': 'SLPM67516',
         'title': 'Soul Reaver 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67516.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40514,7 +40514,7 @@ games_ntsc_j = {
     'SLPS25085': {
         'id': 'SLPS25085',
         'title': 'Soul Reaver 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25085.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40522,7 +40522,7 @@ games_ntsc_j = {
     'SCKA20016': {
         'id': 'SCKA20016',
         'title': 'Soulcalibur II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20016/SCKA-20016-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40530,7 +40530,7 @@ games_ntsc_j = {
     'SLPS25230': {
         'id': 'SLPS25230',
         'title': 'Soulcalibur II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25230.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40538,7 +40538,7 @@ games_ntsc_j = {
     'SCAJ20159': {
         'id': 'SCAJ20159',
         'title': 'Soulcalibur III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20159.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40546,7 +40546,7 @@ games_ntsc_j = {
     'SCKA20059': {
         'id': 'SCKA20059',
         'title': 'Soulcalibur III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20059.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40554,7 +40554,7 @@ games_ntsc_j = {
     'SLPS25577': {
         'id': 'SLPS25577',
         'title': 'Soulcalibur III',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25577/SLPS-25577-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40562,7 +40562,7 @@ games_ntsc_j = {
     'SLPM65095': {
         'id': 'SLPM65095',
         'title': 'Space Channel 5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65095/SLPM-65095-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40570,7 +40570,7 @@ games_ntsc_j = {
     'SLPM65096': {
         'id': 'SLPM65096',
         'title': 'Space Channel 5 Part 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65096/SLPM-65096-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40578,7 +40578,7 @@ games_ntsc_j = {
     'SLPM74404': {
         'id': 'SLPM74404',
         'title': 'Space Channel 5 Part 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-74404/SLPM-74404-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40586,7 +40586,7 @@ games_ntsc_j = {
     'SCPS11025': {
         'id': 'SCPS11025',
         'title': 'Space Fishermen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-11025/SCPS-11025-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40594,7 +40594,7 @@ games_ntsc_j = {
     'SLKA15002': {
         'id': 'SLKA15002',
         'title': 'Space Raiders',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15002.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40602,7 +40602,7 @@ games_ntsc_j = {
     'SLPM62275': {
         'id': 'SLPM62275',
         'title': 'Space Raiders',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62275/SLPM-62275-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40612,53 +40612,53 @@ games_ntsc_j = {
         'title': 'Sphinx and the Cursed Mummy',
         #'icon0':
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/912c4565-6dc1-487e-a47d-79133bc4fcd4.jpg',
         #'snd0':
     },
     'SLPM65205': {
         'id': 'SLPM65205',
         'title': 'Spider-Man',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65205/SLPM-65205-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/4978d81d-b879-466b-ad02-428763a0e7b7.png',
+        'pic1': 'https://images.launchbox-app.com/42832fd2-6252-4627-b385-49eff011c1ed.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=sC6-sCoS51w',
     },
     'SLPM66121': {
         'id': 'SLPM66121',
         'title': 'Spider-Man 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66121/SLPM-66121-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/0a5e949e-5072-4f8c-ac64-ccb0b237837d.png',
+        'pic1': 'https://images.launchbox-app.com/0267b654-ecb0-4270-a1df-96c75896b65d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=UTRZGIsSX5w',
     },
     'SLPM65113': {
         'id': 'SLPM65113',
         'title': 'Splashdown',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/r2_c5866848-0d2c-4bde-85fa-7afa324ef720.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/86eb1e40-36d7-4305-b770-937341121ff0.jpg',
         #'snd0':
     },
     'SLKA25007': {
         'id': 'SLKA25007',
         'title': 'Spy Fiction',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25007/SLKA-25007-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/afdd172e-eaae-4bd2-8566-aa96b60081ca.jpg',
         #'snd0':
     },
     'SLPS25311': {
         'id': 'SLPS25311',
         'title': 'Spy Fiction',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25311/SLPS-25311-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/afdd172e-eaae-4bd2-8566-aa96b60081ca.jpg',
         #'snd0':
     },
     'SLPM65090': {
         'id': 'SLPM65090',
         'title': 'Spyhunter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65090.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40666,23 +40666,23 @@ games_ntsc_j = {
     'SCPS55019': {
         'id': 'SCPS55019',
         'title': 'Star Ocean - Till the End of Time',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55019.jpg',
+        'pic0': 'https://images.launchbox-app.com/b64d4cf7-948f-4217-8a28-2b36cf656b76.png',
+        'pic1': 'https://images.launchbox-app.com/24f2713e-4933-4b80-bcb7-bcca72615952.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=pEMr9waZaaw&list=PLeQ8lYZtvUXMAlt_yJZ1idTy7FtkzsImu&index=1',
     },
     'SLPM65209': {
         'id': 'SLPM65209',
         'title': 'Star Ocean - Till the End of Time',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65209/SLPM-65209-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/b64d4cf7-948f-4217-8a28-2b36cf656b76.png',
+        'pic1': 'https://images.launchbox-app.com/24f2713e-4933-4b80-bcb7-bcca72615952.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=pEMr9waZaaw&list=PLeQ8lYZtvUXMAlt_yJZ1idTy7FtkzsImu&index=1',
     },
     'SLPM65438': {
         'id': 'SLPM65438',
         'title': "Star Ocean - Till the End of Time - Director's Cut",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65438.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40690,7 +40690,7 @@ games_ntsc_j = {
     'SLPM65439': {
         'id': 'SLPM65439',
         'title': "Star Ocean - Till the End of Time - Director's Cut",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65438.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40698,7 +40698,7 @@ games_ntsc_j = {
     'SLPM66478': {
         'id': 'SLPM66478',
         'title': "Star Ocean - Till the End of Time - Director's Cut",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66478/SLPM-66478-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40706,7 +40706,7 @@ games_ntsc_j = {
     'SLPM66479': {
         'id': 'SLPM66479',
         'title': "Star Ocean - Till the End of Time - Director's Cut",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66478/SLPM-66478-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40714,23 +40714,23 @@ games_ntsc_j = {
     'SLPM65687': {
         'id': 'SLPM65687',
         'title': 'Star Wars - Battlefront',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65687/SLPM-65687-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//478fe84f-c79a-4cb7-9b88-d840d323d34d.png',
+        'pic1': 'https://images.launchbox-app.com//81a28eaa-beaa-4c9f-9c40-c32a945e2046.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=8Ymavqg-8no&list=PLonU6sZXHsfqsZOtXqeuKXmmXRG7pzyhL&index=3',
     },
     'SLPM66148': {
         'id': 'SLPM66148',
         'title': 'Star Wars - Battlefront',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66148/SLPM-66148-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//478fe84f-c79a-4cb7-9b88-d840d323d34d.png',
+        'pic1': 'https://images.launchbox-app.com//81a28eaa-beaa-4c9f-9c40-c32a945e2046.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=8Ymavqg-8no&list=PLonU6sZXHsfqsZOtXqeuKXmmXRG7pzyhL&index=3',
     },
     'SLPM66046': {
         'id': 'SLPM66046',
         'title': 'Star Wars - Episode III - Sith no Fukushuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66046/SLPM-66046-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40738,7 +40738,7 @@ games_ntsc_j = {
     'SLPM66252': {
         'id': 'SLPM66252',
         'title': 'Star Wars - Episode III - Sith no Fukushuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66252.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40746,7 +40746,7 @@ games_ntsc_j = {
     'SLPM66515': {
         'id': 'SLPM66515',
         'title': 'Star Wars - Episode III - Sith no Fukushuu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66515.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40754,7 +40754,7 @@ games_ntsc_j = {
     'SLPM65726': {
         'id': 'SLPM65726',
         'title': 'Star Wars - Jango Fett',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65726/SLPM-65726-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40762,15 +40762,15 @@ games_ntsc_j = {
     'SLPS25147': {
         'id': 'SLPS25147',
         'title': 'Star Wars - Jedi Starfighter',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25147/SLPS-25147-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//48241806-fc54-4189-a744-3b72b36d7bdc.png',
+        'pic1': 'https://images.launchbox-app.com//e9df000a-bace-426f-9171-b96f5458cd46.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=wD8ePd6kAjc&list=PLon7WNA0Cke7O1FnbEFUNJ5LjEC-tBZ2B&index=122',
     },
     'SLPM66879': {
         'id': 'SLPM66879',
         'title': 'StarTRain - Your Past Makes Your Future (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66879/SLPM-66879-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40779,14 +40779,14 @@ games_ntsc_j = {
         'id': 'SLKA25090',
         'title': 'Starsky & Hutch',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/34aa11ad-98f0-45d9-9748-295d9f2136b3.png',
         #'pic1':
         #'snd0':
     },
     'SLPM66485': {
         'id': 'SLPM66485',
         'title': 'State of Emergency Revenge',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66485.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40794,7 +40794,7 @@ games_ntsc_j = {
     'SLPM65558': {
         'id': 'SLPM65558',
         'title': 'Steady x Study',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65558/SLPM-65558-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40802,7 +40802,7 @@ games_ntsc_j = {
     'SLPS25502': {
         'id': 'SLPS25502',
         'title': 'Steamboy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25502/SLPS-25502-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40810,7 +40810,7 @@ games_ntsc_j = {
     'SLPS25611': {
         'id': 'SLPS25611',
         'title': 'Strawberry Panic! (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25611/SLPS-25611-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40818,15 +40818,15 @@ games_ntsc_j = {
     'SLPS20003': {
         'id': 'SLPS20003',
         'title': 'Street Fighter EX3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20003.jpg',
+        'pic0': 'https://images.launchbox-app.com/74fc6644-d756-4790-bc15-8bef0078aad4.png',
+        'pic1': 'https://images.launchbox-app.com/8cebed08-6282-4070-8edd-0fe89c59d16e.png',
+        'snd0': 'https://www.youtube.com/watch?v=1gTt0VXAALg',
     },
     'SLPM55173': {
         'id': 'SLPM55173',
         'title': 'Strike Witches - Anata to Dekiru Koto - A Little Peaceful Days',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55173/SLPM-55173-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40834,7 +40834,7 @@ games_ntsc_j = {
     'SLPM55174': {
         'id': 'SLPM55174',
         'title': 'Strike Witches - Anata to Dekiru Koto - A Little Peaceful Days',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55174/SLPM-55174-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40842,7 +40842,7 @@ games_ntsc_j = {
     'SLPS20152': {
         'id': 'SLPS20152',
         'title': 'Stunt GP',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/r2_2dd1ab0c-dd77-4f22-8db8-6fc2157aa123.png',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40850,7 +40850,7 @@ games_ntsc_j = {
     'SLPM55047': {
         'id': 'SLPM55047',
         'title': 'Sugar + Spice! Ano Ko no Suteki na Nani mo Kamo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55047/SLPM-55047-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40858,7 +40858,7 @@ games_ntsc_j = {
     'SLPS25587': {
         'id': 'SLPS25587',
         'title': 'Sugar^2 Rune - Koi mo Oshare mo Pick-Up',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25587/SLPS-25587-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40866,7 +40866,7 @@ games_ntsc_j = {
     'SLPM62437': {
         'id': 'SLPM62437',
         'title': 'Sui Sui Sweet - Amai Koi no Mitsukekata',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62437/SLPM-62437-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40874,7 +40874,7 @@ games_ntsc_j = {
     'SLPM65751': {
         'id': 'SLPM65751',
         'title': 'Suigetsu - Mayoigokoro',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65751/SLPM-65751-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40882,7 +40882,7 @@ games_ntsc_j = {
     'SLPM66787': {
         'id': 'SLPM66787',
         'title': 'Suika A.S+ - Eternal Name',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66787.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40890,7 +40890,7 @@ games_ntsc_j = {
     'SLPS20352': {
         'id': 'SLPS20352',
         'title': 'Suki na Mono wa Suki dakara Shou ga Nai!! First Limit & Target Nights - Sukishou! Episode 01+02 (First Limit - Sukishou! Episode 01)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20352/SLPS-20352-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40898,7 +40898,7 @@ games_ntsc_j = {
     'SLPS20353': {
         'id': 'SLPS20353',
         'title': 'Suki na Mono wa Suki dakara Shou ga Nai!! First Limit & Target Nights - Sukishou! Episode 01+02 (Target Nights - Sukishou! Episode 02)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20352/SLPS-20352-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40906,7 +40906,7 @@ games_ntsc_j = {
     'SLPS20394': {
         'id': 'SLPS20394',
         'title': 'Suki na Mono wa Suki dakara Shou ga Nai!! Rain - Sukishou! Episode 03',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20394/SLPS-20394-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40914,7 +40914,7 @@ games_ntsc_j = {
     'SLPS25267': {
         'id': 'SLPS25267',
         'title': 'Summon Night 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25267.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40922,7 +40922,7 @@ games_ntsc_j = {
     'SLPS73211': {
         'id': 'SLPS73211',
         'title': 'Summon Night 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73211/SLPS-73211-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40930,7 +40930,7 @@ games_ntsc_j = {
     'SLPS25778': {
         'id': 'SLPS25778',
         'title': 'Sumomomo Momomo - Chijou Saikyou no Yome - Keishou Shimasho! Koi no Hanamuko Soudatsusen!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25778/SLPS-25778-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40938,7 +40938,7 @@ games_ntsc_j = {
     'SLPS25777': {
         'id': 'SLPS25777',
         'title': 'Sumomomo Momomo - Chijou Saikyou no Yome - Keishou Shimasho! Koi no Hanamuko Soudatsusen!! (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25777/SLPS-25777-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40946,7 +40946,7 @@ games_ntsc_j = {
     'SLPM65021': {
         'id': 'SLPM65021',
         'title': 'Super Galdelic Hour',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65021/SLPM-65021-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40954,23 +40954,23 @@ games_ntsc_j = {
     'SLKA25290': {
         'id': 'SLKA25290',
         'title': 'Super Monkey Ball Deluxe',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25290.jpg',
+        'pic0': 'https://images.launchbox-app.com/fcda0321-41b7-4be0-bfaf-bfa1f95ce2e5.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65909': {
         'id': 'SLPM65909',
         'title': 'Super Monkey Ball Deluxe',
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65909/SLPM-65909-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/fcda0321-41b7-4be0-bfaf-bfa1f95ce2e5.png',
         #'pic1':
         #'snd0':
     },
     'SLPM62471': {
         'id': 'SLPM62471',
         'title': 'SuperLite 2000 Vol. 16 - UNO Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62471/SLPM-62471-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40978,7 +40978,7 @@ games_ntsc_j = {
     'SLPM62143': {
         'id': 'SLPM62143',
         'title': 'SuperLite 2000 Vol. 17 - Hakoniwa Tetsudou - Blue Train Tokkyuu-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62143/SLPM-62143-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40986,7 +40986,7 @@ games_ntsc_j = {
     'SLPM62460': {
         'id': 'SLPM62460',
         'title': 'SuperLite 2000 Vol. 17 - Hakoniwa Tetsudou - Blue Train Tokkyuu-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62460/SLPM-62460-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -40994,7 +40994,7 @@ games_ntsc_j = {
     'SLPM62487': {
         'id': 'SLPM62487',
         'title': 'SuperLite 2000 Vol. 19 - Hanafuda',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62487.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41002,7 +41002,7 @@ games_ntsc_j = {
     'SLPM65601': {
         'id': 'SLPM65601',
         'title': 'SuperLite 2000 Vol. 20 - Omoide ni Kawaru Kimi - Memories Off',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65601.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41010,7 +41010,7 @@ games_ntsc_j = {
     'SLPM65664': {
         'id': 'SLPM65664',
         'title': 'SuperLite 2000 Vol. 22 - Memories Off Duet',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65664/SLPM-65664-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41018,7 +41018,7 @@ games_ntsc_j = {
     'SLPM55088': {
         'id': 'SLPM55088',
         'title': 'SuperLite 2000 Vol. 23 - Never 7 - The End of Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55088/SLPM-55088-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41026,7 +41026,7 @@ games_ntsc_j = {
     'SLPM65689': {
         'id': 'SLPM65689',
         'title': 'SuperLite 2000 Vol. 23 - Never 7 - The End of Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65689/SLPM-65689-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41034,7 +41034,7 @@ games_ntsc_j = {
     'SLPM65691': {
         'id': 'SLPM65691',
         'title': 'SuperLite 2000 Vol. 24 - Ever 17 - The Out of Infinity - Premium Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65691/SLPM-65691-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41042,7 +41042,7 @@ games_ntsc_j = {
     'SLPM65928': {
         'id': 'SLPM65928',
         'title': 'SuperLite 2000 Vol. 29 - Memories Off Mix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65928/SLPM-65928-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41050,7 +41050,7 @@ games_ntsc_j = {
     'SLPM62608': {
         'id': 'SLPM62608',
         'title': 'SuperLite 2000 Vol. 30 - Yoshinoya',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62608/SLPM-62608-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41058,7 +41058,7 @@ games_ntsc_j = {
     'SLPM65994': {
         'id': 'SLPM65994',
         'title': 'SuperLite 2000 Vol. 31 - Remember 11 - The Age of Infinity',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65994/SLPM-65994-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41066,7 +41066,7 @@ games_ntsc_j = {
     'SLPM66015': {
         'id': 'SLPM66015',
         'title': 'SuperLite 2000 Vol. 32 - Ai yori Aoshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66015/SLPM-66015-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41074,7 +41074,7 @@ games_ntsc_j = {
     'SLPM66039': {
         'id': 'SLPM66039',
         'title': 'SuperLite 2000 Vol. 33 - Memories Off - Sorekara',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66039/SLPM-66039-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41082,7 +41082,7 @@ games_ntsc_j = {
     'SLPM65732': {
         'id': 'SLPM65732',
         'title': 'SuperLite 2000 Vol. 34 - Akai Ito',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65732/SLPM-65732-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41090,7 +41090,7 @@ games_ntsc_j = {
     'SLPM66136': {
         'id': 'SLPM66136',
         'title': 'SuperLite 2000 Vol. 34 - Akai Ito',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66136.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41098,7 +41098,7 @@ games_ntsc_j = {
     'SLPM66195': {
         'id': 'SLPM66195',
         'title': 'SuperLite 2000 Vol. 35 - Monochrome',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66195/SLPM-66195-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41106,7 +41106,7 @@ games_ntsc_j = {
     'SLPM66273': {
         'id': 'SLPM66273',
         'title': 'SuperLite 2000 Vol. 37 - Memories Off - After Rain Vol. 1 - Orizuru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66273/SLPM-66273-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41114,7 +41114,7 @@ games_ntsc_j = {
     'SLPM66282': {
         'id': 'SLPM66282',
         'title': 'SuperLite 2000 Vol. 38 - Memories Off - After Rain Vol. 2 - Souen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66282.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41122,7 +41122,7 @@ games_ntsc_j = {
     'SLPM65690': {
         'id': 'SLPM65690',
         'title': 'SuperLite 2000 Vol. 39 - Konohana 4 - Yami o Harau Inori',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65690/SLPM-65690-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41130,7 +41130,7 @@ games_ntsc_j = {
     'SLPM66361': {
         'id': 'SLPM66361',
         'title': 'SuperLite 2000 Vol. 39 - Konohana 4 - Yami o Harau Inori',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66361/SLPM-66361-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41138,7 +41138,7 @@ games_ntsc_j = {
     'SLPM66283': {
         'id': 'SLPM66283',
         'title': 'SuperLite 2000 Vol. 40 - Memories Off - After Rain Vol. 3 - Sotsugyou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66283/SLPM-66283-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41146,7 +41146,7 @@ games_ntsc_j = {
     'SLPM65982': {
         'id': 'SLPM65982',
         'title': 'SuperLite 2000 Vol. 41 - Tokyo Bus Guide 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65982.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41154,7 +41154,7 @@ games_ntsc_j = {
     'SLPM66555': {
         'id': 'SLPM66555',
         'title': 'SuperLite 2000 Vol. 41 - Tokyo Bus Guide 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66555/SLPM-66555-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41162,7 +41162,7 @@ games_ntsc_j = {
     'SLPM66571': {
         'id': 'SLPM66571',
         'title': 'SuperLite 2000 Vol. 42 - Memories Off 5 - Togireta Film',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66571/SLPM-66571-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41170,7 +41170,7 @@ games_ntsc_j = {
     'SLPM66696': {
         'id': 'SLPM66696',
         'title': 'SuperLite 2000 Vol. 43 - Memories Off - Sorekara Again',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66696/SLPM-66696-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41178,7 +41178,7 @@ games_ntsc_j = {
     'SLPM55165': {
         'id': 'SLPM55165',
         'title': 'SuperLite 2000 Vol. 44 - Aoi Shiro',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55165/SLPM-55165-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41186,7 +41186,7 @@ games_ntsc_j = {
     'SLPM65032': {
         'id': 'SLPM65032',
         'title': 'SuperLite 2000 Vol. 5 - Tokyo Bus Guide - Kyou kara Kimi mo Untenshu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65032/SLPM-65032-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41194,7 +41194,7 @@ games_ntsc_j = {
     'SLPM65349': {
         'id': 'SLPM65349',
         'title': 'SuperLite 2000 Vol. 5 - Tokyo Bus Guide - Kyou kara Kimi mo Untenshu',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65349.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41202,7 +41202,7 @@ games_ntsc_j = {
     'SLPM65353': {
         'id': 'SLPM65353',
         'title': 'SuperLite 2000 Vol. 6 - Konohana 2 - Todokanai Requiem',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65353/SLPM-65353-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41210,7 +41210,7 @@ games_ntsc_j = {
     'SLPS20197': {
         'id': 'SLPS20197',
         'title': 'Surfing Air Show with RatBoy',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20197/SLPS-20197-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41218,7 +41218,7 @@ games_ntsc_j = {
     'SLKA25131': {
         'id': 'SLKA25131',
         'title': 'Suwanggi - Project Altered Beast',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25131/SLKA-25131-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41226,7 +41226,7 @@ games_ntsc_j = {
     'SLPS25821': {
         'id': 'SLPS25821',
         'title': 'Suzumiya Haruhi no Tomadoi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25821.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41234,7 +41234,7 @@ games_ntsc_j = {
     'SLPS25822': {
         'id': 'SLPS25822',
         'title': 'Suzumiya Haruhi no Tomadoi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25822.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41242,7 +41242,7 @@ games_ntsc_j = {
     'SLPS73264': {
         'id': 'SLPS73264',
         'title': 'Suzumiya Haruhi no Tomadoi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73264/SLPS-73264-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41250,7 +41250,7 @@ games_ntsc_j = {
     'SLPM55243': {
         'id': 'SLPM55243',
         'title': 'Suzunone Seven! Rebirth Knot',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55243.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41258,7 +41258,7 @@ games_ntsc_j = {
     'SLPM55185': {
         'id': 'SLPM55185',
         'title': 'Sweet Honey Coming',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55185/SLPM-55185-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41266,7 +41266,7 @@ games_ntsc_j = {
     'SLPS25190': {
         'id': 'SLPS25190',
         'title': 'Sweet Legacy - Boku to Kanojo no Na mo Nai Okashi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25190/SLPS-25190-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41274,7 +41274,7 @@ games_ntsc_j = {
     'SLPS25483': {
         'id': 'SLPS25483',
         'title': 'Sweet Season',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25483/SLPS-25483-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41282,7 +41282,7 @@ games_ntsc_j = {
     'SLPM65121': {
         'id': 'SLPM65121',
         'title': 'Switch',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65121/SLPM-65121-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41290,15 +41290,15 @@ games_ntsc_j = {
     'SCKA20032': {
         'id': 'SCKA20032',
         'title': 'Syphon Filter - The Omega Strain',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20032.jpg',
+        'pic0': 'https://images.launchbox-app.com/34f13b9b-5da4-40c6-82b6-bd6110fde35b.png',
+        'pic1': 'https://images.launchbox-app.com/a0c5832b-6855-4d18-8e78-0233aeec1181.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=RtVNDW1eCLM',
     },
     'SLPM65369': {
         'id': 'SLPM65369',
         'title': 'TBS All Star Kanshasai 2003 Aki - Chou Gouka! Quiz Ketteiban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65369/SLPM-65369-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41306,7 +41306,7 @@ games_ntsc_j = {
     'SLPM65261': {
         'id': 'SLPM65261',
         'title': 'TBS All Star Kanshasai Vol. 1 - Chou Gouka! Quiz Ketteiban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65261/SLPM-65261-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41314,7 +41314,7 @@ games_ntsc_j = {
     'SLPM65578': {
         'id': 'SLPM65578',
         'title': 'TBS All Star Kanshasai Vol. 1 - Chou Gouka! Quiz Ketteiban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65578/SLPM-65578-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41322,15 +41322,15 @@ games_ntsc_j = {
     'SLPM66498': {
         'id': 'SLPM66498',
         'title': 'TOCA Race Driver 2 - Ultimate Racing Simulator',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66498.jpg',
+        'pic0': 'https://images.launchbox-app.com/7ac3421e-a283-4244-ae83-ce7ec71b7db9.png',
+        'pic1': 'https://images.launchbox-app.com/0e67e34b-e3af-4ef0-be1a-65efb2902700.jpg',
         #'snd0':
     },
     'SCPS15002': {
         'id': 'SCPS15002',
         'title': 'TVDJ',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15002.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41354,7 +41354,7 @@ games_ntsc_j = {
     'SLPS20117': {
         'id': 'SLPS20117',
         'title': 'Taikyoku Mahjong - Net de Ron!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20117/SLPS-20117-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41362,7 +41362,7 @@ games_ntsc_j = {
     'SLPM62612': {
         'id': 'SLPM62612',
         'title': 'Taisen Hot Gimmick - Axes-jong',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62612/SLPM-62612-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41370,7 +41370,7 @@ games_ntsc_j = {
     'SLPM62611': {
         'id': 'SLPM62611',
         'title': 'Taisen Hot Gimmick - Axes-jong (Special-ban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62611/SLPM-62611-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41378,7 +41378,7 @@ games_ntsc_j = {
     'SLPM65228': {
         'id': 'SLPM65228',
         'title': 'Taishou Mononoke Ibunroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65228.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41386,7 +41386,7 @@ games_ntsc_j = {
     'SLKA15056': {
         'id': 'SLKA15056',
         'title': 'Taito Legends',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15056.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41394,7 +41394,7 @@ games_ntsc_j = {
     'SLPM66092': {
         'id': 'SLPM66092',
         'title': 'Taito Memories - Gekan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66092.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41402,7 +41402,7 @@ games_ntsc_j = {
     'SLPM66776': {
         'id': 'SLPM66776',
         'title': 'Taito Memories - Gekan (Eternal Hits)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66776.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41410,7 +41410,7 @@ games_ntsc_j = {
     'SLPM66521': {
         'id': 'SLPM66521',
         'title': 'Taito Memories - Gekan (Taito Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66521.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41418,7 +41418,7 @@ games_ntsc_j = {
     'SLPM66057': {
         'id': 'SLPM66057',
         'title': 'Taito Memories - Joukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66057/SLPM-66057-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41426,7 +41426,7 @@ games_ntsc_j = {
     'SLPM66775': {
         'id': 'SLPM66775',
         'title': 'Taito Memories - Joukan (Eternal Hits)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66775/SLPM-66775-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41434,7 +41434,7 @@ games_ntsc_j = {
     'SLPM66402': {
         'id': 'SLPM66402',
         'title': 'Taito Memories - Joukan (Taito Best)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66402.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41442,7 +41442,7 @@ games_ntsc_j = {
     'SLPM55018': {
         'id': 'SLPM55018',
         'title': 'Taito Memories II - Gekan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55018/SLPM-55018-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41450,7 +41450,7 @@ games_ntsc_j = {
     'SLPM66713': {
         'id': 'SLPM66713',
         'title': 'Taito Memories II - Gekan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66713/SLPM-66713-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41458,7 +41458,7 @@ games_ntsc_j = {
     'SLPM55017': {
         'id': 'SLPM55017',
         'title': 'Taito Memories II - Joukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55017/SLPM-55017-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41466,7 +41466,7 @@ games_ntsc_j = {
     'SLPM66649': {
         'id': 'SLPM66649',
         'title': 'Taito Memories II - Joukan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66649/SLPM-66649-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41475,14 +41475,14 @@ games_ntsc_j = {
         'id': 'SLKA25142',
         'title': 'Tak and the Power of Juju',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/1955bf85-855d-48b5-9cad-dfae4feb2f81.png',
         #'pic1':
         #'snd0':
     },
     'SLPM62407': {
         'id': 'SLPM62407',
         'title': 'Takahashi Naoko no Marathon Shiyou yo!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62407/SLPM-62407-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41490,39 +41490,39 @@ games_ntsc_j = {
     'SCAJ20145': {
         'id': 'SCAJ20145',
         'title': 'Tales of Legendia',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/ffe51919-f7b3-4e00-b1ad-ea0a4021288f.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/b5fbc9fc-2101-41dd-911c-2ab25261525f.jpg',
         #'snd0':
     },
     'SCKA20050': {
         'id': 'SCKA20050',
         'title': 'Tales of Legendia',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/d7d8c026-a74b-474e-bdf4-b09569ae2d2a.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/b5fbc9fc-2101-41dd-911c-2ab25261525f.jpg',
         #'snd0':
     },
     'SLPS25533': {
         'id': 'SLPS25533',
         'title': 'Tales of Legendia',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/ffe51919-f7b3-4e00-b1ad-ea0a4021288f.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/b5fbc9fc-2101-41dd-911c-2ab25261525f.jpg',
         #'snd0':
     },
     'SLPS73242': {
         'id': 'SLPS73242',
         'title': 'Tales of Legendia',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/ffe51919-f7b3-4e00-b1ad-ea0a4021288f.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/b5fbc9fc-2101-41dd-911c-2ab25261525f.jpg',
         #'snd0':
     },
     'SLPS25450': {
         'id': 'SLPS25450',
         'title': 'Tales of Rebirth',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25450/SLPS-25450-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41530,31 +41530,31 @@ games_ntsc_j = {
     'SCAJ20163': {
         'id': 'SCAJ20163',
         'title': 'Tales of the Abyss',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20163/SCAJ-20163-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/4cb53ee8-adb4-4faa-945d-67c137914e99.jpg',
         #'snd0':
     },
     'SLPS25586': {
         'id': 'SLPS25586',
         'title': 'Tales of the Abyss',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25586/SLPS-25586-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/4cb53ee8-adb4-4faa-945d-67c137914e99.jpg',
         #'snd0':
     },
     'SLPS73252': {
         'id': 'SLPS73252',
         'title': 'Tales of the Abyss',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73252/SLPS-73252-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/4cb53ee8-adb4-4faa-945d-67c137914e99.jpg',
         #'snd0':
     },
     'SLPM62073': {
         'id': 'SLPM62073',
         'title': 'Tam Tam Paradise',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62073/SLPM-62073-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41562,7 +41562,7 @@ games_ntsc_j = {
     'SLPS25054': {
         'id': 'SLPS25054',
         'title': 'Tamamayu Monogatari 2 - Horobi no Mushi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25054/SLPS-25054-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41570,7 +41570,7 @@ games_ntsc_j = {
     'SLPM66432': {
         'id': 'SLPM66432',
         'title': 'Tamayura - Mitama Okuri no Uta (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66432/SLPM-66432-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41578,7 +41578,7 @@ games_ntsc_j = {
     'SLPM65450': {
         'id': 'SLPM65450',
         'title': 'Tantei Gakuen Q - Kioukan no Satsui (Shokai Seisanban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65450/SLPM-65450-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41586,7 +41586,7 @@ games_ntsc_j = {
     'SLPM65173': {
         'id': 'SLPM65173',
         'title': 'Tantei Jinguuji Saburou - Innocent Black',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65173/SLPM-65173-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41594,7 +41594,7 @@ games_ntsc_j = {
     'SLPM65576': {
         'id': 'SLPM65576',
         'title': 'Tantei Jinguuji Saburou - Kind of Blue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65576/SLPM-65576-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41602,7 +41602,7 @@ games_ntsc_j = {
     'SLPS20055': {
         'id': 'SLPS20055',
         'title': 'Technictix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20055/SLPS-20055-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41610,7 +41610,7 @@ games_ntsc_j = {
     'SLPS20401': {
         'id': 'SLPS20401',
         'title': 'Tecmo Hit Parade',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20401/SLPS-20401-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41618,7 +41618,7 @@ games_ntsc_j = {
     'SLPM66518': {
         'id': 'SLPM66518',
         'title': 'Teikoku Sensenki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66518/SLPM-66518-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41626,7 +41626,7 @@ games_ntsc_j = {
     'SLPS25436': {
         'id': 'SLPS25436',
         'title': 'Teikoku Sensenki',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25436/SLPS-25436-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41634,7 +41634,7 @@ games_ntsc_j = {
     'SLPS25433': {
         'id': 'SLPS25433',
         'title': 'Teikoku Sensenki (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25433/SLPS-25433-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41642,39 +41642,39 @@ games_ntsc_j = {
     'SCPS56002': {
         'id': 'SCPS56002',
         'title': 'Tekken Tag Tournament',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56002/SCPS-56002-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2d95d9b0-f0eb-4bdf-8628-c60191e5c64b.jpg',
         #'snd0':
     },
     'SLPS20015': {
         'id': 'SLPS20015',
         'title': 'Tekken Tag Tournament',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20015.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2d95d9b0-f0eb-4bdf-8628-c60191e5c64b.jpg',
         #'snd0':
     },
     'SLPS71501': {
         'id': 'SLPS71501',
         'title': 'Tekken Tag Tournament',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-71501.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2d95d9b0-f0eb-4bdf-8628-c60191e5c64b.jpg',
         #'snd0':
     },
     'SLPS73104': {
         'id': 'SLPS73104',
         'title': 'Tekken Tag Tournament',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73104/SLPS-73104-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/2d95d9b0-f0eb-4bdf-8628-c60191e5c64b.jpg',
         #'snd0':
     },
     'SLKA15037': {
         'id': 'SLKA15037',
         'title': 'Tengai Premium Package',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-15037/SLKA-15037-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41682,7 +41682,7 @@ games_ntsc_j = {
     'SLPM65777': {
         'id': 'SLPM65777',
         'title': 'Tenkuu Danzai - Skelter Heaven',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65777/SLPM-65777-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41690,7 +41690,7 @@ games_ntsc_j = {
     'SLPM65776': {
         'id': 'SLPM65776',
         'title': 'Tenkuu Danzai - Skelter Heaven (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65776/SLPM-65776-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41698,7 +41698,7 @@ games_ntsc_j = {
     'SLPM66669': {
         'id': 'SLPM66669',
         'title': 'Tennis no Oujisama - Card Hunter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66669/SLPM-66669-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41706,7 +41706,7 @@ games_ntsc_j = {
     'SLPM66642': {
         'id': 'SLPM66642',
         'title': 'Tennis no Oujisama - Card Hunter (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66642/SLPM-66642-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41714,7 +41714,7 @@ games_ntsc_j = {
     'SLPM66610': {
         'id': 'SLPM66610',
         'title': 'Tennis no Oujisama - Doki Doki Survival - Umibe no Secret',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66610/SLPM-66610-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41722,7 +41722,7 @@ games_ntsc_j = {
     'SLPM66832': {
         'id': 'SLPM66832',
         'title': 'Tennis no Oujisama - Doki Doki Survival - Umibe no Secret',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66832/SLPM-66832-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41730,7 +41730,7 @@ games_ntsc_j = {
     'SLPM65398': {
         'id': 'SLPM65398',
         'title': 'Tennis no Oujisama - Kiss of Prince - Flame',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65398/SLPM-65398-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41738,7 +41738,7 @@ games_ntsc_j = {
     'SLPM65397': {
         'id': 'SLPM65397',
         'title': 'Tennis no Oujisama - Kiss of Prince - Ice',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65397/SLPM-65397-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41746,7 +41746,7 @@ games_ntsc_j = {
     'SLPM65819': {
         'id': 'SLPM65819',
         'title': 'Tennis no Oujisama - Kiss of Prince - Ice',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65819/SLPM-65819-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41754,7 +41754,7 @@ games_ntsc_j = {
     'SLPM65510': {
         'id': 'SLPM65510',
         'title': 'Tennis no Oujisama - Love of Prince - Bitter',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65510/SLPM-65510-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41762,7 +41762,7 @@ games_ntsc_j = {
     'SLPM65509': {
         'id': 'SLPM65509',
         'title': 'Tennis no Oujisama - Love of Prince - Sweet',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65509/SLPM-65509-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41770,7 +41770,7 @@ games_ntsc_j = {
     'SLPM65817': {
         'id': 'SLPM65817',
         'title': 'Tennis no Oujisama - Love of Prince - Sweet',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65817/SLPM-65817-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41778,7 +41778,7 @@ games_ntsc_j = {
     'SLPM65560': {
         'id': 'SLPM65560',
         'title': 'Tenohira o, Taiyou ni - Eikyuu no Kizuna',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65560/SLPM-65560-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41786,7 +41786,7 @@ games_ntsc_j = {
     'SLPM65559': {
         'id': 'SLPM65559',
         'title': 'Tenohira o, Taiyou ni - Eikyuu no Kizuna (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65559/SLPM-65559-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41794,7 +41794,7 @@ games_ntsc_j = {
     'SLPM66396': {
         'id': 'SLPM66396',
         'title': 'Tensei Hakkenshi - Fuumaroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66396/SLPM-66396-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41802,7 +41802,7 @@ games_ntsc_j = {
     'SLPS20066': {
         'id': 'SLPS20066',
         'title': 'Tenshi no Present - Marl Oukoku Monogatari',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20066/SLPS-20066-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41810,7 +41810,7 @@ games_ntsc_j = {
     'SLPS20053': {
         'id': 'SLPS20053',
         'title': 'Tenshi no Present - Marl Oukoku Monogatari (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20053/SLPS-20053-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41818,7 +41818,7 @@ games_ntsc_j = {
     'SLPM66566': {
         'id': 'SLPM66566',
         'title': 'Tenshou Gakuen Gekkouroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66566/SLPM-66566-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41826,7 +41826,7 @@ games_ntsc_j = {
     'SLPM66906': {
         'id': 'SLPM66906',
         'title': 'Tenshou Gakuen Gekkouroku (Asmik Tokudane Series)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66906/SLPM-66906-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41834,7 +41834,7 @@ games_ntsc_j = {
     'SLPM65598': {
         'id': 'SLPM65598',
         'title': 'Tenshou Gakuen Gensouroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65598/SLPM-65598-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41842,7 +41842,7 @@ games_ntsc_j = {
     'SLPM66382': {
         'id': 'SLPM66382',
         'title': 'Tenshou Gakuen Gensouroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66382/SLPM-66382-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41850,7 +41850,7 @@ games_ntsc_j = {
     'SLPM66486': {
         'id': 'SLPM66486',
         'title': 'Tentama - 1st Sunny Side',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66486/SLPM-66486-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41858,7 +41858,7 @@ games_ntsc_j = {
     'SLPS25298': {
         'id': 'SLPS25298',
         'title': 'Tentama - 1st Sunny Side',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25298/SLPS-25298-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41866,7 +41866,7 @@ games_ntsc_j = {
     'SLPM65520': {
         'id': 'SLPM65520',
         'title': 'Tentama 2 wins (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65520/SLPM-65520-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41874,23 +41874,23 @@ games_ntsc_j = {
     'SCAJ20058': {
         'id': 'SCAJ20058',
         'title': 'Terminator 3 - Rise of the Machines',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20058.jpg',
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/539bc25b-0f1e-43dd-83dd-495f035d5624.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=X7CK2lQA35k',
     },
     'SLPM65442': {
         'id': 'SLPM65442',
         'title': 'Terminator 3 - Rise of the Machines',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65442.jpg',
         #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic1': 'https://images.launchbox-app.com/539bc25b-0f1e-43dd-83dd-495f035d5624.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=X7CK2lQA35k',
     },
     'SLPM62142': {
         'id': 'SLPM62142',
         'title': 'Tetsu One - Densha de Battle! World Grand Prix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62142/SLPM-62142-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41898,7 +41898,7 @@ games_ntsc_j = {
     'SLPM64544': {
         'id': 'SLPM64544',
         'title': 'Tetsu One - Jeoncharo Battle! World Grand Prix',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64544.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41906,7 +41906,7 @@ games_ntsc_j = {
     'SLPS25362': {
         'id': 'SLPS25362',
         'title': 'Tetsujin 28-gou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25362/SLPS-25362-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41914,7 +41914,7 @@ games_ntsc_j = {
     'SLPM65143': {
         'id': 'SLPM65143',
         'title': 'The Anime Super Remix - Ashita no Joe 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65143/SLPM-65143-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41922,7 +41922,7 @@ games_ntsc_j = {
     'SLPM65142': {
         'id': 'SLPM65142',
         'title': 'The Anime Super Remix - Kyojin no Hoshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65142/SLPM-65142-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41930,31 +41930,31 @@ games_ntsc_j = {
     'SLKA25246': {
         'id': 'SLKA25246',
         'title': "The Bard's Tale",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25246.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/7f3e4f1b-1539-49e9-9d79-51de499e915e.jpg',
         #'snd0':
     },
     'SLPS25023': {
         'id': 'SLPS25023',
         'title': 'The Bouncer',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25023/SLPS-25023-F-ALL.jpg',
         #'pic0':
-        #'pic1':
+        'pic1': 'https://images.launchbox-app.com/c2a3f709-1a3e-48a6-8f28-f3a2d7b7d7a1.jpg',
         #'snd0':
     },
     'SLKA25382': {
         'id': 'SLKA25382',
         'title': 'The Chronicles of Narnia - The Lion, the Witch and the Wardrobe',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/4c922dd4-337f-4ceb-8904-e01ea8fe6222.png',
+        'pic1': 'https://images.launchbox-app.com/5556a09e-6a5d-4ee9-ae51-b7efd0179cb2.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=q-fanG8JqxM',
     },
     'SLPM62322': {
         'id': 'SLPM62322',
         'title': 'The Conveni 3 - Ano Machi o Dokusen seyo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62322/SLPM-62322-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41962,7 +41962,7 @@ games_ntsc_j = {
     'SLPM62601': {
         'id': 'SLPM62601',
         'title': 'The Conveni 3 - Ano Machi o Dokusen seyo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62601/SLPM-62601-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41970,7 +41970,7 @@ games_ntsc_j = {
     'SLPM62724': {
         'id': 'SLPM62724',
         'title': 'The Conveni 4 - Ano Machi o Dokusen seyo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62724/SLPM-62724-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41978,15 +41978,15 @@ games_ntsc_j = {
     'SLPM66183': {
         'id': 'SLPM66183',
         'title': 'The Getaway - Black Monday',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66183.jpg',
+        'pic0': 'https://images.launchbox-app.com//fdf1308a-bf3c-44e2-a685-161c34d95cd6.png',
+        'pic1': 'https://images.launchbox-app.com//34ff8941-ec20-4cca-879b-63aa2adfd4f5.png',
+        'snd0': 'https://www.youtube.com/watch?v=ETIKrCy2rr0&list=PLEl5MLiAUIIxZxB70ghVPzfgarFATmEdx&index=2',
     },
     'SLPM66710': {
         'id': 'SLPM66710',
         'title': 'The Godfather',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66710.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -41994,7 +41994,7 @@ games_ntsc_j = {
     'SLPM66966': {
         'id': 'SLPM66966',
         'title': 'The Godfather',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66966/SLPM-66966-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42002,7 +42002,7 @@ games_ntsc_j = {
     'SLAJ25080': {
         'id': 'SLAJ25080',
         'title': 'The Godfather - The Game',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-25080.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42010,7 +42010,7 @@ games_ntsc_j = {
     'SCPS15035': {
         'id': 'SCPS15035',
         'title': 'The Keihin Kyuukou - Train Simulator Real',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15035/SCPS-15035-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42018,7 +42018,7 @@ games_ntsc_j = {
     'SLPM62097': {
         'id': 'SLPM62097',
         'title': 'The Keisatsukan - Shinjuku 24-ji',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62097/SLPM-62097-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42035,30 +42035,30 @@ games_ntsc_j = {
         'id': 'SLKA25458',
         'title': 'The King of Fighters Collection - The Orochi Saga',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/510129b6-cc5c-4a2f-bbef-21feb84ea213.png',
         #'pic1':
         #'snd0':
     },
     'SLKA25098': {
         'id': 'SLKA25098',
         'title': 'The Lord of the Rings - The Return of the King',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25098.jpg',
+        'pic0': 'https://images.launchbox-app.com/a2c782a2-0d9b-44fa-8e9c-feb94bec7bfd.png',
+        'pic1': 'https://images.launchbox-app.com/2f97b723-2fed-4835-afec-3b516da00e9b.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=OgwgsXS526Y',
     },
     'SLPM65212': {
         'id': 'SLPM65212',
         'title': 'The Lord of the Rings - The Two Towers',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/r2_b434946d-15db-43be-bd3b-0a7c9e900040.png',
+        'pic1': 'https://images.launchbox-app.com/62b64bf8-dd01-4bc4-b5bc-c1c3680af3e3.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=-HimYqDSdY0',
     },
     'SLPM62078': {
         'id': 'SLPM62078',
         'title': 'The Maestromusic II',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62078/SLPM-62078-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42066,7 +42066,7 @@ games_ntsc_j = {
     'SLPM62077': {
         'id': 'SLPM62077',
         'title': 'The Maestromusic II (Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62077/SLPM-62077-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42074,7 +42074,7 @@ games_ntsc_j = {
     'SLPS20031': {
         'id': 'SLPS20031',
         'title': 'The MechSmith - Run=Dim',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20031/SLPS-20031-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42082,7 +42082,7 @@ games_ntsc_j = {
     'SLPS25377': {
         'id': 'SLPS25377',
         'title': 'The Nightmare of Druaga - Fushigi no Dungeon',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25377/SLPS-25377-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42090,7 +42090,7 @@ games_ntsc_j = {
     'SLPM65919': {
         'id': 'SLPM65919',
         'title': 'The Rumble Fish',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65919.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42098,15 +42098,15 @@ games_ntsc_j = {
     'SCPS15003': {
         'id': 'SCPS15003',
         'title': 'The Sky Odyssey',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15003.jpg',
+        'pic0': 'https://images.launchbox-app.com/e11ce90b-334f-4564-b319-a05598e05c96.png',
+        'pic1': 'https://images.launchbox-app.com/r2_3cbacdd6-c36f-4c3d-9412-8dfb79c7eb55.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=9m4yEAn18Kc',
     },
     'SLPM62566': {
         'id': 'SLPM62566',
         'title': 'The Typing of the Dead - Zombie Panic',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62566.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42114,7 +42114,7 @@ games_ntsc_j = {
     'SLPM65187': {
         'id': 'SLPM65187',
         'title': 'Thread Colors - Sayonara no Mukougawa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65187/SLPM-65187-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42123,14 +42123,14 @@ games_ntsc_j = {
         'id': 'SLKA25343',
         'title': 'Thrillville - Off the Rails',
         #'icon0':
-        #'pic0':
+        'pic0': 'https://images.launchbox-app.com/r2_d728076b-a29e-4f41-9029-34ff26b563c5.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65739': {
         'id': 'SLPM65739',
         'title': "Tim Burton's The Nightmare Before Christmas - Boogie no Gyakushuu",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65739/SLPM-65739-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42138,7 +42138,7 @@ games_ntsc_j = {
     'SLPM66131': {
         'id': 'SLPM66131',
         'title': "Tim Burton's The Nightmare Before Christmas - Boogie no Gyakushuu",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66131/SLPM-66131-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42146,15 +42146,15 @@ games_ntsc_j = {
     'SCKA20038': {
         'id': 'SCKA20038',
         'title': 'Time Crisis - Crisis Zone',
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20038.jpg',
+        'pic0': 'https://images.launchbox-app.com/8be296b7-abe9-40cd-bb1e-8236fc49e6c8.png',
+        'pic1': 'https://images.launchbox-app.com/171ef47a-c108-4ad2-9a2a-85389b90240d.jpg',
         #'snd0':
     },
     'SLPS25207': {
         'id': 'SLPS25207',
         'title': 'TimeSplitter - Jikuu no Shinryakusha',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25207/SLPS-25207-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42162,15 +42162,15 @@ games_ntsc_j = {
     'SLKA25020': {
         'id': 'SLKA25020',
         'title': 'TimeSplitters 2',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25020/SLKA-25020-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/79a6bc77-a904-4e81-b5a9-d49dc350fd1e.png',
+        'pic1': 'https://images.launchbox-app.com/a1246ec5-c3de-41bd-9bc4-ca443ee1e663.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=s69ghGl9z2w',
     },
     'SLPS25412': {
         'id': 'SLPS25412',
         'title': 'ToHeart',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25412.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42178,7 +42178,7 @@ games_ntsc_j = {
     'SLPS25414': {
         'id': 'SLPS25414',
         'title': 'ToHeart 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25414/SLPS-25414-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42186,7 +42186,7 @@ games_ntsc_j = {
     'SLPS25411': {
         'id': 'SLPS25411',
         'title': 'ToHeart 2 (Gentei Deluxe Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25411/SLPS-25411-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42194,7 +42194,7 @@ games_ntsc_j = {
     'SLPS25413': {
         'id': 'SLPS25413',
         'title': 'ToHeart 2 (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25413/SLPS-25413-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42202,7 +42202,7 @@ games_ntsc_j = {
     'SLPM66856': {
         'id': 'SLPM66856',
         'title': 'Togainu no Chi - True Blood',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66856/SLPM-66856-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42210,7 +42210,7 @@ games_ntsc_j = {
     'SLPM65145': {
         'id': 'SLPM65145',
         'title': "Tokimeki Memorial - Girl's Side",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65145/SLPM-65145-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42218,7 +42218,7 @@ games_ntsc_j = {
     'SLPM65365': {
         'id': 'SLPM65365',
         'title': "Tokimeki Memorial - Girl's Side",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65365/SLPM-65365-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42226,7 +42226,7 @@ games_ntsc_j = {
     'SLPM65745': {
         'id': 'SLPM65745',
         'title': "Tokimeki Memorial - Girl's Side",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65745/SLPM-65745-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42234,7 +42234,7 @@ games_ntsc_j = {
     'SLPM66482': {
         'id': 'SLPM66482',
         'title': "Tokimeki Memorial - Girl's Side 2nd Kiss",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66482/SLPM-66482-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42242,7 +42242,7 @@ games_ntsc_j = {
     'SLPM66330': {
         'id': 'SLPM66330',
         'title': "Tokimeki Memorial - Girl's Side 2nd Kiss (Shokai Seisanban)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66330/SLPM-66330-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42250,7 +42250,7 @@ games_ntsc_j = {
     'SLPM65118': {
         'id': 'SLPM65118',
         'title': 'Tokimeki Memorial 2 - Music Video Clips - Circus de Aimashou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65118/SLPM-65118-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42258,7 +42258,7 @@ games_ntsc_j = {
     'SLPS25379': {
         'id': 'SLPS25379',
         'title': 'Tokyo Majin Gakuen - Gehouchou Keppuuroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25379/SLPS-25379-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42266,7 +42266,7 @@ games_ntsc_j = {
     'SLPS25405': {
         'id': 'SLPS25405',
         'title': 'Tokyo Majin Gakuen - Gehouchou Keppuuroku',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25405/SLPS-25405-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42274,7 +42274,7 @@ games_ntsc_j = {
     'SLPS25378': {
         'id': 'SLPS25378',
         'title': 'Tokyo Majin Gakuen - Gehouchou Keppuuroku (Shokai Gentei)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25378/SLPS-25378-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42282,55 +42282,55 @@ games_ntsc_j = {
     'SLPM65244': {
         'id': 'SLPM65244',
         'title': "Tom Clancy's Ghost Recon",
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_6b182352-527b-41b7-8b09-2154bda3aefe.jpg',
+        'pic0': 'https://images.launchbox-app.com/d378afd2-4711-4561-b6ef-f7653faf4003.png',
         #'pic1':
         #'snd0':
     },
     'SLPM65954': {
         'id': 'SLPM65954',
         'title': "Tom Clancy's Ghost Recon",
-        #'icon0':
-        #'pic0':
+        'icon0': 'https://images.launchbox-app.com/r2_6b182352-527b-41b7-8b09-2154bda3aefe.jpg',
+        'pic0': 'https://images.launchbox-app.com/d378afd2-4711-4561-b6ef-f7653faf4003.png',
         #'pic1':
         #'snd0':
     },
     'SLKA25173': {
         'id': 'SLKA25173',
         'title': "Tom Clancy's Rainbow Six 3",
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://images.launchbox-app.com/6d1b71b4-ef60-4f09-b28e-ecea8a99a407.png',
+        'pic0': 'https://images.launchbox-app.com/8c09d32b-1c2b-4930-bfac-efdd71468377.png',
+        'pic1': 'https://images.launchbox-app.com/f3c8b4e0-50bb-4ae4-8d74-77ae2ba41b2e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=FlLdT_WGKKA',
     },
     'SLPM65731': {
         'id': 'SLPM65731',
         'title': "Tom Clancy's Rainbow Six 3",
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65731.jpg',
+        'pic0': 'https://images.launchbox-app.com/8c09d32b-1c2b-4930-bfac-efdd71468377.png',
+        'pic1': 'https://images.launchbox-app.com/f3c8b4e0-50bb-4ae4-8d74-77ae2ba41b2e.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=FlLdT_WGKKA',
     },
     'SLPM65422': {
         'id': 'SLPM65422',
         'title': "Tom Clancy's Splinter Cell",
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/r2_df2a07f4-27ae-4b87-83cc-1ad316cdc1e6.jpg',
+        'pic0': 'https://images.launchbox-app.com/6e8b6eff-911d-4dd9-b708-e6492950b153.png',
+        'pic1': 'https://images.launchbox-app.com/fceb611e-3cf8-42c6-bd6b-9d86a1998b84.jpg',
         #'snd0':
     },
     'SLPM65955': {
         'id': 'SLPM65955',
         'title': "Tom Clancy's Splinter Cell",
-        #'icon0':
-        #'pic0':
-        #'pic1':
+        'icon0': 'https://images.launchbox-app.com/r2_df2a07f4-27ae-4b87-83cc-1ad316cdc1e6.jpg',
+        'pic0': 'https://images.launchbox-app.com/6e8b6eff-911d-4dd9-b708-e6492950b153.png',
+        'pic1': 'https://images.launchbox-app.com/fceb611e-3cf8-42c6-bd6b-9d86a1998b84.jpg',
         #'snd0':
     },
     'SLPM67552': {
         'id': 'SLPM67552',
         'title': 'Tomak - Save the Earth - Complete Edition',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67552.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42338,7 +42338,7 @@ games_ntsc_j = {
     'SLPS20242': {
         'id': 'SLPS20242',
         'title': 'Tomak - Save the Earth - Love Story',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20242.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42346,7 +42346,7 @@ games_ntsc_j = {
     'SLPS25927': {
         'id': 'SLPS25927',
         'title': 'Tomb Raider - Underworld',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25927/SLPS-25927-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42354,7 +42354,7 @@ games_ntsc_j = {
     'SLPM66611': {
         'id': 'SLPM66611',
         'title': "Tomoyo After - It's a Wonderful Life - CS Edition",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66611/SLPM-66611-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42362,7 +42362,7 @@ games_ntsc_j = {
     'SLPS25447': {
         'id': 'SLPS25447',
         'title': 'Top o Nerae! GunBuster',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25447/SLPS-25447-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42370,7 +42370,7 @@ games_ntsc_j = {
     'SLPM65302': {
         'id': 'SLPM65302',
         'title': 'ToraCap! Daash!!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65302/SLPM-65302-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42378,7 +42378,7 @@ games_ntsc_j = {
     'SLPM65301': {
         'id': 'SLPM65301',
         'title': 'ToraCap! Daash!! (Deluxe Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65301/SLPM-65301-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42386,7 +42386,7 @@ games_ntsc_j = {
     'SLPS25812': {
         'id': 'SLPS25812',
         'title': 'Tori no Hoshi - Aerial Planet',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25812.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42394,7 +42394,7 @@ games_ntsc_j = {
     'SLPS25668': {
         'id': 'SLPS25668',
         'title': 'Torikago no Mukougawa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25668/SLPS-25668-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42410,7 +42410,7 @@ games_ntsc_j = {
     'SLPM62613': {
         'id': 'SLPM62613',
         'title': 'Tough - Dark Fight',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62613/SLPM-62613-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42418,7 +42418,7 @@ games_ntsc_j = {
     'SLPM55200': {
         'id': 'SLPM55200',
         'title': 'Touka Gettan - Koufuu no Ryouou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55200/SLPM-55200-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42426,7 +42426,7 @@ games_ntsc_j = {
     'SLPS25189': {
         'id': 'SLPS25189',
         'title': 'Toukon Inoki-michi - Puzzle de Daaa!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25189/SLPS-25189-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42434,7 +42434,7 @@ games_ntsc_j = {
     'SLPM66845': {
         'id': 'SLPM66845',
         'title': 'Towa no Sakura',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66845/SLPM-66845-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42442,7 +42442,7 @@ games_ntsc_j = {
     'SLPM66844': {
         'id': 'SLPM66844',
         'title': 'Towa no Sakura (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66844/SLPM-66844-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42450,7 +42450,7 @@ games_ntsc_j = {
     'SLPM67007': {
         'id': 'SLPM67007',
         'title': 'Train Simulator - Keisei, Toei Asakusa, Keikyuusen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-67007/SLPM-67007-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42458,7 +42458,7 @@ games_ntsc_j = {
     'SLPM65223': {
         'id': 'SLPM65223',
         'title': 'Triangle Again',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65223.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42466,7 +42466,7 @@ games_ntsc_j = {
     'SLPM65273': {
         'id': 'SLPM65273',
         'title': 'Triangle Again 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65273.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42474,7 +42474,7 @@ games_ntsc_j = {
     'SLPM55052': {
         'id': 'SLPM55052',
         'title': 'Triggerheart Exelica Enhanced',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55052.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42482,7 +42482,7 @@ games_ntsc_j = {
     'SLPM66626': {
         'id': 'SLPM66626',
         'title': 'Trouble Fortune Company - HapiCure',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66626/SLPM-66626-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42490,7 +42490,7 @@ games_ntsc_j = {
     'SLPM66625': {
         'id': 'SLPM66625',
         'title': 'Trouble Fortune Company - HapiCure (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66625/SLPM-66625-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42498,7 +42498,7 @@ games_ntsc_j = {
     'SLPS20062': {
         'id': 'SLPS20062',
         'title': 'Truck Kyousoukyoku - Ai to Kanashimi no Rodeo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20062/SLPS-20062-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42506,7 +42506,7 @@ games_ntsc_j = {
     'SLPS25880': {
         'id': 'SLPS25880',
         'title': 'True Fortune',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25880/SLPS-25880-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42514,7 +42514,7 @@ games_ntsc_j = {
     'SLPS25245': {
         'id': 'SLPS25245',
         'title': 'True Love Story - Summer Days, and Yet...',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25245/SLPS-25245-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42522,7 +42522,7 @@ games_ntsc_j = {
     'SLPS25387': {
         'id': 'SLPS25387',
         'title': 'True Love Story - Summer Days, and Yet...',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25387/SLPS-25387-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42530,7 +42530,7 @@ games_ntsc_j = {
     'SLPS25038': {
         'id': 'SLPS25038',
         'title': 'True Love Story 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25038/SLPS-25038-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42538,7 +42538,7 @@ games_ntsc_j = {
     'SLPS25281': {
         'id': 'SLPS25281',
         'title': 'True Love Story 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25281.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42546,7 +42546,7 @@ games_ntsc_j = {
     'SLPM66935': {
         'id': 'SLPM66935',
         'title': 'True Tears',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66935/SLPM-66935-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42554,7 +42554,7 @@ games_ntsc_j = {
     'SLPM65717': {
         'id': 'SLPM65717',
         'title': 'Tsuki wa Higashi ni Hi wa Nishi ni - Operation Sanctuary',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65717/SLPM-65717-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42562,7 +42562,7 @@ games_ntsc_j = {
     'SLPM65896': {
         'id': 'SLPM65896',
         'title': 'Tsuki wa Kirisaku - Tantei Sagara Kyouichirou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65896/SLPM-65896-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42570,7 +42570,7 @@ games_ntsc_j = {
     'SLPM65895': {
         'id': 'SLPM65895',
         'title': 'Tsuki wa Kirisaku - Tantei Sagara Kyouichirou (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65895.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42578,7 +42578,7 @@ games_ntsc_j = {
     'SLPM65826': {
         'id': 'SLPM65826',
         'title': 'Tsukiyo ni Saraba',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65826/SLPM-65826-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42586,7 +42586,7 @@ games_ntsc_j = {
     'SLPM66408': {
         'id': 'SLPM66408',
         'title': 'Tsuyokiss - Mighty Heart',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66408/SLPM-66408-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42594,7 +42594,7 @@ games_ntsc_j = {
     'SLPM66624': {
         'id': 'SLPM66624',
         'title': 'Tsuyokiss - Mighty Heart',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66624/SLPM-66624-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42602,7 +42602,7 @@ games_ntsc_j = {
     'SLPM66407': {
         'id': 'SLPM66407',
         'title': 'Tsuyokiss - Mighty Heart (Kanzen Seisan Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66407/SLPM-66407-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42610,7 +42610,7 @@ games_ntsc_j = {
     'SLPM55153': {
         'id': 'SLPM55153',
         'title': 'Tsuyokiss 2-gakki - Swift Love',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55153/SLPM-55153-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42618,7 +42618,7 @@ games_ntsc_j = {
     'SLPM55154': {
         'id': 'SLPM55154',
         'title': 'Tsuyokiss 2-gakki - Swift Love',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55154/SLPM-55154-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42626,7 +42626,7 @@ games_ntsc_j = {
     'SLPS20081': {
         'id': 'SLPS20081',
         'title': 'Typing Namidabashi - Ashita no Joe Touda',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20081/SLPS-20081-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42634,7 +42634,7 @@ games_ntsc_j = {
     'SLPS20080': {
         'id': 'SLPS20080',
         'title': 'Typing Namidabashi - Ashita no Joe Touda (USB Keyboard Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20080/SLPS-20080-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42642,7 +42642,7 @@ games_ntsc_j = {
     'SLPS20175': {
         'id': 'SLPS20175',
         'title': "Typing Ren'ai Hakusho - Boys Be...",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20175/SLPS-20175-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42650,7 +42650,7 @@ games_ntsc_j = {
     'SLPS20174': {
         'id': 'SLPS20174',
         'title': "Typing Ren'ai Hakusho - Boys Be... (Keyboard Set)",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20174/SLPS-20174-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42658,7 +42658,7 @@ games_ntsc_j = {
     'SCPS56011': {
         'id': 'SCPS56011',
         'title': 'U - Underwater Unit',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56011/SCPS-56011-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42666,7 +42666,7 @@ games_ntsc_j = {
     'SLPS20194': {
         'id': 'SLPS20194',
         'title': 'U - Underwater Unit',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20194/SLPS-20194-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42682,7 +42682,7 @@ games_ntsc_j = {
     'SLPS25294': {
         'id': 'SLPS25294',
         'title': 'Uchuu no Stellvia',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25294/SLPS-25294-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42691,14 +42691,14 @@ games_ntsc_j = {
         'id': 'SLPM66404',
         'title': 'Ultimate Spider-Man',
         #'icon0':
-        #'pic0':
-        #'pic1':
+        'pic0': 'https://images.launchbox-app.com/0eaba1bd-d88c-4075-9790-fc3f80e09a9e.png',
+        'pic1': 'https://images.launchbox-app.com/15912020-19e6-492c-9c6f-a8ca68872d94.jpg',
         #'snd0':
     },
     'SLPS73220': {
         'id': 'SLPS73220',
         'title': 'Ultraman',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73220/SLPS-73220-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42706,7 +42706,7 @@ games_ntsc_j = {
     'SLPM66864': {
         'id': 'SLPM66864',
         'title': 'Umishou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66864/SLPM-66864-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42714,7 +42714,7 @@ games_ntsc_j = {
     'SLPM55175': {
         'id': 'SLPM55175',
         'title': 'Under the Moon - Crescent',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55175/SLPM-55175-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42722,7 +42722,7 @@ games_ntsc_j = {
     'SCPS15069': {
         'id': 'SCPS15069',
         'title': 'Uo - 7-tsu no Mizu to Densetsu no Nushi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15069/SCPS-15069-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42730,7 +42730,7 @@ games_ntsc_j = {
     'SLPM55274': {
         'id': 'SLPM55274',
         'title': 'Uragiri wa Boku no Namae o Shitteiru - Tasogare ni Ochita Inori',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55274/SLPM-55274-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42738,31 +42738,31 @@ games_ntsc_j = {
     'SCAJ20152': {
         'id': 'SCAJ20152',
         'title': 'Urban Reign',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20152.jpg',
+        'pic0': 'https://images.launchbox-app.com//5df166eb-ce81-4e64-b5e5-1f4411a6634b.png',
+        'pic1': 'https://images.launchbox-app.com//f2da4c0a-3531-442a-a918-9cbceb72bb6c.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4kDxYqPzpHc&list=PLGjX0uNPAWvUzhqNSxxezYqEyLKYsAeNP&index=2',
     },
     'SCKA20065': {
         'id': 'SCKA20065',
         'title': 'Urban Reign',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20065.jpg',
+        'pic0': 'https://images.launchbox-app.com//5df166eb-ce81-4e64-b5e5-1f4411a6634b.png',
+        'pic1': 'https://images.launchbox-app.com//f2da4c0a-3531-442a-a918-9cbceb72bb6c.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4kDxYqPzpHc&list=PLGjX0uNPAWvUzhqNSxxezYqEyLKYsAeNP&index=2',
     },
     'SLPS25557': {
         'id': 'SLPS25557',
         'title': 'Urban Reign',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25557/SLPS-25557-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//5df166eb-ce81-4e64-b5e5-1f4411a6634b.png',
+        'pic1': 'https://images.launchbox-app.com//f2da4c0a-3531-442a-a918-9cbceb72bb6c.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=4kDxYqPzpHc&list=PLGjX0uNPAWvUzhqNSxxezYqEyLKYsAeNP&index=2',
     },
     'SLPS20207': {
         'id': 'SLPS20207',
         'title': 'Usagi - Yasei no Touhai - Dramatic Mahjong',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20207/SLPS-20207-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42770,7 +42770,7 @@ games_ntsc_j = {
     'SLPS20264': {
         'id': 'SLPS20264',
         'title': 'Usagi - Yasei no Touhai - The Arcade',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20264/SLPS-20264-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42778,7 +42778,7 @@ games_ntsc_j = {
     'SLPM62533': {
         'id': 'SLPM62533',
         'title': 'Usagi - Yasei no Touhai - The Arcade - Yamashiro Mahjong-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62533/SLPM-62533-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42786,7 +42786,7 @@ games_ntsc_j = {
     'SLPM65641': {
         'id': 'SLPM65641',
         'title': 'Utau - Tumbling Dice - Watashitachi 3-nin, A Ge Ru',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65641/SLPM-65641-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42794,7 +42794,7 @@ games_ntsc_j = {
     'SLPS25679': {
         'id': 'SLPS25679',
         'title': 'Utawarerumono - Chiri Yuku Mono e no Komoriuta',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25679/SLPS-25679-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42802,7 +42802,7 @@ games_ntsc_j = {
     'SLPS25678': {
         'id': 'SLPS25678',
         'title': 'Utawarerumono - Chiri Yuku Mono e no Komoriuta (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25678/SLPS-25678-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42810,7 +42810,7 @@ games_ntsc_j = {
     'SLPM62205': {
         'id': 'SLPM62205',
         'title': 'Virtua Cop Re-Birth',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62205/SLPM-62205-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42818,7 +42818,7 @@ games_ntsc_j = {
     'SLPM68008': {
         'id': 'SLPM68008',
         'title': 'Virtua Fighter - 10th Anniversary Fukkoku-ban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-68008.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42826,7 +42826,7 @@ games_ntsc_j = {
     'SLPM68018': {
         'id': 'SLPM68018',
         'title': 'Virtua Fighter - 10th Anniversary Fukkoku-ban',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-68018.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42834,7 +42834,7 @@ games_ntsc_j = {
     'SLPS25761': {
         'id': 'SLPS25761',
         'title': 'VitaminX - We are Super Supriment Boys',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25761/SLPS-25761-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42842,7 +42842,7 @@ games_ntsc_j = {
     'SLPS25760': {
         'id': 'SLPS25760',
         'title': 'VitaminX - We are Super Supriment Boys (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25760.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42850,7 +42850,7 @@ games_ntsc_j = {
     'SLPS25923': {
         'id': 'SLPS25923',
         'title': 'VitaminZ - Welcome Our New Supplement Boys',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25923/SLPS-25923-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42866,7 +42866,7 @@ games_ntsc_j = {
     'SLPM65583': {
         'id': 'SLPM65583',
         'title': 'WRC 3 - The Official Game of the FIA World Rally Championship',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65583.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42874,7 +42874,7 @@ games_ntsc_j = {
     'SLPM66103': {
         'id': 'SLPM66103',
         'title': 'WRC 3 - The Official Game of the FIA World Rally Championship',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66103.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42882,7 +42882,7 @@ games_ntsc_j = {
     'SLPM65284': {
         'id': 'SLPM65284',
         'title': 'WRC II Extreme',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65284/SLPM-65284-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42890,7 +42890,7 @@ games_ntsc_j = {
     'SLPM65573': {
         'id': 'SLPM65573',
         'title': 'WRC II Extreme',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65573/SLPM-65573-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42898,7 +42898,7 @@ games_ntsc_j = {
     'SLPM62046': {
         'id': 'SLPM62046',
         'title': 'WTA Tour Tennis',
-        #'icon0':
+        'icon0': 'https://images.launchbox-app.com/r2_e140ba5c-c0e0-4b90-869b-91a44ab343f9.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42906,7 +42906,7 @@ games_ntsc_j = {
     'SLPM55176': {
         'id': 'SLPM55176',
         'title': 'Wand of Fortune',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55176/SLPM-55176-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42914,7 +42914,7 @@ games_ntsc_j = {
     'SLPM55177': {
         'id': 'SLPM55177',
         'title': 'Wand of Fortune',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55177/SLPM-55177-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42922,7 +42922,7 @@ games_ntsc_j = {
     'SLPM55246': {
         'id': 'SLPM55246',
         'title': 'Wand of Fortune - Mirai e no Prologue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55246/SLPM-55246-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42930,15 +42930,15 @@ games_ntsc_j = {
     'SCKA20061': {
         'id': 'SCKA20061',
         'title': 'Wander and the Colossus',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20061.jpg',
+        'pic0': 'https://images.launchbox-app.com//02479353-a3b0-468e-a2c9-1d0f24127208.png',
+        'pic1': 'https://images.launchbox-app.com//5016338d-426f-414a-85d0-4efa64931832.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=Pdi1DSqBZ6Q&list=PLP305x78doI0efPOH7_cIlMXMR5WwMUOZ&index=1',
     },
     'SCPS15097': {
         'id': 'SCPS15097',
         'title': 'Wander to Kyozou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15097/SCPS-15097-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42946,7 +42946,7 @@ games_ntsc_j = {
     'SCPS19320': {
         'id': 'SCPS19320',
         'title': 'Wander to Kyozou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19320/SCPS-19320-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42954,7 +42954,7 @@ games_ntsc_j = {
     'SCPS19335': {
         'id': 'SCPS19335',
         'title': 'Wander to Kyozou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19335/SCPS-19335-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42962,7 +42962,7 @@ games_ntsc_j = {
     'SCAJ20146': {
         'id': 'SCAJ20146',
         'title': 'Wang Da Yu Ju Xiang',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20146.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42970,7 +42970,7 @@ games_ntsc_j = {
     'SCAJ20196': {
         'id': 'SCAJ20196',
         'title': 'Wang Da Yu Ju Xiang',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20196.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42978,7 +42978,7 @@ games_ntsc_j = {
     'SLPM62292': {
         'id': 'SLPM62292',
         'title': 'Warrior Blade - Rastan vs. Barbarian-hen',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62292/SLPM-62292-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42986,7 +42986,7 @@ games_ntsc_j = {
     'SLPM64507': {
         'id': 'SLPM64507',
         'title': 'Wave Rally',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-64507.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -42994,7 +42994,7 @@ games_ntsc_j = {
     'SLPS20170': {
         'id': 'SLPS20170',
         'title': 'Wave Rally',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20170/SLPS-20170-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43002,7 +43002,7 @@ games_ntsc_j = {
     'SLPM66449': {
         'id': 'SLPM66449',
         'title': 'We Are-',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66449/SLPM-66449-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43010,7 +43010,7 @@ games_ntsc_j = {
     'SLPM66448': {
         'id': 'SLPM66448',
         'title': 'We Are- (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66448.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43018,7 +43018,7 @@ games_ntsc_j = {
     'SLPM62349': {
         'id': 'SLPM62349',
         'title': 'Welcome to Universal Studios Japan',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62349/SLPM-62349-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43026,7 +43026,7 @@ games_ntsc_j = {
     'SLPM66607': {
         'id': 'SLPM66607',
         'title': 'White Breath - Kizuna',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66607/SLPM-66607-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43034,7 +43034,7 @@ games_ntsc_j = {
     'SLPM66606': {
         'id': 'SLPM66606',
         'title': 'White Breath - Kizuna (Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66606/SLPM-66606-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43042,7 +43042,7 @@ games_ntsc_j = {
     'SLPM66215': {
         'id': 'SLPM66215',
         'title': 'White Clarity - And, the Tears Became You',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66215/SLPM-66215-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43050,7 +43050,7 @@ games_ntsc_j = {
     'SLPM66214': {
         'id': 'SLPM66214',
         'title': 'White Clarity - And, the Tears Became You (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66214/SLPM-66214-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43058,7 +43058,7 @@ games_ntsc_j = {
     'SLPM66078': {
         'id': 'SLPM66078',
         'title': "White Princess the Second - Yappari Ichizu ni Ittemo Soujanakutemo OK na Gotsugou Shugi Gakuen Ren'ai Adventure!!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66078/SLPM-66078-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43066,7 +43066,7 @@ games_ntsc_j = {
     'SLPM66588': {
         'id': 'SLPM66588',
         'title': "White Princess the Second - Yappari Ichizu ni Ittemo Soujanakutemo OK na Gotsugou Shugi Gakuen Ren'ai Adventure!!",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66588/SLPM-66588-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43074,7 +43074,7 @@ games_ntsc_j = {
     'SCPS15024': {
         'id': 'SCPS15024',
         'title': 'Wild Arms - Advanced 3rd',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-15024/SCPS-15024-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43082,7 +43082,7 @@ games_ntsc_j = {
     'SCPS19205': {
         'id': 'SCPS19205',
         'title': 'Wild Arms - Advanced 3rd',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19205/SCPS-19205-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43090,7 +43090,7 @@ games_ntsc_j = {
     'SCPS19323': {
         'id': 'SCPS19323',
         'title': 'Wild Arms - Advanced 3rd',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19323/SCPS-19323-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43098,7 +43098,7 @@ games_ntsc_j = {
     'SCPS55006': {
         'id': 'SCPS55006',
         'title': 'Wild Arms - Advanced 3rd',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-55006.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43114,31 +43114,31 @@ games_ntsc_j = {
     'SCPS17002': {
         'id': 'SCPS17002',
         'title': 'Wild Arms - Alter Code - F',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-17002/SCPS-17002-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//9566c941-9c31-4127-9c0f-2f3e49577b5a.png',
+        'pic1': 'https://images.launchbox-app.com//114d40f8-37b6-4700-97f8-efa1242c9d37.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=QFUShod65JM&list=PLhPt7n-ALrSDEmz3Fu12SfWQXPzlXUAL6&index=1',
     },
     'SCPS19251': {
         'id': 'SCPS19251',
         'title': 'Wild Arms - Alter Code - F',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19251/SCPS-19251-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//9566c941-9c31-4127-9c0f-2f3e49577b5a.png',
+        'pic1': 'https://images.launchbox-app.com//114d40f8-37b6-4700-97f8-efa1242c9d37.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=QFUShod65JM&list=PLhPt7n-ALrSDEmz3Fu12SfWQXPzlXUAL6&index=1',
     },
     'SCPS19253': {
         'id': 'SCPS19253',
         'title': 'Wild Arms - Alter Code - F',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-19253/SCPS-19253-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com//9566c941-9c31-4127-9c0f-2f3e49577b5a.png',
+        'pic1': 'https://images.launchbox-app.com//114d40f8-37b6-4700-97f8-efa1242c9d37.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=QFUShod65JM&list=PLhPt7n-ALrSDEmz3Fu12SfWQXPzlXUAL6&index=1',
     },
     'SLPM55051': {
         'id': 'SLPM55051',
         'title': "Will O' Wisp - Easter no Kiseki",
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55051/SLPM-55051-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43146,7 +43146,7 @@ games_ntsc_j = {
     'SLPM65464': {
         'id': 'SLPM65464',
         'title': 'Wind - A Breath of Heart',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65464/SLPM-65464-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43154,7 +43154,7 @@ games_ntsc_j = {
     'SLPM66635': {
         'id': 'SLPM66635',
         'title': 'Wind - A Breath of Heart',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66635/SLPM-66635-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43162,7 +43162,7 @@ games_ntsc_j = {
     'SLPM62123': {
         'id': 'SLPM62123',
         'title': 'Winning Post 5',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62123/SLPM-62123-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43170,7 +43170,7 @@ games_ntsc_j = {
     'SLPM62221': {
         'id': 'SLPM62221',
         'title': 'Winning Post 5 Maximum 2002',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62221/SLPM-62221-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43178,7 +43178,7 @@ games_ntsc_j = {
     'SLPM62280': {
         'id': 'SLPM62280',
         'title': 'Winning Post 5 Maximum 2002 (Premium Pack)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62279/SLPM-62279-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43186,7 +43186,7 @@ games_ntsc_j = {
     'SLPM65298': {
         'id': 'SLPM65298',
         'title': 'Winning Post 5 Maximum 2003',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65298.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43226,7 +43226,7 @@ games_ntsc_j = {
     'SLPM55294': {
         'id': 'SLPM55294',
         'title': 'World Soccer Winning Eleven 2012',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55294/SLPM-55294-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43234,7 +43234,7 @@ games_ntsc_j = {
     'SLPM55056': {
         'id': 'SLPM55056',
         'title': 'Wrestle Angels Survivor 2',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55056/SLPM-55056-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43242,7 +43242,7 @@ games_ntsc_j = {
     'SLPS20025': {
         'id': 'SLPS20025',
         'title': 'X-treme Racing SSX',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20025/SLPS-20025-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43250,7 +43250,7 @@ games_ntsc_j = {
     'SLPM62318': {
         'id': 'SLPM62318',
         'title': 'XII Stag',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62318/SLPM-62318-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43258,7 +43258,7 @@ games_ntsc_j = {
     'SLPS25375': {
         'id': 'SLPS25375',
         'title': 'XIII - Daitouryou o Koroshita Otoko',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25375/SLPS-25375-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43266,7 +43266,7 @@ games_ntsc_j = {
     'SLPS25472': {
         'id': 'SLPS25472',
         'title': 'XIII - Daitouryou o Koroshita Otoko',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25472/SLPS-25472-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43282,7 +43282,7 @@ games_ntsc_j = {
     'SLPM66897': {
         'id': 'SLPM66897',
         'title': 'Xyanide',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66897/SLPM-66897-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43290,7 +43290,7 @@ games_ntsc_j = {
     'SLPS20287': {
         'id': 'SLPS20287',
         'title': 'Yakiniku Bugyou Bonfire!',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20287/SLPS-20287-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43298,7 +43298,7 @@ games_ntsc_j = {
     'SLPS20289': {
         'id': 'SLPS20289',
         'title': 'Yamasa Digi World SP - Umi Ichiban R',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20289/SLPS-20289-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43306,7 +43306,7 @@ games_ntsc_j = {
     'SLPS20357': {
         'id': 'SLPS20357',
         'title': 'Yamasa Digi World SP - Umi Ichiban R',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-20357/SLPS-20357-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43314,7 +43314,7 @@ games_ntsc_j = {
     'SLPM62051': {
         'id': 'SLPM62051',
         'title': 'Yanya! Caballista featuring Gawoo',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-62051/SLPM-62051-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43322,23 +43322,23 @@ games_ntsc_j = {
     'SCKA20099': {
         'id': 'SCKA20099',
         'title': 'Yeosin Jeonsaeng Persona 3',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20099/SCKA-20099-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/a86cb347-ec72-489b-811e-0b959c879f23.png',
+        'pic1': 'https://images.launchbox-app.com/b32575e1-0012-4cf7-b0c6-053cefe4d846.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=AcCoPQE6g10&list=PLSTGnKiOrGu6AjKEao_YeNd1dU1izbH41&index=1',
     },
     'SCKA20109': {
         'id': 'SCKA20109',
         'title': 'Yeosin Jeonsaeng Persona 3 FES',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20109.jpg',
+        'pic0': 'https://images.launchbox-app.com/7aa85da3-418e-4712-8d8e-07145cf4421d.png',
+        'pic1': 'https://images.launchbox-app.com/b32575e1-0012-4cf7-b0c6-053cefe4d846.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=AcCoPQE6g10&list=PLSTGnKiOrGu6AjKEao_YeNd1dU1izbH41&index=1',
     },
     'SLAJ35003': {
         'id': 'SLAJ35003',
         'title': 'Yinghua Dazhan - Chire Zhi Xue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLAJ-35003.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43346,7 +43346,7 @@ games_ntsc_j = {
     'SLPM66543': {
         'id': 'SLPM66543',
         'title': 'Yo-Jin-Bo - Unmei no Freude',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66543/SLPM-66543-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43354,7 +43354,7 @@ games_ntsc_j = {
     'SLPM66584': {
         'id': 'SLPM66584',
         'title': 'Yoake Mae yori Ruriiro na - Brighter than Dawning Blue',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66584/SLPM-66584-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43362,7 +43362,7 @@ games_ntsc_j = {
     'SLKA25342': {
         'id': 'SLKA25342',
         'title': 'Yonggwa Gachi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLKA-25342/SLKA-25342-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43378,7 +43378,7 @@ games_ntsc_j = {
     'SLPM65830': {
         'id': 'SLPM65830',
         'title': 'Ys - The Ark of Napishtim',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65830/SLPM-65830-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43386,7 +43386,7 @@ games_ntsc_j = {
     'SLPM66326': {
         'id': 'SLPM66326',
         'title': 'Ys - The Ark of Napishtim',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-65829/SLPM-65829-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43402,7 +43402,7 @@ games_ntsc_j = {
     'SLPM66707': {
         'id': 'SLPM66707',
         'title': 'Yukinko Daisenpuu - Sayuki to Koyuki no Hie Hie Daisoudou',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66707/SLPM-66707-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43418,95 +43418,95 @@ games_ntsc_j = {
     'SCPS56008': {
         'id': 'SCPS56008',
         'title': 'Zero',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCPS-56008/SCPS-56008-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f975b7ef-7438-4955-b356-67fe009fc96a.png',
+        'pic1': 'https://images.launchbox-app.com/r2_fe1f77b5-847b-4b1e-8b34-236ed6b3f86d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2FgUx2P7I_A',
     },
     'SLPS25074': {
         'id': 'SLPS25074',
         'title': 'Zero',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25074/SLPS-25074-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f975b7ef-7438-4955-b356-67fe009fc96a.png',
+        'pic1': 'https://images.launchbox-app.com/r2_fe1f77b5-847b-4b1e-8b34-236ed6b3f86d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2FgUx2P7I_A',
     },
     'SLPS73255': {
         'id': 'SLPS73255',
         'title': 'Zero',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73255/SLPS-73255-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f975b7ef-7438-4955-b356-67fe009fc96a.png',
+        'pic1': 'https://images.launchbox-app.com/r2_fe1f77b5-847b-4b1e-8b34-236ed6b3f86d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2FgUx2P7I_A',
     },
     'SLPS73405': {
         'id': 'SLPS73405',
         'title': 'Zero',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73405/SLPS-73405-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/f975b7ef-7438-4955-b356-67fe009fc96a.png',
+        'pic1': 'https://images.launchbox-app.com/r2_fe1f77b5-847b-4b1e-8b34-236ed6b3f86d.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=2FgUx2P7I_A',
     },
     'SLPS25303': {
         'id': 'SLPS25303',
         'title': 'Zero - Akai Chou',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25303/SLPS-25303-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_bb8ce6a8-10f0-4f23-b2e4-172b1af51684.png',
+        'pic1': 'https://images.launchbox-app.com/r2_99ee83eb-3622-40fc-ab51-3ebb37691843.png',
+        'snd0': 'https://www.youtube.com/watch?v=O1pjMWX8PKc',
     },
     'SLPS73201': {
         'id': 'SLPS73201',
         'title': 'Zero - Akai Chou',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73201/SLPS-73201-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_bb8ce6a8-10f0-4f23-b2e4-172b1af51684.png',
+        'pic1': 'https://images.launchbox-app.com/r2_99ee83eb-3622-40fc-ab51-3ebb37691843.png',
+        'snd0': 'https://www.youtube.com/watch?v=O1pjMWX8PKc',
     },
     'SLPS73256': {
         'id': 'SLPS73256',
         'title': 'Zero - Akai Chou',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73256/SLPS-73256-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_bb8ce6a8-10f0-4f23-b2e4-172b1af51684.png',
+        'pic1': 'https://images.launchbox-app.com/r2_99ee83eb-3622-40fc-ab51-3ebb37691843.png',
+        'snd0': 'https://www.youtube.com/watch?v=O1pjMWX8PKc',
     },
     'SCKA20023': {
         'id': 'SCKA20023',
         'title': 'Zero - Bulgeun Nabi',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCKA-20023/SCKA-20023-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/r2_bb8ce6a8-10f0-4f23-b2e4-172b1af51684.png',
+        'pic1': 'https://images.launchbox-app.com/r2_99ee83eb-3622-40fc-ab51-3ebb37691843.png',
+        'snd0': 'https://www.youtube.com/watch?v=O1pjMWX8PKc',
     },
     'SLPS25544': {
         'id': 'SLPS25544',
         'title': 'Zero - Shisei no Koe',
         #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'pic0': 'https://images.launchbox-app.com/bf5e2dc9-23c9-4762-acee-ae4c0682c294.png',
+        'pic1': 'https://images.launchbox-app.com/2f0f2878-e55b-44cb-b2c7-2fe71d8fde19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=JsuEqBHjg_U',
     },
     'SLPS73245': {
         'id': 'SLPS73245',
         'title': 'Zero - Shisei no Koe',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73245/SLPS-73245-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/bf5e2dc9-23c9-4762-acee-ae4c0682c294.png',
+        'pic1': 'https://images.launchbox-app.com/2f0f2878-e55b-44cb-b2c7-2fe71d8fde19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=JsuEqBHjg_U',
     },
     'SLPS73257': {
         'id': 'SLPS73257',
         'title': 'Zero - Shisei no Koe',
-        #'icon0':
-        #'pic0':
-        #'pic1':
-        #'snd0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73257/SLPS-73257-F-ALL.jpg',
+        'pic0': 'https://images.launchbox-app.com/bf5e2dc9-23c9-4762-acee-ae4c0682c294.png',
+        'pic1': 'https://images.launchbox-app.com/2f0f2878-e55b-44cb-b2c7-2fe71d8fde19.jpg',
+        'snd0': 'https://www.youtube.com/watch?v=JsuEqBHjg_U',
     },
     'SLPS25709': {
         'id': 'SLPS25709',
         'title': 'Zero no Tsukaima - Koakuma to Harukaze no Concerto',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25709/SLPS-25709-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43514,7 +43514,7 @@ games_ntsc_j = {
     'SLPS25825': {
         'id': 'SLPS25825',
         'title': 'Zero no Tsukaima - Koakuma to Harukaze no Concerto',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25825/SLPS-25825-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43522,7 +43522,7 @@ games_ntsc_j = {
     'SLPS25708': {
         'id': 'SLPS25708',
         'title': 'Zero no Tsukaima - Koakuma to Harukaze no Concerto (Shokai Genteiban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25708/SLPS-25708-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43530,7 +43530,7 @@ games_ntsc_j = {
     'SLPS25113': {
         'id': 'SLPS25113',
         'title': 'Zettai Zetsumei Toshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25113/SLPS-25113-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43538,7 +43538,7 @@ games_ntsc_j = {
     'SLPS73204': {
         'id': 'SLPS73204',
         'title': 'Zettai Zetsumei Toshi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-73204/SLPS-73204-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43546,7 +43546,7 @@ games_ntsc_j = {
     'SLPS25606': {
         'id': 'SLPS25606',
         'title': 'Zettai Zetsumei Toshi 2 - Itetsuita Kiokutachi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25606/SLPS-25606-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43554,7 +43554,7 @@ games_ntsc_j = {
     'SLPS25851': {
         'id': 'SLPS25851',
         'title': 'Zettai Zetsumei Toshi 2 - Itetsuita Kiokutachi',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25851/SLPS-25851-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43562,7 +43562,7 @@ games_ntsc_j = {
     'SCAJ20144': {
         'id': 'SCAJ20144',
         'title': 'Zhuo Hou La 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20144.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43570,7 +43570,7 @@ games_ntsc_j = {
     'SCAJ20195': {
         'id': 'SCAJ20195',
         'title': 'Zhuo Hou La 3',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SCAJ-20195.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43578,7 +43578,7 @@ games_ntsc_j = {
     'SLPM66460': {
         'id': 'SLPM66460',
         'title': '_summer Double Sharp',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66460/SLPM-66460-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43586,7 +43586,7 @@ games_ntsc_j = {
     'SLPM66877': {
         'id': 'SLPM66877',
         'title': '_summer Double Sharp',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-66877/SLPM-66877-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43594,7 +43594,7 @@ games_ntsc_j = {
     'SLPM55241': {
         'id': 'SLPM55241',
         'title': 'ef - A Fairy Tale of the Two.',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55241/SLPM-55241-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43602,7 +43602,7 @@ games_ntsc_j = {
     'SLPM55240': {
         'id': 'SLPM55240',
         'title': 'ef - A Fairy Tale of the Two. (Shokai Gentei Tokubetsu Doukonban)',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPM-55240/SLPM-55240-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
@@ -43610,7 +43610,7 @@ games_ntsc_j = {
     'SLPS25803': {
         'id': 'SLPS25803',
         'title': 'xxxHOLiC - Watanuki no Izayoi Souwa',
-        #'icon0':
+        'icon0': 'https://psxdatacenter.com/psx2/images2/covers/SLPS-25803/SLPS-25803-F-ALL.jpg',
         #'pic0':
         #'pic1':
         #'snd0':
