@@ -40,8 +40,10 @@ jobs:
       - name: Install ATRACDENC
         run:   |
           Invoke-WebRequest -OutFile atracdenc-x86_0.1.1.zip https://github.com/dcherednik/atracdenc/releases/download/0.1.1/atracdenc-win-x86_0.1.1.zip
-          # windows-2022 pwsh no longer has unzip. 7z is on the runner.
-          7z e atracdenc-x86_0.1.1.zip atracdenc.exe -y
+          # The zip stores the binary as x86/atracdenc.exe. 7z exits 0 when
+          # the name filter matches nothing, so require the extracted file.
+          7z e atracdenc-x86_0.1.1.zip atracdenc.exe -r -y
+          if (-not (Test-Path atracdenc.exe)) { throw "atracdenc.exe was not extracted" }
       - name: Build PSL1GHT
         run:   |
           git clone http://github.com/sahlberg/PSL1GHT
