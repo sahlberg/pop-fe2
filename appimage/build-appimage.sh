@@ -28,7 +28,9 @@ OUTPUT_DIR="${OUTPUT_DIR:-$ROOT/dist}"
 PYTHON="${PYTHON:-python3}"
 ARCH=x86_64
 
-FFMPEG_URL="https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz"
+# johnvansickle 7.0.2-static (build id edfa98c6). The .com URL sometimes
+# returns a non-archive body to GitHub-hosted runners, so use this copy.
+FFMPEG_URL="https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-linux-x64"
 APPIMAGETOOL_URL="https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage"
 
 VENV="$BUILD_DIR/venv"
@@ -73,9 +75,9 @@ log "Building pkgcrypt"
 
 if [ ! -x "$DL/ffmpeg" ]; then
     log "Downloading static ffmpeg"
-    curl -fsSL -o "$DL/ffmpeg.tar.xz" "$FFMPEG_URL"
-    tar -xJf "$DL/ffmpeg.tar.xz" -C "$DL" --wildcards --strip-components=1 '*/ffmpeg'
-    rm "$DL/ffmpeg.tar.xz"
+    curl -fsSL --retry 3 -o "$DL/ffmpeg" "$FFMPEG_URL"
+    chmod +x "$DL/ffmpeg"
+    "$DL/ffmpeg" -version >/dev/null
 fi
 
 if [ ! -x "$DL/appimagetool" ]; then
